@@ -1,0 +1,194 @@
+{
+ "date": "2026-11-29",
+ "previous": "2026-11-23",
+ "group": "c",
+ "note": "Group C, Black Friday weekend, the day before Cyber Monday. Compared with the last group C run (Nov 23). Empty fields mean the page did not show the number. Travel50States, ThePrintedSmile and Hiker Hunger's own site could not be opened (fetch refused); left empty, not guessed. Complaint mining covered sheepskin and wool insoles, because our Sheepskin Wool Insoles ($19.99) just got their studio photos.",
+ "sellers": [
+  {
+   "name": "Kingdom over culture life (Payhip)",
+   "products": [
+    {
+     "title": "Utah's Mighty Five: A Family Road Trip Guide (9 days, 5 parks)",
+     "price": 14.0,
+     "pages": 10,
+     "notes": "'On Sale' label, no old price, no reviews shown, unchanged since Oct 31"
+    }
+   ],
+   "offers": [
+    "'On Sale' label only, no Black Friday or Cyber Monday text"
+   ],
+   "marketing": {
+    "tactics": [
+     "permanent 'On Sale' label"
+    ]
+   },
+   "source": "https://payhip.com/b/B7YEG"
+  },
+  {
+   "name": "milesandhikes (Gumroad)",
+   "products": [
+    {
+     "title": "Best of Miles & Hikes: 4 Essential Guides",
+     "price": 40.0,
+     "was": 60.0,
+     "pages": "145+",
+     "notes": "4 guides (solo road trip, eating on trips, campfire cooking, weekend car camping); 0 ratings shown; the Nov 23 snapshot logged $19.99 for this title, the page now shows $40, 'regularly $60'"
+    }
+   ],
+   "offers": [
+    "bundle priced against a 'regular' $60, no Black Friday or Cyber Monday text"
+   ],
+   "marketing": {
+    "tactics": [
+     "bundle of 4 guides with a stated regular price",
+     "page count as value (145+ pages)"
+    ]
+   },
+   "source": "https://milesandhikes.gumroad.com/l/bestofmhfourguides"
+  },
+  {
+   "name": "Travel50States",
+   "products": [],
+   "offers": [],
+   "notes": "shop page could not be opened this run"
+  },
+  {
+   "name": "ThePrintedSmile",
+   "products": [],
+   "offers": [],
+   "notes": "shop page could not be opened this run"
+  },
+  {
+   "name": "Hiker Hunger Outfitters",
+   "products": [
+    {
+     "title": "100% Carbon Fiber Trekking Poles (Woot)",
+     "price": null,
+     "notes": "Woot offer page shows specs only (about 7.6 oz per pole, 24-54 in, flip locks, cork grip), no price or end date; 90-day Woot warranty, no Alaska/Hawaii"
+    }
+   ],
+   "offers": [],
+   "notes": "own site could not be opened",
+   "source": "https://sellout.woot.com/offers/hiker-hunger-100-carbon-fiber-trekking-poles-2"
+  },
+  {
+   "name": "Decathlon Canada (hiking)",
+   "shop": {
+    "free_shipping_over_cad": 70
+   },
+   "products": [
+    {
+     "title": "Hiking clearance",
+     "price": null,
+     "notes": "144 items (124 on Nov 23, 110 on Nov 17)"
+    },
+    {
+     "title": "SIMOND Tactile Stretch Trekking Gloves MT 500",
+     "price": 12.99,
+     "was": 16.99,
+     "notes": "Black Friday, unchanged"
+    },
+    {
+     "title": "SIMOND Merino Wool Neck Warmer MT 500",
+     "price": 12.99,
+     "was": 16.99,
+     "notes": "new markdown from Nov 25"
+    },
+    {
+     "title": "QUECHUA Snow Hiking Crampons SH 100",
+     "price": 7.99,
+     "was": 20.0,
+     "notes": "down from 10.00 on Nov 23"
+    },
+    {
+     "title": "FABER North Trek snowshoes",
+     "price": 31.99,
+     "was": 80.0,
+     "notes": "down from 40.00 on Nov 23"
+    },
+    {
+     "title": "SIMOND Women's Merino Half-Zip T-Shirt (Merino Resist)",
+     "price": 55.99,
+     "was": 69.99,
+     "notes": "Black Friday; a second listing of the same style shows 34.99 / 79.99"
+    },
+    {
+     "title": "QUECHUA High-Rise Hiking Socks x2 pairs, Hike 500",
+     "price": 16.0,
+     "was": 26.0
+    },
+    {
+     "title": "QUECHUA Women's Winter Boots SH 100",
+     "price": 27.99,
+     "was": 55.0
+    },
+    {
+     "title": "SIMOND Men's Hooded Down Winter Jacket MT 500",
+     "price": 119.99,
+     "was": 129.99,
+     "notes": "Black Friday"
+    },
+    {
+     "title": "QUECHUA Men's 3-in-1 Waterproof Winter Jacket MH 500",
+     "price": 139.99,
+     "was": 159.99,
+     "notes": "Black Friday"
+    }
+   ],
+   "offers": [
+    "Black Friday promo now shown as Nov 20 - Dec 1 (Nov 23 page said to Nov 30)",
+    "second wave of clearance markdowns starting Nov 25",
+    "free standard shipping over $70 CAD"
+   ],
+   "marketing": {
+    "tactics": [
+     "12-day Black Friday window, not one weekend",
+     "second markdown wave mid-sale on winter traction and snowshoes",
+     "2-pair sock packs"
+    ]
+   },
+   "source": "https://www.decathlon.ca/en/sports/hiking/clearance"
+  },
+  {
+   "name": "US Park Pass (shop)",
+   "new": true,
+   "products": [
+    {
+     "title": "Utah's Mighty 5 - Field-Tested Guide",
+     "price": 20.0,
+     "pages": 45,
+     "notes": "PDF, instant download, '2026 Edition', May 2026 edition, free updates; no sale, no reviews shown"
+    }
+   ],
+   "offers": [],
+   "marketing": {
+    "tactics": [
+     "edition year and free updates as the selling point"
+    ]
+   },
+   "source": "https://shop.usparkpass.com/products/utahs-mighty-5-a-field-tested-guide-to-arches-canyonlands-capitol-reef-bryce-zion"
+  }
+ ],
+ "other_seen": [],
+ "changes_vs_previous": [
+  "Decathlon Canada stretched Black Friday to Dec 1 and cut winter traction again: crampons $7.99 CAD (was $10 on Nov 23, $20 regular), snowshoes $31.99 (was $40); clearance up to 144 items",
+  "milesandhikes 4-guide bundle now shows $40, 'regularly $60' (logged at $19.99 on Nov 23)",
+  "Kingdom over culture: no change, still no Black Friday offer",
+  "New rival added: US Park Pass sells a 45-page Utah Mighty 5 PDF at $20, '2026 Edition, free updates'; our Utah Trip Planning Guide is $9.99",
+  "Travel50States, ThePrintedSmile and Hiker Hunger's own site still unreadable"
+ ],
+ "how_they_sell": {
+  "repeats": [
+   "sale windows that run past the weekend to about Dec 1 (Decathlon Dec 1, WITR Dec 1, DearSummit about Dec 1)",
+   "bundles priced against a stated regular price (milesandhikes $40 vs $60, Montem, WITR)",
+   "edition year or 'free updates' as proof a guide is current (US Park Pass 2026 Edition)"
+  ],
+  "we_do_not_use_yet": [
+   "an edition date and 'free updates' line on our park guides"
+  ],
+  "black_friday": "Nov 29: Decathlon Canada runs to Dec 1; small digital sellers in group C show no Black Friday text."
+ },
+ "marketing": {
+  "note": "No new social or blog data for group C this run beyond the pages above."
+ }
+}

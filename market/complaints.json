@@ -1,267 +1,7 @@
 {
  "note": "Complaints from public 1-3 star reviews and public comments. Paraphrased in our words, no reviewer names. Reddit and Amazon could not be read from the cloud (blocked), so they are not in here yet. Counts are only what we found, not market totals. Rival-only pass 2026-10-17: Etsy shop and listing pages show only top reviews (all 5 stars seen), Payhip/Gumroad/Thatch show no reviews, so digital rivals have almost no public complaints to read; most rival complaints are about the two pole brands and one park-guide seller. 2026-10-22 pass: winter gear (headlamps, gloves, gaiters) for the headlamp now in store and the plan's cold-weather focus; Etsy digital rivals still show only 5-star reviews. 2026-10-27 pass: the two group-A gear benchmarks (Cascade Mountain Tech poles, Darn Tough socks) from OutdoorGearLab, Trustpilot, REI, review blogs and a hiking forum; Etsy digital rivals still show only 5-star reviews. 2026-11-01 pass: group A gear benchmarks (Montem poles from a 2026 review roundup, Darn Tough from Trustpilot); Etsy and Payhip digital rivals still show only 5-star reviews or none. 2026-11-05 pass: group C; Hiker Hunger pole reviews from a reseller page; Etsy, Payhip and Gumroad digital rivals still show only 5-star reviews or none. 2026-11-07 pass: group A; Etsy and Payhip digital rivals still show only 5-star reviews or none, so this run read critical points in public 4-star reviews of a well-known packable daypack and fleece jacket (Zappos, 2021-2023), the closest benchmarks to our 18L pack and polar fleeces. Older dates, marked as 4-star criticism. 2026-11-09 pass: group B; Etsy and Payhip digital rivals still show only 5-star reviews or none, so this run read hiking sock reviews (our first sale was merino socks) and a national parks passport stamp book (we are building a State Parks Passport). 2026-11-13 pass: group A; Etsy and Payhip digital rivals again show only 5-star reviews or none, Darn Tough has no new Trustpilot reviews since Oct 21; added a Montem pole handle failure, a basic map in a park passport book, and a kids nature card game (small set, poor value). 2026-11-17 pass: group C; Payhip, Gumroad and the Hiker Hunger Walmart page again show no critical review text, so this run read 2-3 star reviews of packable down jackets (a budget Amazon-type jacket and L.L.Bean Ultralight 850), the benchmark for any insulated clothing the Hunter checks.",
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "complaints": [
-  {
-   "type": "trekking pole",
-   "product": "TheFitLife walking poles 2-pack (Walmart)",
-   "what": "good build but not suited to a hiker with a disability",
-   "source": "https://www.walmart.com/reviews/product/1967402588",
-   "where": "walmart",
-   "date": "2024-08-20",
-   "theme": "not suited to hikers with disabilities",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "hydration bladder",
-   "product": "2L hydration bladder (Walmart)",
-   "what": "leaks badly",
-   "source": "https://www.walmart.com/reviews/product/14582052371",
-   "where": "walmart",
-   "date": "2026-07-07",
-   "theme": "hydration bladder leaks",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "hydration bladder",
-   "product": "Outdoor Products 2L hydration reservoir (Walmart)",
-   "what": "leaked and soaked the hiker's back",
-   "source": "https://www.walmart.com/reviews/product/51036881",
-   "where": "walmart",
-   "date": "2026-02-01",
-   "theme": "hydration bladder leaks",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "hydration bladder",
-   "product": "Outdoor Products 2L hydration reservoir (Walmart)",
-   "what": "leaked at the bottom after first cleaning",
-   "source": "https://www.walmart.com/reviews/product/51036881",
-   "where": "walmart",
-   "date": "2016-10-20",
-   "theme": "hydration bladder leaks",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "hydration bladder",
-   "product": "Outdoor Products 2L hydration reservoir (Walmart)",
-   "what": "hard to suck through the bite valve, hard to clean",
-   "source": "https://www.walmart.com/reviews/product/51036881",
-   "where": "walmart",
-   "date": "2024-09-10",
-   "theme": "bladder hard to clean / drink from",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "water bottle",
-   "product": "Kemier 750ml collapsible silicone bottle (Walmart)",
-   "what": "drips while drinking",
-   "source": "https://www.walmart.com/reviews/product/2387686338",
-   "where": "walmart",
-   "date": "2025-12-06",
-   "theme": "collapsible bottle leaks or flimsy",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "water bottle",
-   "product": "Kemier 750ml collapsible silicone bottle (Walmart)",
-   "what": "thinner than expected, went flimsy",
-   "source": "https://www.walmart.com/reviews/product/2387686338",
-   "where": "walmart",
-   "date": "2025-06-02",
-   "theme": "collapsible bottle leaks or flimsy",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "water bottle",
-   "product": "Kemier 750ml collapsible silicone bottle (Walmart)",
-   "what": "water tasted of plastic, saved little space",
-   "source": "https://www.walmart.com/reviews/product/2387686338",
-   "where": "walmart",
-   "date": "2025-12-29",
-   "theme": "plastic taste",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "water bottle",
-   "product": "Kemier 750ml collapsible silicone bottle (Walmart)",
-   "what": "spout had to be cut open, can't be held upside down",
-   "source": "https://www.walmart.com/reviews/product/2387686338",
-   "where": "walmart",
-   "date": "2024-03-01",
-   "theme": "collapsible bottle leaks or flimsy",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "printable checklist",
-   "product": "National Parks Checklist Printable (Etsy, FamilyTravelGoals)",
-   "what": "several parks missing from the list, asked for refund",
-   "source": "https://www.etsy.com/listing/1233097146/national-parks-checklist-printable",
-   "where": "etsy",
-   "date": "2023-12-11",
-   "theme": "list incomplete or out of date",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "park guidebook",
-   "product": "Your Guide to the National Parks (Goodreads)",
-   "what": "older edition outdated and wrong in places",
-   "source": "https://www.goodreads.com/book/show/13631127-your-guide-to-the-national-parks",
-   "where": "goodreads",
-   "date": "2017-11-20",
-   "theme": "list incomplete or out of date",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "park guidebook",
-   "product": "Your Guide to the National Parks (Goodreads)",
-   "what": "leaves Puerto Rico out, including the map",
-   "source": "https://www.goodreads.com/book/show/13631127-your-guide-to-the-national-parks",
-   "where": "goodreads",
-   "date": "2017-08-01",
-   "theme": "list incomplete or out of date",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "park guidebook",
-   "product": "Your Guide to the National Parks (Goodreads)",
-   "what": "organised by region, reader wanted A-Z",
-   "source": "https://www.goodreads.com/book/show/13631127-your-guide-to-the-national-parks",
-   "where": "goodreads",
-   "date": "2018-04-13",
-   "theme": "hard to find things",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "park guidebook",
-   "product": "National Geographic Ultimate Guide to the National Parks (Goodreads)",
-   "what": "little for visitors with disabilities",
-   "source": "https://www.goodreads.com/en/book/show/232794164-national-geographic-ultimate-guide-to-the-national-parks",
-   "where": "goodreads",
-   "date": "2026-04-02",
-   "theme": "not suited to hikers with disabilities",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "digital printable",
-   "product": "Etsy digital downloads (seller forum)",
-   "what": "buyers expect a physical item to ship after buying a download",
-   "source": "https://community.etsy.com/t5/Digital-Goods/Customers-not-realizing-they-are-buying-a-digital-item/td-p/123029932",
-   "where": "etsy-forum",
-   "date": "",
-   "theme": "buyers don't realise it's a download",
-   "found": "2026-10-17"
-  },
-  {
-   "type": "trekking pole",
-   "product": "Montem Ultra Strong trekking poles (rival)",
-   "what": "adjusters must be re-tightened or the pole slips",
-   "source": "https://www.trailspace.com/gear/montem/ultra-strong-trekking-poles/",
-   "where": "trailspace",
-   "date": "2018-02-20",
-   "theme": "pole locks slip / poles collapse",
-   "found": "2026-10-17",
-   "rival": true
-  },
-  {
-   "type": "trekking pole",
-   "product": "Montem Ultra Strong trekking poles (rival)",
-   "what": "directions and packaging info incomplete",
-   "source": "https://www.trailspace.com/gear/montem/ultra-strong-trekking-poles/",
-   "where": "trailspace",
-   "date": "2018-02-20",
-   "theme": "no clear assembly or height instructions",
-   "found": "2026-10-17",
-   "rival": true
-  },
-  {
-   "type": "trekking pole",
-   "product": "Montem Ultra Strong trekking poles (rival)",
-   "what": "mud basket broke on second use, not covered by warranty",
-   "source": "https://www.trailspace.com/gear/montem/ultra-strong-trekking-poles/",
-   "where": "trailspace",
-   "date": "2018-02-20",
-   "theme": "baskets, tips or straps wear out or fall off",
-   "found": "2026-10-17",
-   "rival": true
-  },
-  {
-   "type": "trekking pole",
-   "product": "Montem Ultra Strong trekking poles (rival)",
-   "what": "grips slippery with dry bare hands",
-   "source": "https://www.trailspace.com/gear/montem/ultra-strong-trekking-poles/",
-   "where": "trailspace",
-   "date": "2018-02-20",
-   "theme": "grip uncomfortable or slippery",
-   "found": "2026-10-17",
-   "rival": true
-  },
-  {
-   "type": "trekking pole",
-   "product": "Montem Ultra Strong trekking poles (rival)",
-   "what": "order not shipped weeks after promised delivery, no reply from service",
-   "source": "https://www.trailspace.com/gear/montem/ultra-strong-trekking-poles/",
-   "where": "trailspace",
-   "date": "2021-12-18",
-   "theme": "slow shipping / no reply",
-   "found": "2026-10-17",
-   "rival": true
-  },
-  {
-   "type": "trekking pole",
-   "product": "Montem aluminium snap-lock poles (rival)",
-   "what": "mud baskets needed replacing after a rocky descent",
-   "source": "https://rokslide.com/forums/threads/best-value-in-trekking-poles.123261/page-2",
-   "where": "forum",
-   "date": "",
-   "theme": "baskets, tips or straps wear out or fall off",
-   "found": "2026-10-17",
-   "rival": true
-  },
-  {
-   "type": "trekking pole",
-   "product": "Hiker Hunger carbon poles (rival)",
-   "what": "rubber feet wear out fast",
-   "source": "https://rokslide.com/forums/threads/best-value-in-trekking-poles.123261/page-2",
-   "where": "forum",
-   "date": "",
-   "theme": "baskets, tips or straps wear out or fall off",
-   "found": "2026-10-17",
-   "rival": true
-  },
-  {
-   "type": "trekking pole",
-   "product": "Montem carbon poles (rival, own site)",
-   "what": "tip broke on first outing and a plastic lock nut cracked",
-   "source": "https://montemlife.com/collections/trekking-poles/products/ultra-light-100-carbon-fiber-trekking-poles-pair",
-   "where": "own-site",
-   "date": "",
-   "theme": "baskets, tips or straps wear out or fall off",
-   "found": "2026-10-17",
-   "rival": true
-  },
-  {
-   "type": "trekking pole",
-   "product": "Montem carbon poles (rival, own site)",
-   "what": "wrist straps kept loosening, a mud basket was lost mid-hike",
-   "source": "https://montemlife.com/collections/trekking-poles/products/ultra-light-100-carbon-fiber-trekking-poles-pair",
-   "where": "own-site",
-   "date": "",
-   "theme": "baskets, tips or straps wear out or fall off",
-   "found": "2026-10-17",
-   "rival": true
-  },
-  {
-   "type": "trekking pole",
-   "product": "Hiker Hunger individual carbon pole (rival, own site)",
-   "what": "replacement lower section not available to order",
-   "source": "https://www.hikerhunger.com/products/individual-pole",
-   "where": "own-site",
-   "date": "",
-   "theme": "no spare parts",
-   "found": "2026-10-17",
-   "rival": true
-  },
   {
    "type": "trekking pole",
    "product": "Hiker Hunger individual carbon pole (rival, own site)",
@@ -3015,6 +2755,256 @@
    "date": "2026-02",
    "theme": "towel carry bag wears out",
    "found": "2026-11-27"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Sheepskin Insole",
+   "what": "sheepskin lifting at the edges, newer foam base flimsier and glued in two pieces",
+   "source": "https://www.zappos.com/product/review/9076029",
+   "where": "public review",
+   "date": "2019-10",
+   "theme": "insole falls apart, sheds or pills",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Sheepskin Insole",
+   "what": "split at the underside seam after about six weeks",
+   "source": "https://www.zappos.com/product/review/9076029",
+   "where": "public review",
+   "date": "2021-01",
+   "theme": "insole falls apart, sheds or pills",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Sheepskin Insole",
+   "what": "lost the heel padding and arch, now plain foam under the fleece",
+   "source": "https://www.zappos.com/product/review/9076029",
+   "where": "public review",
+   "date": "2020-10",
+   "theme": "insole thin or flattens, little cushion",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Sheepskin Insole",
+   "what": "sheds heavily, not the quality of the originals",
+   "source": "https://www.zappos.com/product/review/9076029",
+   "where": "public review",
+   "date": "2021-12",
+   "theme": "insole falls apart, sheds or pills",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Sheepskin Insole",
+   "what": "newer batch cheaper than the originals",
+   "source": "https://www.zappos.com/product/review/9076029",
+   "where": "public review",
+   "date": "2019-10",
+   "theme": "inconsistent quality between orders",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Sheepskin Insole",
+   "what": "not the same quality as the originals",
+   "source": "https://www.zappos.com/product/review/9076029",
+   "where": "public review",
+   "date": "2021-12",
+   "theme": "inconsistent quality between orders",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Sheepskin Insole, men's",
+   "what": "slid out the back of the slipper while walking",
+   "source": "https://www.zappos.com/product/review/8564604/page/51",
+   "where": "public review",
+   "date": "2017-11",
+   "theme": "insole slides, bunches or rolls up",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Sheepskin Insole, men's",
+   "what": "far too big for the slipper model",
+   "source": "https://www.zappos.com/product/review/8564604/page/51",
+   "where": "public review",
+   "date": "2017-03",
+   "theme": "insole wrong width or size for the shoe",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Sheepskin Insole, men's",
+   "what": "too thick, no toe room left in the boot",
+   "source": "https://www.zappos.com/product/review/8564604/page/51",
+   "where": "public review",
+   "date": "2018-02",
+   "theme": "insole too thick, boot too tight",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Sheepskin Insole, men's",
+   "what": "too thick, boots became too tight",
+   "source": "https://www.zappos.com/product/review/8564604/page/51",
+   "where": "public review",
+   "date": "2017-02",
+   "theme": "insole too thick, boot too tight",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Premium Sheepskin Insoles",
+   "what": "started falling apart within hours",
+   "source": "https://zappos.com/product/review/9420276",
+   "where": "public review",
+   "date": "2021-02",
+   "theme": "insole falls apart, sheds or pills",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Premium Sheepskin Insoles",
+   "what": "not wide enough to fill the slipper",
+   "source": "https://zappos.com/product/review/9420276",
+   "where": "public review",
+   "date": "2022-03",
+   "theme": "insole wrong width or size for the shoe",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "UGG Premium Sheepskin Insoles",
+   "what": "rubber base plus fleece too thick to fit shoes",
+   "source": "https://zappos.com/product/review/9420276",
+   "where": "public review",
+   "date": "2021-11",
+   "theme": "insole too thick, boot too tight",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "Superfeet Merino Grey",
+   "what": "too thick for most boots, squeezes the toes",
+   "source": "https://www.zappos.com/product/review/8122503",
+   "where": "public review",
+   "date": "2014-01",
+   "theme": "insole too thick, boot too tight",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "Superfeet Merino Grey",
+   "what": "wool edges peel away from the heel after a few weeks",
+   "source": "https://www.zappos.com/product/review/8122503/page/2",
+   "where": "public review",
+   "date": "2015-01",
+   "theme": "insole falls apart, sheds or pills",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "Superfeet Merino Grey",
+   "what": "wool felt floppier than described",
+   "source": "https://www.zappos.com/product/review/8122503/page/2",
+   "where": "public review",
+   "date": "2018-11",
+   "theme": "insole thin or flattens, little cushion",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "Superfeet Merino Grey",
+   "what": "wool pilled until uncomfortable, replacement pilled within months",
+   "source": "https://www.zappos.com/product/review/8122503/page/2",
+   "where": "public review",
+   "date": "2021-01",
+   "theme": "insole falls apart, sheds or pills",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "Superfeet Merino Grey",
+   "what": "squeezed the feet and slid out the back of riding boots",
+   "source": "https://www.zappos.com/product/review/8122503/page/2",
+   "where": "public review",
+   "date": "2014-04",
+   "theme": "insole slides, bunches or rolls up",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "Foot Petals shearling boot insole",
+   "what": "felt layer broke down near the toes after one wear",
+   "source": "https://www.zappos.com/product/review/8511414",
+   "where": "public review",
+   "date": "2015-10",
+   "theme": "insole falls apart, sheds or pills",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "Foot Petals shearling boot insole",
+   "what": "too thin, could not feel it by midday",
+   "source": "https://www.zappos.com/product/review/8511414",
+   "where": "public review",
+   "date": "2015-11",
+   "theme": "insole thin or flattens, little cushion",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "Hunter Luxury Shearling Insoles",
+   "what": "rolled up under the foot in the first hour",
+   "source": "https://www.zappos.com/product/review/8426189",
+   "where": "public review",
+   "date": "2014-11",
+   "theme": "insole slides, bunches or rolls up",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "Hunter Luxury Shearling Insoles",
+   "what": "newer batch felt cheaper and worn out after an hour",
+   "source": "https://www.zappos.com/product/review/8426189",
+   "where": "public review",
+   "date": "2014-12",
+   "theme": "inconsistent quality between orders",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "Hunter Luxury Shearling Insoles",
+   "what": "too narrow, shifts and floats up at the heel",
+   "source": "https://www.zappos.com/product/review/8426189",
+   "where": "public review",
+   "date": "2016-01",
+   "theme": "insole slides, bunches or rolls up",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "Hunter Luxury Shearling Insoles",
+   "what": "one insole keeps bending and bunching, hurts",
+   "source": "https://www.zappos.com/product/review/8426189",
+   "where": "public review",
+   "date": "2019-03",
+   "theme": "insole slides, bunches or rolls up",
+   "found": "2026-11-29"
+  },
+  {
+   "type": "wool insoles",
+   "product": "Hunter Luxury Shearling Insoles",
+   "what": "bunches up, had to tape it down",
+   "source": "https://www.zappos.com/product/review/8426189",
+   "where": "public review",
+   "date": "2023-02",
+   "theme": "insole slides, bunches or rolls up",
+   "found": "2026-11-29"
   }
  ],
  "themes": [
@@ -3024,7 +3014,7 @@
   },
   {
    "theme": "baskets, tips or straps wear out or fall off",
-   "count": 12
+   "count": 7
   },
   {
    "theme": "guide too limited / generic",
@@ -3044,7 +3034,7 @@
   },
   {
    "theme": "list incomplete or out of date",
-   "count": 8
+   "count": 5
   },
   {
    "theme": "dog leash clip or buckle breaks",
@@ -3064,7 +3054,7 @@
   },
   {
    "theme": "slow shipping / no reply",
-   "count": 5
+   "count": 4
   },
   {
    "theme": "filter straw clogs / flow drops / hard to suck",
@@ -3088,11 +3078,11 @@
   },
   {
    "theme": "pole locks slip / poles collapse",
-   "count": 4
+   "count": 3
   },
   {
    "theme": "grip uncomfortable or slippery",
-   "count": 4
+   "count": 3
   },
   {
    "theme": "headlamp fails or drains fast in the cold",
@@ -3224,7 +3214,7 @@
   },
   {
    "theme": "no spare parts",
-   "count": 2
+   "count": 1
   },
   {
    "theme": "filter limits not explained",
@@ -3352,7 +3342,7 @@
   },
   {
    "theme": "inconsistent quality between orders",
-   "count": 1
+   "count": 4
   },
   {
    "theme": "bottle sleeve bulky, lid cover in the way",
@@ -3393,6 +3383,26 @@
   {
    "theme": "compass hard to use with a map",
    "count": 1
+  },
+  {
+   "theme": "insole too thick, boot too tight",
+   "count": 4
+  },
+  {
+   "theme": "insole slides, bunches or rolls up",
+   "count": 6
+  },
+  {
+   "theme": "insole falls apart, sheds or pills",
+   "count": 7
+  },
+  {
+   "theme": "insole wrong width or size for the shoe",
+   "count": 2
+  },
+  {
+   "theme": "insole thin or flattens, little cushion",
+   "count": 3
   }
  ]
 }
