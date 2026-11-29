@@ -147,7 +147,9 @@
   "photographer": "Ali Kazal",
   "url": "https://www.pexels.com/photo/28366357/",
   "alt": "Mountain lake below forested peaks, Banff National Park, Alberta",
-  "used": true
+  "used": true,
+  "pinUsed": "pb20261129-4",
+  "pinDate": "2026-11-29"
  },
  "28367457": {
   "photographer": "Ali Kazal",
@@ -194,7 +196,9 @@
   "photographer": "Heather Mallon",
   "url": "https://www.pexels.com/photo/39008618/",
   "alt": "Emerald Lake and towering peaks, Yoho National Park, BC",
-  "used": true
+  "used": true,
+  "pinUsed": "pb20261129-10",
+  "pinDate": "2026-11-29"
  },
  "39295641": {
   "photographer": "Sonia Mk",
@@ -497,7 +501,9 @@
   "url": "https://www.pexels.com/photo/8052683/",
   "alt": "Trail food and drink: coffee pot on a camp stove on a mountain rock",
   "used": true,
-  "topic": "trail food"
+  "topic": "trail food",
+  "pinUsed": "pb20261129-9",
+  "pinDate": "2026-11-29"
  },
  "31439584": {
   "photographer": "Nur Tok",
@@ -666,7 +672,9 @@
   "alt": "Lower Falls in the Grand Canyon of the Yellowstone",
   "used": true,
   "topic": "Yellowstone",
-  "moodUsed": "mw2026-12-07"
+  "moodUsed": "mw2026-12-07",
+  "pinUsed": "pb20261129-3",
+  "pinDate": "2026-11-29"
  },
  "35684458": {
   "photographer": "Natalia Sevruk",
