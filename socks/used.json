@@ -158,6 +158,16 @@
     "CUSHIONED, SOFT INSIDE",
     "3 PAIRS FOR THE PRICE OF 2"
    ]
+  },
+  {
+   "id": "pp06",
+   "card": "sk12",
+   "shots": [
+    "s32"
+   ],
+   "headlines": [
+    "CYBER MONDAY"
+   ]
   }
  ]
 }
