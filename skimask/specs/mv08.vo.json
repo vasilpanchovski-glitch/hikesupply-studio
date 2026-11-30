@@ -1,0 +1,24 @@
+{
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.0,
+ "lead": 0.3,
+ "lines": [
+  {
+   "text": "The chairlift got a little weird today.",
+   "gap": 0.8
+  },
+  {
+   "text": "Then they chased me down the hill.",
+   "gap": 1.2
+  },
+  {
+   "text": "Same time next weekend, they said.",
+   "gap": 1.0
+  },
+  {
+   "text": "Funny Old Man Ski Mask. Nine faces. Link in bio.",
+   "gap": 0.45
+  }
+ ]
+}
