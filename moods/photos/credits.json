@@ -244,7 +244,9 @@
   "photographer": "Ali Kazal",
   "url": "https://www.pexels.com/photo/18870098/",
   "alt": "Kananaskis mountains reflected in a calm forest lake",
-  "used": true
+  "used": true,
+  "pinUsed": "pb20261130-10",
+  "pinDate": "2026-11-30"
  },
  "28997829": {
   "photographer": "Alex Moliski",
@@ -718,7 +720,9 @@
   "url": "https://www.pexels.com/photo/17477329/",
   "alt": "Zion Canyon cliffs and valley under clouds",
   "used": false,
-  "topic": "Zion"
+  "topic": "Zion",
+  "pinUsed": "pb20261130-7",
+  "pinDate": "2026-11-30"
  },
  "18377412": {
   "photographer": "Allen Boguslavsky",
@@ -732,7 +736,9 @@
   "url": "https://www.pexels.com/photo/20112106/",
   "alt": "Woman walking five dogs on a snowy forest path, seen from behind",
   "used": false,
-  "topic": "winter dog walk"
+  "topic": "winter dog walk",
+  "pinUsed": "pb20261130-3",
+  "pinDate": "2026-11-30"
  },
  "21789851": {
   "photographer": "Steffen Rühlmann",
@@ -788,7 +794,9 @@
   "url": "https://www.pexels.com/photo/40514354/",
   "alt": "Autumn forest and hazy ridges in the Great Smoky Mountains",
   "used": false,
-  "topic": "Great Smoky Mountains"
+  "topic": "Great Smoky Mountains",
+  "pinUsed": "pb20261130-9",
+  "pinDate": "2026-11-30"
  },
  "41314771": {
   "photographer": "Kanishk Gabel",
