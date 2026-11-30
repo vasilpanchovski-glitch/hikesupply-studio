@@ -19,7 +19,8 @@ export const Dog: React.FC<{
   tailWag?: number;
   headUp?: number; // 0 level, 1 looking up
   flip?: boolean;
-}> = ({ x, y, s = 1, phase = 0, walk = 0, look = JUNIPER, mood = "happy", tailWag = 0, headUp = 0, flip = false }) => {
+  noCollar?: boolean; // collar off (slipped out)
+}> = ({ x, y, s = 1, phase = 0, walk = 0, look = JUNIPER, mood = "happy", tailWag = 0, headUp = 0, flip = false, noCollar = false }) => {
   const L = look;
   const sw = (o: number) => Math.sin(phase + o) * 0.42 * walk;
   const bob = Math.abs(Math.sin(phase)) * 4 * walk;
@@ -57,8 +58,8 @@ export const Dog: React.FC<{
       {/* neck + head */}
       <g transform={`rotate(${hr},78,-120)`}>
         <path d={`M48,-118 Q70,-150 92,${hy + 4} L112,${hy + 22} Q96,-110 78,-90 Z`} fill={L.coat} />
-        <path d={`M70,-122 Q84,-128 98,-126`} stroke={L.collar} strokeWidth={12} strokeLinecap="round" fill="none" />
-        <circle cx={86} cy={-122} r={5} fill="#e7c25a" />
+        {noCollar ? null : <path d={`M70,-122 Q84,-128 98,-126`} stroke={L.collar} strokeWidth={12} strokeLinecap="round" fill="none" />}
+        {noCollar ? null : <circle cx={86} cy={-122} r={5} fill="#e7c25a" />}
         <circle cx={102} cy={hy} r={32} fill={L.coat} />
         <ellipse cx={136} cy={hy + 10} rx={28} ry={16} fill={L.coat} />
         <ellipse cx={132} cy={hy + 18} rx={22} ry={8} fill={L.belly} opacity={0.8} />
