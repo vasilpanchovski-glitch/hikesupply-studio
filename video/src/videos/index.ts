@@ -180,6 +180,9 @@ import { V244 } from "./V244";
 import { V245 } from "./V245";
 import { V246 } from "./V246";
 import { V247 } from "./V247";
+import { V249 } from "./V249";
+import { V248 } from "./V248";
+import { V250 } from "./V250";
 import { V168 } from "./V168";
 import { V181 } from "./V181";
 import { V166 } from "./V166";
@@ -492,6 +495,9 @@ export const VIDEOS: { id: string; component: React.FC; seconds: number }[] = [
   { id: "V245", component: V245, seconds: 17.0 },
   { id: "V246", component: V246, seconds: 16.8 },
   { id: "V247", component: V247, seconds: 15.9 },
+  { id: "V248", component: V248, seconds: 16.4 },
+  { id: "V249", component: V249, seconds: 17.0 },
+  { id: "V250", component: V250, seconds: 16.6 },
   { id: "V168", component: V168, seconds: 16.0 },
   { id: "V181", component: V181, seconds: 16.6 },
   { id: "V166", component: V166, seconds: 17.0 },
