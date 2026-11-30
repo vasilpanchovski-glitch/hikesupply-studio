@@ -1,0 +1,44 @@
+{
+ "id": "sv06",
+ "music": "socks/music/embers.mp3",
+ "music_start": 3.95,
+ "cover_at": 1.2,
+ "segments": [
+  {
+   "clip": "v06",
+   "start": 0.0,
+   "dur": 3.0,
+   "title": "SOMEONE ALWAYS\nHAS COLD FEET",
+   "fade": 0,
+   "pos": "top",
+   "size": 112
+  },
+  {
+   "clip": "v04",
+   "start": 0.5,
+   "dur": 3.0,
+   "title": "WARM ON\nFROSTY DOG WALKS",
+   "pos": "top",
+   "size": 112
+  },
+  {
+   "clip": "v05",
+   "start": 0.3,
+   "dur": 2.8,
+   "title": "SOFT CUSHION,\nNO WOOL ITCH",
+   "pos": "top",
+   "size": 108
+  },
+  {
+   "clip": "s28",
+   "image": "s28",
+   "dur": 4.8,
+   "title": "LAST DAY:\nBUY 2, GET 1 FREE",
+   "sub": "80% merino \u00b7 $19.99 a pair\nLink in bio",
+   "pos": "top",
+   "shade": 0.8,
+   "size": 100,
+   "zoom": 0.03
+  }
+ ]
+}
