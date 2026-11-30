@@ -17,25 +17,25 @@
         "Black / Grey / L": "gid://shopify/ProductVariant/67576889016627"
       },
       "lastCheck": {
-        "date": "2026-11-25",
-        "time": "16:05Z",
+        "date": "2026-11-30",
+        "time": "08:30Z",
         "by": "importer",
         "stock": {
           "Navy Blue / S": 492,
-          "Navy Blue / L": 24,
-          "Green / S": 483,
-          "Brown / S": 481,
-          "Green / L": 19,
-          "Black / Grey / S": 473,
-          "Brown / L": 470,
-          "Black / Grey / L": 10
+          "Navy Blue / L": 22,
+          "Green / S": 481,
+          "Brown / S": 479,
+          "Green / L": 18,
+          "Black / Grey / S": 470,
+          "Brown / L": 468,
+          "Black / Grey / L": 14
         },
         "belowLow": [
           "Navy Blue / L",
           "Green / L",
           "Black / Grey / L"
         ],
-        "note": "17:05 Skopje check: Brown S -1, Black/Grey S -1 since Nov 24; Shopify set to match (DENY). The three large variants are still below low with no verified backup; request to Hunter still open."
+        "note": "Run fired late (Mon 10:30 Skopje instead of Sun 17:02). DSers supplier stock copied to Shopify (DENY): large sizes Navy 22, Green 18, Black/Grey 14 (up from 10). Still no verified backup; Hunter request still open. Backup search skipped: AliExpress in Chrome is set to ship to Bulgaria, so US delivery cannot be checked."
       },
       "backups": [],
       "candidates": [
