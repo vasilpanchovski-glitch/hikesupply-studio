@@ -183,6 +183,30 @@
     "WARM ON FROSTY DOG WALKS",
     "SOFT CUSHION, NO WOOL ITCH",
     "LAST DAY: BUY 2, GET 1 FREE"
+   ],
+   "remade": "sv06b"
+  },
+  {
+   "id": "sv06b",
+   "card": "sk13",
+   "shots": [
+    "v06",
+    "v04",
+    "v05",
+    "s28"
+   ],
+   "headlines": [
+    "ALL DECEMBER: BUY 2, GET 1 FREE"
+   ]
+  },
+  {
+   "id": "pp07",
+   "card": "sk14",
+   "shots": [
+    "s24"
+   ],
+   "headlines": [
+    "WARM FEET, COLD MORNINGS"
    ]
   }
  ]
