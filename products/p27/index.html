@@ -1,0 +1,496 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../_kit/brand.css"><style>
+@media print{html,body{background:#fff}}
+.lab{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--forest);margin:11pt 0 3pt}
+.wl{border-bottom:0.8pt solid #CFC7B6;height:24pt}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:0 22pt}
+.f3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 18pt}
+.fl{display:flex;align-items:flex-end;gap:6pt;height:25pt;border-bottom:0.8pt solid #CFC7B6;font:600 7.8pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest);padding-bottom:3pt}
+.fl .u{margin-left:auto;font-weight:500;color:#8B8577;letter-spacing:.04em;text-transform:none;font-size:8.5pt}
+.fl .u b{display:inline-block;width:0.45in}
+.ph{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2pt solid var(--forest);padding-bottom:7pt;margin-bottom:10pt}
+.ph h2{margin:0;font-size:21pt}
+.ph .r{font:700 7.5pt/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--sage);text-align:right}
+.pg{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,1fr);gap:8pt 11pt;height:8.42in}
+.pk{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 10pt 8pt;display:grid;grid-template-columns:1fr 0.98in;gap:0 9pt}
+.pk .nm{display:flex;align-items:flex-start;gap:6pt}
+.pk .nm i{flex:none;width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;margin-top:2pt}
+.pk h3{margin:0;font-size:12.6pt;line-height:1.08}
+.pk .st{font:700 7pt/1 var(--sans);letter-spacing:.12em;color:var(--clay);margin:4pt 0 0 17pt}
+.pk .st .nr{display:inline-block;margin-left:5pt;padding:1.5pt 4pt;border:0.8pt solid var(--clay);border-radius:3pt;letter-spacing:.06em}
+.pk .tr{font-size:8.6pt;line-height:1.3;margin-top:6pt}
+.pk .tr b{display:block;color:var(--forest);font-size:9pt}
+.pk .tr span{display:block;color:#5F5F5A}
+.pk .en{font-size:7.9pt;line-height:1.28;color:#6B6B66;margin-top:4pt}
+.pk .vd{display:flex;align-items:flex-end;gap:5pt;font:700 6.8pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin-top:auto;padding-top:4pt}
+.pk .vd s{flex:1;border-bottom:0.8pt solid #BDB5A4;height:12pt;text-decoration:none}
+.pk .l{display:flex;flex-direction:column}
+.stamp{border:1.1pt dashed #B9B1A0;border-radius:6pt;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5pt;font:700 6.3pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#B0A898}
+.pk.blank{background:var(--soft);border-color:var(--soft);display:block}
+.az{columns:3;column-gap:16pt;font-size:9.8pt;margin-top:6pt}
+.az div{display:flex;align-items:center;gap:6pt;padding:5.6pt 0;border-bottom:0.6pt solid var(--line);break-inside:avoid}
+.az div i{flex:none;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff}
+.az div em{font-style:normal;margin-left:auto;font:700 7pt/1 var(--sans);letter-spacing:.08em;color:var(--sage)}
+.az div b{font-weight:500;font-size:7.5pt;color:var(--sage);width:13pt}
+.ca{columns:3;column-gap:16pt;font-size:9.2pt}
+.ca .prov{break-inside:avoid;margin-bottom:11pt}
+.ca h4{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin:0 0 3pt;padding-top:3pt}
+.ca div.r{display:flex;align-items:flex-start;gap:6pt;padding:4.6pt 0;border-bottom:0.6pt solid var(--line)}
+.ca div.r i{flex:none;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;margin-top:1pt}
+.ca div.r em{font-style:normal;font:700 6.6pt/1 var(--sans);letter-spacing:.06em;color:var(--sage);margin-left:auto;padding-top:2pt}
+.t10{display:grid;grid-template-columns:1fr 1fr;gap:9pt 12pt}
+.t10>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;display:grid;grid-template-columns:22pt 1fr;gap:0 6pt}
+.t10 .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.t10 h3{margin:0 0 4pt;font-size:13pt}
+.t10 p{margin:0;font-size:9.2pt;line-height:1.38}
+.t10 p.s{color:#6B6B66;font-size:8.8pt;margin-top:4pt}
+.steps2{display:grid;grid-template-columns:1fr 1fr;gap:10pt 16pt}
+.steps2>div{display:grid;grid-template-columns:28pt 1fr;gap:8pt;padding:9pt 0;border-bottom:0.6pt solid var(--line)}
+.steps2 .n{font:600 20pt/1 var(--serif);color:var(--clay)}
+.steps2 h3{margin:0 0 3pt;font-size:12.5pt}
+.steps2 p{margin:0;font-size:9.8pt;line-height:1.42}
+.pass{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.pass>div{background:#fff;border:1pt solid var(--line);border-radius:9pt;padding:11pt 13pt}
+.pass h3{margin:0 0 4pt;font-size:13pt}
+.pass p{margin:0 0 4pt;font-size:9.6pt;line-height:1.42}
+.pass .pr{font:600 13.5pt/1.15 var(--serif);color:var(--clay);margin:2pt 0 5pt}
+.log{border:1pt solid #CFC7B6;border-radius:9pt;background:#fff;padding:11pt 13pt;margin-bottom:12pt}
+.log .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:2pt}
+.log .top h3{margin:0;font-size:14pt}
+.opts{display:flex;flex-wrap:wrap;gap:4pt 11pt;font-size:8.8pt;margin-top:5pt}
+.opts span::before{content:"";display:inline-block;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-right:4pt;vertical-align:-1pt;background:#fff}
+.lg{display:grid;grid-template-columns:1fr 1.15in;gap:0 12pt}
+.lg .stamp{height:1.15in;margin-top:8pt}
+.goal{display:grid;grid-template-columns:22pt 1.7fr 1fr 1fr 0.8fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:30pt;padding-bottom:4pt;font-size:9pt}
+.goal.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.5pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.goal .n{font:600 14pt/1 var(--serif);color:var(--clay)}
+.seas{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt;margin-top:8pt}
+.seas>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;height:2.12in}
+.seas h3{margin:0 0 2pt;font-size:12.5pt}
+.seas p{margin:0;font-size:8.4pt;color:#6B6B66}
+.seas .wl{height:21pt}
+.cnt{display:grid;grid-template-columns:repeat(8,1fr);gap:5pt}
+.cnt div{height:0.44in;width:0.44in;justify-self:center;border:1pt solid #CFC7B6;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font:600 8.5pt/1 var(--serif);color:#A39C8D}
+.cnt div.ms{border:1.6pt solid var(--clay);color:var(--clay)}
+.sts{display:grid;grid-template-columns:repeat(8,1fr);gap:5pt}
+.sts div{border:1pt solid #CFC7B6;border-radius:5pt;background:#fff;text-align:center;padding:5pt 0;font:700 8.5pt/1 var(--sans);letter-spacing:.06em;color:var(--forest)}
+.tot{display:grid;grid-template-columns:repeat(4,1fr);gap:10pt;margin-top:8pt}
+.tot>div{background:var(--soft);border-radius:8pt;padding:10pt 12pt;height:0.85in;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.lnt{display:grid;grid-template-columns:1fr 1fr;gap:4pt 18pt}
+.lnt>div{display:grid;grid-template-columns:24pt 1fr;gap:8pt;padding:11pt 0;border-bottom:0.6pt solid var(--line)}
+.lnt .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.lnt h3{margin:0 0 4pt;font-size:13pt}
+.lnt p{margin:0;font-size:10.2pt;line-height:1.45}
+.free{border:1pt solid #CFC7B6;border-radius:10pt;background:#fff;position:relative;height:8.55in}
+.free span{position:absolute;left:12pt;top:10pt;font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#A39C8D}
+.back{background:var(--forest);color:var(--stone);display:flex;flex-direction:column;justify-content:space-between}
+.back h2{color:var(--stone);font-size:28pt}
+.back p{color:#D9DED6}
+.back .brand{font:700 9pt/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--sage)}
+.bk{display:grid;grid-template-columns:1fr 1fr;gap:14pt}
+.bk>div{border:1pt solid #5C6E5E;border-radius:10pt;padding:14pt 16pt}
+.bk h3{color:var(--stone);margin:0 0 6pt;font-size:15pt}
+.bk p{font-size:10pt;margin:0 0 8pt}
+.bk .u{font:600 8.6pt/1.4 var(--sans);color:#E9C9B6;}
+html.bw .page{background:#fff}
+html.bw{--forest:#222;--clay:#444;--sage:#666;--rust:#333;--soft:#fff}
+html.bw .cover,html.bw .back{background:#fff;color:#222;border:2pt solid #222}
+html.bw .cover h1,html.bw .back h2,html.bw .bk h3{color:#222}
+html.bw .cover .sub,html.bw .cover .meta,html.bw .cover .brand,html.bw .back p,html.bw .back .brand{color:#333 !important}
+html.bw .bk .u{color:#222}
+html.bw .bk>div{border-color:#999}
+html.bw .cover svg *{fill:none !important;stroke:#222 !important}
+html.bw .box,html.bw .tot>div,html.bw .pk.blank{background:#fff;border:0.8pt solid #999}
+html.bw .warn{background:#fff}
+html.bw .box.forest{color:#222}html.bw .box.forest h3{color:#222}
+.cover.photo{position:relative;overflow:hidden;background:#1F3A2E}
+.cover.photo .cphoto{position:absolute;inset:0;background:url(cover-photo.jpg) center top/cover no-repeat}
+.cover.photo .cshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,38,30,.55) 0%,rgba(20,38,30,0) 18%,rgba(20,38,30,0) 42%,rgba(20,38,30,.82) 70%,rgba(20,38,30,.96) 100%)}
+.cover.photo .brand{color:#F5F1EA;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.cover.photo .bwart{display:none}
+.cover.photo .sub{color:#E4E8E1}
+html.bw .cover.photo .cphoto,html.bw .cover.photo .cshade{display:none}
+html.bw .cover.photo .bwart{display:flex}
+html.bw .cover.photo .brand{text-shadow:none}
+</style><style>
+.meal{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt 8pt}
+.meal .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5pt solid var(--forest);padding-bottom:5pt}
+.meal .top h3{margin:0;font-size:13.5pt}
+.meal .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.mr{display:grid;grid-template-columns:0.72in 1fr 0.55in;gap:0 8pt;border-bottom:0.6pt solid var(--line)}
+.mr .k{font:700 7.3pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);padding-top:7pt}
+.mr .w{border-left:0.6pt dashed #CFC7B6;font:600 6.6pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#A39C8D;padding:7pt 0 0 6pt}
+.mr .t .wl{height:19pt;border-bottom:0.6pt solid #E4DED2}
+.mr .t .wl:last-child{border-bottom:0}
+.m2{display:grid;grid-template-columns:1fr 1fr;gap:12pt}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.idea>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.idea h3{margin:0 0 3pt;font-size:12.5pt}
+.idea .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:5pt}
+.idea ul{margin:0;padding-left:13pt;font-size:9.4pt;line-height:1.42}
+.idea p{margin:0;font-size:9.3pt;line-height:1.42}
+.combo{display:grid;grid-template-columns:1fr 1fr;gap:9pt 14pt}
+.combo>div{border-bottom:0.6pt solid var(--line);padding:6pt 0 8pt}
+.combo h3{margin:0 0 3pt;font-size:12pt}
+.combo p{margin:0;font-size:9.3pt;line-height:1.4}
+.combo .tg{font:700 6.8pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.hr{display:grid;grid-template-columns:0.7in 1fr 0.9in 0.45in;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:31pt;padding-bottom:4pt;font-size:9pt}
+.hr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.hr .n{font:600 12pt/1 var(--serif);color:var(--clay)}
+.hr i{width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;justify-self:center}
+.fw{display:grid;grid-template-columns:2.3in 1fr 0.75in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:23.5pt;padding-bottom:4pt;font-size:9pt}
+.fw.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.fw span{color:#A39C8D;font-size:8pt;text-align:right}
+.shop{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt 12pt}
+.shop>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:8pt 10pt 4pt}
+.shop h3{margin:0 0 2pt;font-size:11pt}
+.shop .r{display:flex;align-items:flex-end;gap:6pt;height:19pt;border-bottom:0.6pt solid #E4DED2}
+.shop .r i{flex:none;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-bottom:3pt}
+.shop .r:last-child{border-bottom:0}
+.grp{display:grid;grid-template-columns:1.25in 1.6in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:30pt;padding-bottom:4pt;font-size:9pt}
+.grp.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.at{display:grid;grid-template-columns:1.9in 0.85in 0.85in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:24pt;padding-bottom:4pt;font-size:9pt}
+.at.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.rng{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.rng>div{background:var(--soft);border-radius:8pt;padding:11pt 12pt}
+.rng .stat{font-size:21pt}
+.rng .u{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin:4pt 0 5pt}
+.rng p{margin:0;font-size:9.1pt;line-height:1.38}
+.tl{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:8pt 0 4pt;border-top:2pt solid var(--forest)}
+.tl>div{padding:7pt 6pt 0;border-left:0.6pt solid var(--line);font-size:8.6pt;line-height:1.3}
+.tl>div:first-child{border-left:0}
+.tl b{display:block;font:600 12pt/1 var(--serif);color:var(--clay);margin-bottom:3pt}
+.md .mr{grid-template-columns:0.55in 1fr 0.36in;gap:0 5pt}
+.md .mr .k{font-size:6.6pt;letter-spacing:.06em}
+.md .mr .w{font-size:5.6pt;letter-spacing:.02em;padding-left:4pt}
+.cmp{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.cmp>div{background:#fff;border:1pt solid var(--line);border-radius:9pt;padding:11pt 12pt}
+.cmp h3{margin:0 0 3pt;font-size:13pt}
+.cmp .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:6pt}
+.cmp p{font-size:9.2pt;line-height:1.4;margin:0 0 5pt}
+.mr .t .wl{border-bottom:0.6pt solid #CFC7B6 !important}
+html.bw .cmp>div,html.bw .meal,html.bw .idea>div,html.bw .shop>div{background:#fff}
+html.bw .rng>div{background:#fff;border:0.8pt solid #999}
+</style><style>
+.tk{display:grid;grid-template-columns:1fr;gap:0}
+.tk>div{display:grid;grid-template-columns:30pt 1fr 14pt;gap:8pt;align-items:center;padding:6pt 0;border-bottom:0.6pt solid var(--line)}
+.tk .n{font:600 19pt/1 var(--serif);color:var(--clay);text-align:center}
+.tk h3{margin:0;font-size:11.5pt}
+.tk p{margin:1pt 0 0;font-size:9.2pt;line-height:1.35}
+.tk i{width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;background:#fff}
+.ck3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4pt 16pt}
+.ck3 h3{margin:4pt 0 2pt;font-size:11.5pt}
+.ck3 ul.check{margin:0 0 6pt}
+.ck3 ul.check li{font-size:9pt;padding:2.6pt 0 2.6pt 17pt}
+.ck3 ul.check li::before{top:4pt;width:9pt;height:9pt}
+.ck2 ul.check li{font-size:9.6pt}
+.sea{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.sea>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.sea h3{margin:0 0 3pt;font-size:13pt}
+.sea .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.sea ul{margin:0;padding-left:13pt;font-size:9.2pt;line-height:1.4}
+.ms{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.ms>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;height:1.55in}
+.ms h3{margin:0 0 2pt;font-size:12pt}
+.ms .fl{height:20pt}
+.ms .wl{height:20pt}
+.hl{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt;margin-bottom:9pt}
+.hl .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.2pt solid var(--forest);padding-bottom:4pt}
+.hl .top h3{margin:0;font-size:12.5pt}
+.hl .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.hl .fl{height:21pt}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:8pt 16pt}
+.res>div{border-bottom:0.6pt solid var(--line);padding:6pt 0 8pt}
+.res h3{margin:0 0 2pt;font-size:12pt}
+.res p{margin:0;font-size:9.2pt;line-height:1.4}
+.res .u{font:600 8.4pt/1.3 var(--sans);color:var(--clay);margin-top:3pt}
+.sig{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.sig>div{border-top:2pt solid var(--forest);padding-top:6pt}
+.sig h3{margin:0 0 3pt;font-size:12pt}
+.sig ul{margin:0;padding-left:13pt;font-size:9.1pt;line-height:1.38}
+html.bw .sea>div,html.bw .ms>div,html.bw .hl{background:#fff}
+.page.fill{display:flex;flex-direction:column}
+.page.fill>*{flex:none}
+.page.fill>.notes{flex:1 1 0;min-height:0;margin-bottom:2pt;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 23pt,#CFC7B6 23pt,#CFC7B6 23.8pt)}
+.lead{font-size:13pt}
+.idea>div{padding:12pt 14pt}
+.idea h3{font-size:13.5pt}
+.idea p,.idea ul{font-size:10.2pt;line-height:1.48}
+ul.check li{font-size:10.2pt;padding:4.6pt 0 4.6pt 20pt}
+ul.check li::before{top:6pt}
+.ck3 ul.check li{font-size:9.8pt;padding:3.6pt 0 3.6pt 17pt}
+.ck3 h3{font-size:12.5pt;margin:8pt 0 3pt}
+.steps2 p{font-size:10.4pt}
+.combo p,.rng p,.cmp p,.res p{font-size:10pt;line-height:1.45}
+.sea ul,.sig ul{font-size:10pt;line-height:1.45}
+.sea>div{padding:12pt 14pt}
+ol.steps li{font-size:10.5pt}
+.tk p{font-size:9.8pt}
+.hl .fl{height:25pt}
+.ms>div{height:2.08in}
+.ms .wl{height:24pt}
+html.bw .page.fill>.notes{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 23pt,#999 23pt,#999 23.8pt)}
+</style><style>
+.cover.photo .cphoto{background-position:center 30%}
+.tbl td{font-size:10.2pt;padding:6pt 6pt}
+.tbl td:first-child{font-weight:600;color:var(--forest);white-space:nowrap}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.two>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.two h3{margin:0 0 4pt;font-size:13pt}
+.two p,.two ul{margin:0;font-size:10.6pt;line-height:1.5}
+.two ul{padding-left:14pt}
+.tag{display:inline-block;font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.wlog{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:10pt 13pt 8pt;height:4.42in;display:flex;flex-direction:column}
+.wlog+.wlog{margin-top:12pt}
+.wlog .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.4pt solid var(--forest);padding-bottom:4pt}
+.wlog .top h3{margin:0;font-size:13pt}
+.wlog .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.wlog .fl{height:22pt}
+.wlog .opts{font-size:8.6pt;margin-top:4pt}
+.wlog .ol{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin:7pt 0 0}
+.wlog .wl{height:21pt}
+.tally{display:grid;grid-template-columns:repeat(10,1fr);gap:6pt;margin-top:6pt}
+.tally div{height:0.5in;border:1pt solid #CFC7B6;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font:600 9pt/1 var(--serif);color:#A39C8D;width:0.5in;justify-self:center}
+.sk>div{display:grid;grid-template-columns:14pt 1fr 1.3in;gap:8pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;padding:7pt 0 4pt;font-size:10pt}
+.sk i{width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;background:#fff;align-self:center}
+.sk span.d{font:600 7pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--sage);text-align:right}
+.tr3 .fl{height:24pt}
+.sign{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.sign>div{border-top:2pt solid var(--forest);padding-top:6pt}
+.sign h3{margin:0 0 3pt;font-size:12pt}
+.sign p{margin:0;font-size:10.4pt;line-height:1.5}
+.t10 p{font-size:10.2pt;line-height:1.45}
+.lnt p{font-size:10.6pt;line-height:1.5}
+.wlog .nl{flex:1 1 0;min-height:0;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 21pt,#CFC7B6 21pt,#CFC7B6 21.8pt)}
+.tr3 .fl{height:36pt}
+.fl.fw{border-color:#6C7E6E;color:#F5F1EA}
+html.bw .fl.fw{color:#222;border-color:#999}
+.tally div{width:0.56in;height:0.56in}
+.sk>div{padding:9pt 0 5pt}
+html.bw .two>div,html.bw .wlog,html.bw .tally div{background:#fff}
+</style></head><body><section class="page cover photo fill"><div class="cphoto"></div><div class="cshade"></div><div class="brand" style="position:relative">HikeSupply Co.</div>
+<div class="art bwart"><svg width="500" height="320" viewBox="0 0 500 320" fill="none" stroke="#2C3B2E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0 230 L120 110 L180 160 L270 60 L380 170 L430 130 L500 190"/><path d="M245 88 l25 -28 l25 30 l-14 -6 l-11 10 l-12 -9z"/>
+<path d="M0 280 q120 -30 250 -10 t250 0"/>
+<ellipse cx="190" cy="296" rx="22" ry="9"/><ellipse cx="300" cy="286" rx="22" ry="9"/>
+<path d="M120 300 l6 -3 M150 296 l6 -3 M230 290 l6 -3 M260 288 l6 -3 M345 282 l6 -3 M375 280 l6 -3"/></svg></div>
+<div style="position:relative"><h1>Snowshoeing for Beginners</h1><p class="sub" style="max-width:6.2in">A plain guide to your first winter outings on snowshoes: when to use them, renting and sizing, what to wear, how to walk uphill and down, trail manners and staying safe, plus a day checklist, a trip plan and a winter trail log for 10 outings.</p>
+<div class="meta" style="margin-top:22pt"><span>20 printable pages</span><span>Miles and km, &deg;F and &deg;C</span><span>US and Canada</span></div></div></section><section class="page fill"><div class="kicker">Start here</div><h2>How to use this guide</h2>
+<p class="lead">Snowshoes let you walk on snow that would swallow your boots. If you can hike, you can snowshoe: this guide gets you through your first outings and gives you a place to record the whole season.</p>
+<div class="steps2">
+<div><div class="n">1</div><div><h3>Read the short guide</h3><p>Pages 3 to 10 cover when snowshoes help, renting and sizing, clothing, your first outing, how to walk, trail manners, cold and short days, and avalanche awareness.</p></div></div>
+<div><div class="n">2</div><div><h3>Print the checklists</h3><p>The day checklist (page 11) and the trip plan (page 12) are made to print before every outing. Leave the trip plan with someone at home.</p></div></div>
+<div><div class="n">3</div><div><h3>Set a season goal</h3><p>Page 13 is for your winter goals: how many outings, which new trails and which skills you want to try.</p></div></div>
+<div><div class="n">4</div><div><h3>Log every outing</h3><p>Pages 14 to 18 hold 10 outings: snow, temperature, distance, time, traction and what worked. By spring you will know your gear and your trails.</p></div></div></div>
+<div class="box" style="margin-top:14pt"><h3 style="margin-top:0">Print tips</h3><p style="margin:0">Print on US Letter or A4 at 100% (or "fit to page"). The printer-friendly file uses much less ink. Print the checklist, trip plan and log pages as often as you like for your own use. A clipboard or a page protector keeps the log dry in the car.</p></div>
+<div class="warn"><b>Winter is less forgiving.</b> Days are short, cold makes small problems bigger and trails can close. Check the official site of the park or forest before every outing, start small, and turn back early rather than late.</div>
+<div class="lab" style="margin-top:8pt">My first snowshoe outing is planned for</div><div class="wl"></div><div class="folio"><span>Snowshoeing for Beginners</span><span>2</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">The basics</div><h2>Snowshoes, spikes or just boots?</h2></div><div class="r">Match the traction<br>to the snow</div></div>
+<p class="lead">Snowshoes spread your weight over a bigger area so you float on deep, soft snow instead of sinking. They are not the answer for every winter trail.</p>
+<div class="two">
+<div><span class="tag">Snowshoes work best</span><h3>Deep or soft snow</h3><ul><li>Fresh or unpacked snow where your boots sink in past the ankle</li><li>Trails after a storm, before anyone has packed them down</li><li>Marked snowshoe routes and meadows with a good snow cover</li><li>Most modern snowshoes have metal teeth (crampons) underneath that grip on firm snow too</li></ul></div>
+<div><span class="tag">Spikes work best</span><h3>Packed snow and ice</h3><ul><li>Busy trails where snow is packed hard by many feet</li><li>Icy patches, frozen puddles and refrozen slush</li><li>Thin snow over rock or roots</li><li>Traction like chain ice cleats is lighter and easier to walk in here than snowshoes</li></ul></div></div>
+<h3>A simple test at the trailhead</h3>
+<table class="tbl"><tr><th>What you see</th><th>What to use</th></tr>
+<tr><td>Boots sink in past the ankle</td><td>Snowshoes. Walking without them is tiring and leaves deep holes ("postholes") that make the trail worse for others.</td></tr>
+<tr><td>Packed, firm snow</td><td>Boots with traction (spikes or cleats). Carry snowshoes if deep snow may come higher up.</td></tr>
+<tr><td>Ice or hard refrozen crust</td><td>Spikes or cleats. On steep, icy slopes neither is enough: that is terrain for trained people with crampons and an ice axe.</td></tr>
+<tr><td>Mixed: packed below, deep above</td><td>Start in spikes and carry snowshoes, or the other way round. Change when the snow changes.</td></tr></table>
+<div class="box"><p style="margin:0">Many winter hikers carry both. Snow changes during the day: soft in the afternoon sun, icy again when shade comes back.</p></div><div class="lab" style="margin-top:10pt">My notes</div><div class="notes"></div><div class="folio"><span>Snowshoeing for Beginners</span><span>3</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Gear</div><h2>Renting or buying, and sizing</h2></div><div class="r">Rent first, buy<br>when you know</div></div>
+<p class="lead">Rent for your first two or three outings. Many outdoor shops, Nordic ski centers and some parks rent snowshoes, often with poles.</p>
+<h3>What to ask at the rental shop</h3>
+<ul class="check" style="columns:2;column-gap:20pt">
+<li>Is this size right for my weight with my pack?</li><li>Do the bindings fit my winter boots?</li><li>Do they have heel lifts for climbing?</li><li>Do they have crampons underneath?</li><li>Are poles with snow baskets included?</li><li>How do I tighten and release the bindings?</li><li>When must I bring them back?</li><li>What does it cost per day, and for a weekend?</li></ul>
+<h3>Sizing: go by total weight, not body weight</h3>
+<p>Every snowshoe maker publishes a load range for each size. Add your body weight, your clothes and your pack, and pick the size whose range fits. Longer and wider snowshoes float better in deep powder but are heavier and harder to turn.</p>
+<table class="tbl"><tr><th>Typical length</th><th>Typical total load</th><th>Good for</th></tr>
+<tr><td>21 to 22 in (53 to 56 cm)</td><td>up to about 150 to 180 lb (68 to 82 kg)</td><td>Lighter hikers, packed trails, rolling terrain</td></tr>
+<tr><td>25 in (about 64 cm)</td><td>about 150 to 220 lb (68 to 100 kg)</td><td>Most adults on trails and mixed snow</td></tr>
+<tr><td>30 in (about 76 cm) and up</td><td>about 200 to 280 lb (90 to 127 kg)</td><td>Heavier loads and deep, light powder</td></tr></table>
+<p class="small">These are only typical ranges. Ranges differ from brand to brand: always check the maker's chart or the rental shop's advice for the exact model.</p>
+<div class="two" style="margin-top:6pt">
+<div><h3>Snow type matters</h3><p>Light, dry powder needs more surface to keep you up. Wet, heavy snow and packed trails hold you up with a smaller snowshoe.</p></div>
+<div><h3>Before you buy</h3><p>Note on your log pages (14 to 18) which size felt right and in what snow. That tells you what to buy.</p></div></div><div class="folio"><span>Snowshoeing for Beginners</span><span>4</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Clothing</div><h2>What to wear</h2></div><div class="r">Dress in layers,<br>start a little cool</div></div>
+<p class="lead">Snowshoeing is hard work, so you warm up fast. The goal is to stay dry: sweat chills you as soon as you stop.</p>
+<div class="two">
+<div><h3>Layers on top</h3><ul><li>Base layer of merino wool or synthetic, never cotton</li><li>Warm mid layer: fleece or a light insulated jacket</li><li>Wind and waterproof shell</li><li>A warm puffy jacket in the pack for stops</li></ul></div>
+<div><h3>Legs</h3><ul><li>Synthetic or wool base layer on cold days</li><li>Water-resistant hiking or soft-shell pants</li><li>Waterproof pants in wet snow</li><li>Gaiters keep snow out of your boots</li></ul></div>
+<div><h3>Feet</h3><ul><li>Waterproof, insulated winter boots that fit the bindings</li><li>Wool or synthetic socks, plus a dry spare pair</li><li>Boots not laced too tight: tight boots get cold</li></ul></div>
+<div><h3>Hands, head and eyes</h3><ul><li>Thin gloves for moving, warm mittens for stops</li><li>Warm hat and a neck gaiter or buff</li><li>Sunglasses: snow reflects a lot of sunlight</li><li>Sunscreen and lip balm, even in winter</li></ul></div></div>
+<h3>A starting point by temperature</h3>
+<table class="tbl"><tr><th>Temperature</th><th>While moving</th><th>Add when you stop</th></tr>
+<tr><td>32 to 40 &deg;F (0 to 4 &deg;C)</td><td>Base layer, light mid layer, shell in the pack</td><td>Warm jacket, hat</td></tr>
+<tr><td>15 to 32 &deg;F (&minus;9 to 0 &deg;C)</td><td>Base layer, mid layer, shell when windy</td><td>Puffy jacket, mittens</td></tr>
+<tr><td>Below 15 &deg;F (&minus;9 &deg;C) or strong wind</td><td>Warmer base and mid layers, shell, face cover</td><td>Everything, and keep the stop short</td></tr></table>
+<p class="small">Everyone feels cold differently. Wind makes it feel much colder: check the wind chill in the forecast, not only the temperature.</p><div class="lab" style="margin-top:10pt">My notes</div><div class="notes"></div><div class="folio"><span>Snowshoeing for Beginners</span><span>5</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Plan</div><h2>Your first outing</h2></div><div class="r">Short, marked,<br>and back early</div></div>
+<p class="lead">Choose a short, easy trail for the first time: you will be slower than in summer and use more energy than you expect.</p>
+<div class="t10">
+<div><div class="n">1</div><div><h3>Pick a marked trail</h3><p>A groomed or marked snowshoe trail at a Nordic center, state or provincial park, or national forest is ideal. Look for flat or gently rolling terrain.</p></div></div>
+<div><div class="n">2</div><div><h3>Keep it short</h3><p>About 1 to 3 miles (2 to 5 km) is plenty. Many beginners cover about 1 to 2 miles (1.5 to 3 km) per hour on packed snow, and less when breaking trail.</p></div></div>
+<div><div class="n">3</div><div><h3>Check the official site</h3><p>Look at the park or forest website for snow conditions, closures, road access, parking and whether snowshoeing is allowed. Winter roads and gates often close.</p></div></div>
+<div><div class="n">4</div><div><h3>Check the forecast</h3><p>Temperature, wind chill and new snow. Skip the day if a storm is coming or it is far colder than you are dressed for.</p></div></div>
+<div><div class="n">5</div><div><h3>Set a turnaround time</h3><p>Decide before you start when you will turn back, whatever happens. Leave enough time to be at the car well before sunset.</p></div></div>
+<div><div class="n">6</div><div><h3>Go with someone</h3><p>Bring a friend for the first outings, or join a guided walk. Many parks and centers run them in winter.</p></div></div></div>
+<div class="box" style="margin-top:12pt"><h3 style="margin-top:0">At the trailhead</h3><p style="margin:0">Put the snowshoes on where the snow starts. Set the bindings snug around your boots with the ball of your foot over the pivot point. Adjust your poles a little shorter for uphill, a little longer for downhill. Take a short test walk near the car and tighten anything that slips.</p></div>
+<div class="lab">Trails I want to try first</div><div class="notes"></div><div class="folio"><span>Snowshoeing for Beginners</span><span>6</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Skills</div><h2>How to walk on snowshoes</h2></div><div class="r">Practise on easy<br>ground first</div></div>
+<div class="lnt">
+<div><div class="n">1</div><div><h3>Walking on the flat</h3><p>Walk with a slightly wider stance than normal so the frames do not hit each other. Lift each foot a little and let the tail drag. Use your poles as in hiking, with snow baskets on.</p></div></div>
+<div><div class="n">2</div><div><h3>Going uphill</h3><p>Lean slightly forward and kick the toe of the snowshoe into the slope so the front crampon bites. On long climbs, flip up the heel lifts to save your calves. Take shorter steps and slow down.</p></div></div>
+<div><div class="n">3</div><div><h3>Going downhill</h3><p>Keep your knees bent and your weight slightly back, and step down heel first so the crampons grip. Lower the heel lifts. Use your poles in front of you. Take it slow: downhill is where most falls happen.</p></div></div>
+<div><div class="n">4</div><div><h3>Crossing a slope</h3><p>Kick the uphill edge of each snowshoe into the snow to make a flat step. Keep your weight on the uphill side. If the slope feels too steep, go around it or turn back.</p></div></div>
+<div><div class="n">5</div><div><h3>Turning around</h3><p>On the flat, walk in a small half circle. On a slope, make the turn on a flatter spot, step by step, instead of crossing the tails.</p></div></div>
+<div><div class="n">6</div><div><h3>Breaking trail</h3><p>Walking through fresh, deep snow is hard work. In a group, take turns at the front and let the leader drop back to rest.</p></div></div></div>
+<div class="box forest" style="margin-top:12pt"><h3>Getting up after a fall</h3><p style="margin:0">Falls in soft snow are common and usually soft. Roll onto your side or back and turn so your snowshoes are below you and across the slope. Take the pack off if it pins you. Get onto your knees, then use your poles (or both poles laid crossed on the snow as a platform) to push yourself up. Shake the snow out of your sleeves before you go on.</p></div><div class="lab" style="margin-top:10pt">My notes</div><div class="notes"></div><div class="folio"><span>Snowshoeing for Beginners</span><span>7</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Etiquette</div><h2>Trail manners in winter</h2></div><div class="r">Share the snow<br>with everyone</div></div>
+<p class="lead">Winter trails are shared by snowshoers, skiers, winter hikers, fat bikes and sometimes snowmobiles. A few simple habits keep everyone happy.</p>
+<div class="sign">
+<div><h3>Stay off ski tracks</h3><p>Groomed cross-country ski tracks take hours to make. Never walk on the set track grooves. Walk beside them, or on the trails marked for snowshoes.</p></div>
+<div><h3>Follow trail signs</h3><p>Some trails are only for skiers, some only for snowshoes, some are shared. Read the trailhead signs and the park map.</p></div>
+<div><h3>Make room</h3><p>Step aside for skiers coming downhill: they cannot stop as easily as you can. Walk single file on narrow trails.</p></div>
+<div><h3>Dogs only where allowed</h3><p>Many winter and groomed trails do not allow dogs. Where they are allowed, keep them on a leash and pick up after them.</p></div>
+<div><h3>Leave No Trace</h3><p>Pack out all trash, even tissues and food scraps. Use the restroom at the trailhead. Give wildlife lots of space: winter is a hard time for animals.</p></div>
+<div><h3>Pay the fee</h3><p>Nordic centers and some parks charge a trail fee or need a pass. The fee pays for grooming and parking.</p></div></div>
+<div class="warn" style="margin-top:14pt"><b>Hunting seasons.</b> In some areas hunting seasons run into winter. Check the state or provincial wildlife agency for dates, and wear bright colours like blaze orange in areas where hunting is allowed.</div>
+<div class="lab" style="margin-top:6pt">Trails near me where snowshoes are allowed</div><div class="notes"></div><div class="folio"><span>Snowshoeing for Beginners</span><span>8</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Safety</div><h2>Cold and short days</h2></div><div class="r">Plan around<br>daylight</div></div>
+<p class="lead">In December there may be only nine or ten hours of daylight, and fewer in the north. Cold drains batteries, freezes water and turns a small delay into a problem.</p>
+<div class="two">
+<div><h3>Plan around daylight</h3><ul><li>Check the sunset time and plan to be back at the car at least an hour before</li><li>Set a turnaround time and keep it</li><li>Carry a headlamp with fresh or charged batteries, even on short outings</li></ul></div>
+<div><h3>Keep water drinkable</h3><ul><li>Insulated bottle with a warm drink</li><li>Carry bottles upside down: water freezes at the top first, so the lid stays clear</li><li>Hoses on hydration packs freeze easily in the cold</li><li>Drink and eat often: cold burns energy</li></ul></div>
+<div><h3>Keep your phone warm</h3><ul><li>Cold drains batteries fast: keep the phone in an inside pocket</li><li>Download the trail map before you go</li><li>Carry a small power bank</li></ul></div>
+<div><h3>Stay dry</h3><ul><li>Open the jacket or take off a layer before you sweat</li><li>Change into dry socks or gloves if they get wet</li><li>Put the warm jacket on as soon as you stop</li></ul></div></div>
+<div class="warn" style="margin-top:12pt"><b>Signs to stop, warm up and head back:</b> shivering that will not stop; numb, white or waxy patches of skin on the face, fingers or toes; clumsy hands; stumbling; slurred speech; confusion or unusual tiredness in anyone in the group. Get out of the wind, add dry layers, share warm drinks and food, and go back to the car. These can be signs of frostbite or hypothermia: if they get worse or do not improve, call 911 (US and Canada) and get medical help.</div>
+<p class="small">This is general outdoor information, not medical advice. For more, see the cold weather pages of the CDC (cdc.gov) and the Government of Canada (canada.ca), and the National Weather Service (weather.gov) or Environment Canada (weather.gc.ca) for forecasts and wind chill.</p><div class="lab" style="margin-top:10pt">My notes</div><div class="notes"></div><div class="folio"><span>Snowshoeing for Beginners</span><span>9</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Safety</div><h2>Avalanche awareness</h2></div><div class="r">Beginners stay<br>out of avalanche terrain</div></div>
+<p class="lead">Avalanches can happen anywhere there is enough snow on a steep enough slope. A beginner's job is simple: stay out of avalanche terrain.</p>
+<div class="box forest"><h3>The rule for this guide</h3><p style="margin:0">Choose trails that stay in gentle, open or wooded terrain, away from steep slopes above and below you. Do not go into avalanche terrain unless you have avalanche training, the right rescue gear (transceiver, probe and shovel) and partners who know how to use it.</p></div>
+<div class="two" style="margin-top:6pt">
+<div><h3>What avalanche terrain looks like</h3><ul><li>Open slopes steeper than about 30 degrees</li><li>The flat runout zone at the bottom of those slopes</li><li>Gullies, bowls and cornices on ridges</li><li>Paths cleared of trees by past slides</li></ul></div>
+<div><h3>Summer trails can be different in winter</h3><p>A trail that is safe in July can cross avalanche paths in January. Use trails the park or forest marks for winter use, and read its winter page.</p></div>
+<div><h3>Check the forecast</h3><p>In the US, find your regional avalanche center at avalanche.org. In Canada, check Avalanche Canada at avalanche.ca. Some parks post their own avalanche information.</p></div>
+<div><h3>Take a course</h3><p>If you want to go beyond marked trails, take a recognised avalanche course first. Avalanche.org and Avalanche Canada list training providers.</p></div></div>
+<h3>Signs of unstable snow: turn around</h3>
+<ul class="check" style="columns:2;column-gap:20pt">
+<li>Recent avalanches on nearby slopes</li><li>Cracks shooting out from your snowshoes</li><li>"Whumpf" sounds as the snow settles</li><li>Lots of new snow or strong wind in the last day or two</li><li>Fast warming or rain on snow</li><li>An avalanche warning for the area</li></ul><div class="lab" style="margin-top:10pt">My notes</div><div class="notes"></div><div class="folio"><span>Snowshoeing for Beginners</span><span>10</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Printable checklist</div><h2>Snowshoe day checklist</h2></div><div class="r">Pack the night<br>before</div></div>
+<div class="ck3">
+<div><h3>Traction and travel</h3><ul class="check"><li>Snowshoes, bindings checked</li><li>Poles with snow baskets</li><li>Spikes or ice cleats</li><li>Trail map, downloaded or paper</li><li>Phone, charged</li><li>Small power bank</li><li>Headlamp and spare batteries</li><li>Trip plan left with someone (page 12)</li><li>Park pass or trail fee</li></ul></div>
+<div><h3>Clothing</h3><ul class="check"><li>Base layer (no cotton)</li><li>Mid layer</li><li>Wind and waterproof shell</li><li>Warm puffy jacket for stops</li><li>Gaiters</li><li>Insulated waterproof boots</li><li>Spare wool socks</li><li>Gloves and warm mittens</li><li>Hat and neck gaiter</li><li>Sunglasses or goggles</li></ul></div>
+<div><h3>Food, water, safety</h3><ul class="check"><li>Insulated bottle, warm drink</li><li>Extra water</li><li>Snacks that do not freeze hard</li><li>Sunscreen and lip balm</li><li>First-aid kit</li><li>Emergency blanket or bivy</li><li>Hand warmers</li><li>Whistle</li><li>Sit pad</li><li>Trash bag</li></ul></div></div>
+<div class="box" style="margin-top:10pt"><h3 style="margin-top:0">In the car</h3><p style="margin:0">Dry clothes and socks, a warm drink in a thermos, a snow brush and small shovel, a blanket, and enough fuel. Winter roads can close or slow down.</p></div>
+<div class="lab">Also bring</div><div class="notes"></div><div class="folio"><span>Snowshoeing for Beginners</span><span>11</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Fill in</div><h2>Trip plan</h2></div><div class="r">Leave a copy<br>with someone</div></div>
+<div class="tr3"><div class="f2"><div class="fl">Name(s)</div><div class="fl">Date</div>
+<div class="fl">Park or forest</div><div class="fl">Trailhead</div>
+<div class="fl">Route</div><div class="fl">Distance <span class="u"><b></b>mi / <b></b>km</span></div>
+<div class="fl">Car make, colour, plate</div><div class="fl">Phone number(s)</div></div>
+<div class="lab" style="margin-top:12pt">Timing</div>
+<div class="f3"><div class="fl">Start time</div><div class="fl">Turnaround time</div><div class="fl">Back at car by</div>
+<div class="fl">Sunset</div><div class="fl">Home by</div><div class="fl">Check-in with</div></div>
+<div class="lab" style="margin-top:12pt">Conditions</div>
+<div class="f3"><div class="fl">High <span class="u"><b></b>&deg;F/&deg;C</span></div><div class="fl">Low <span class="u"><b></b>&deg;F/&deg;C</span></div><div class="fl">Wind chill</div>
+<div class="fl">New snow</div><div class="fl">Avalanche rating</div><div class="fl">Road status</div></div>
+<div class="lab" style="margin-top:12pt">We are carrying</div>
+<div class="opts"><span>Snowshoes</span><span>Spikes</span><span>Headlamps</span><span>First-aid kit</span><span>Emergency blanket</span><span>Extra layers</span><span>Power bank</span><span>Map</span></div>
+<div class="lab" style="margin-top:12pt">Plan B if the trail is closed or conditions are bad</div><div class="wl"></div><div class="wl"></div></div>
+<div class="box forest" style="margin-top:14pt"><h3>If we are not back</h3><p style="margin:0 0 8pt">If you have not heard from us by this time, call 911 (US and Canada) or the park or forest office and give them this page.</p>
+<div class="fl fw">Call for help if no word by</div><div class="fl fw">Park or forest office phone</div></div><div class="folio"><span>Snowshoeing for Beginners</span><span>12</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Goals</div><h2>My snowshoe season</h2></div><div class="r">Winter</div></div>
+<div class="f2"><div class="fl">Season</div><div class="fl">Goal: number of outings</div></div>
+<div class="lab" style="margin-top:12pt">Tick off each outing</div>
+<div class="tally"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div><div>14</div><div>15</div><div>16</div><div>17</div><div>18</div><div>19</div><div>20</div></div>
+<div class="lab" style="margin-top:14pt">New trails I want to snowshoe</div>
+<div class="wl"></div><div class="wl"></div><div class="wl"></div><div class="wl"></div>
+<div class="lab" style="margin-top:14pt">Skills and firsts to try</div>
+<div class="sk">
+<div><i></i><span>Use the heel lifts on a long climb</span><span class="d">Date</span></div>
+<div><i></i><span>Break trail after fresh snow</span><span class="d">Date</span></div>
+<div><i></i><span>Get up from a fall without help</span><span class="d">Date</span></div>
+<div><i></i><span>Join a guided snowshoe walk</span><span class="d">Date</span></div>
+<div><i></i><span>Snowshoe at sunrise (back well before dark)</span><span class="d">Date</span></div>
+<div><i></i><span>Take a friend on their first outing</span><span class="d">Date</span></div>
+<div><i></i><span>Try a new park or forest</span><span class="d">Date</span></div>
+<div><i></i><span>Learn avalanche basics (a free online course or talk)</span><span class="d">Date</span></div></div>
+<div class="tot" style="margin-top:14pt"><div>Outings</div><div>Total miles / km</div><div>New trails</div><div>Best day</div></div><div class="folio"><span>Snowshoeing for Beginners</span><span>13</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Winter trail log</div><h2>My outings</h2></div><div class="r">Outings 1 and 2</div></div><div class="wlog"><div class="top"><h3>Outing 1</h3><span>Date ______________</span></div>
+<div class="f2"><div class="fl">Trail</div><div class="fl">Park or area</div>
+<div class="fl">Distance <span class="u"><b></b>mi / <b></b>km</span></div><div class="fl">Time on trail</div>
+<div class="fl">Temperature <span class="u"><b></b>&deg;F / <b></b>&deg;C</span></div><div class="fl">Climb <span class="u"><b></b>ft / <b></b>m</span></div></div>
+<div class="ol">Snow</div><div class="opts"><span>Powder</span><span>Packed</span><span>Wet / heavy</span><span>Crust</span><span>Ice</span></div>
+<div class="ol">Traction used</div><div class="opts"><span>Snowshoes</span><span>Spikes / cleats</span><span>Boots only</span></div>
+<div class="f2"><div class="fl">Who came</div><div class="fl">Snowshoe size</div></div>
+<div class="fl">What worked</div><div class="fl">Next time</div><div class="nl"></div></div><div class="wlog"><div class="top"><h3>Outing 2</h3><span>Date ______________</span></div>
+<div class="f2"><div class="fl">Trail</div><div class="fl">Park or area</div>
+<div class="fl">Distance <span class="u"><b></b>mi / <b></b>km</span></div><div class="fl">Time on trail</div>
+<div class="fl">Temperature <span class="u"><b></b>&deg;F / <b></b>&deg;C</span></div><div class="fl">Climb <span class="u"><b></b>ft / <b></b>m</span></div></div>
+<div class="ol">Snow</div><div class="opts"><span>Powder</span><span>Packed</span><span>Wet / heavy</span><span>Crust</span><span>Ice</span></div>
+<div class="ol">Traction used</div><div class="opts"><span>Snowshoes</span><span>Spikes / cleats</span><span>Boots only</span></div>
+<div class="f2"><div class="fl">Who came</div><div class="fl">Snowshoe size</div></div>
+<div class="fl">What worked</div><div class="fl">Next time</div><div class="nl"></div></div><div class="folio"><span>Snowshoeing for Beginners</span><span>14</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Winter trail log</div><h2>My outings</h2></div><div class="r">Outings 3 and 4</div></div><div class="wlog"><div class="top"><h3>Outing 3</h3><span>Date ______________</span></div>
+<div class="f2"><div class="fl">Trail</div><div class="fl">Park or area</div>
+<div class="fl">Distance <span class="u"><b></b>mi / <b></b>km</span></div><div class="fl">Time on trail</div>
+<div class="fl">Temperature <span class="u"><b></b>&deg;F / <b></b>&deg;C</span></div><div class="fl">Climb <span class="u"><b></b>ft / <b></b>m</span></div></div>
+<div class="ol">Snow</div><div class="opts"><span>Powder</span><span>Packed</span><span>Wet / heavy</span><span>Crust</span><span>Ice</span></div>
+<div class="ol">Traction used</div><div class="opts"><span>Snowshoes</span><span>Spikes / cleats</span><span>Boots only</span></div>
+<div class="f2"><div class="fl">Who came</div><div class="fl">Snowshoe size</div></div>
+<div class="fl">What worked</div><div class="fl">Next time</div><div class="nl"></div></div><div class="wlog"><div class="top"><h3>Outing 4</h3><span>Date ______________</span></div>
+<div class="f2"><div class="fl">Trail</div><div class="fl">Park or area</div>
+<div class="fl">Distance <span class="u"><b></b>mi / <b></b>km</span></div><div class="fl">Time on trail</div>
+<div class="fl">Temperature <span class="u"><b></b>&deg;F / <b></b>&deg;C</span></div><div class="fl">Climb <span class="u"><b></b>ft / <b></b>m</span></div></div>
+<div class="ol">Snow</div><div class="opts"><span>Powder</span><span>Packed</span><span>Wet / heavy</span><span>Crust</span><span>Ice</span></div>
+<div class="ol">Traction used</div><div class="opts"><span>Snowshoes</span><span>Spikes / cleats</span><span>Boots only</span></div>
+<div class="f2"><div class="fl">Who came</div><div class="fl">Snowshoe size</div></div>
+<div class="fl">What worked</div><div class="fl">Next time</div><div class="nl"></div></div><div class="folio"><span>Snowshoeing for Beginners</span><span>15</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Winter trail log</div><h2>My outings</h2></div><div class="r">Outings 5 and 6</div></div><div class="wlog"><div class="top"><h3>Outing 5</h3><span>Date ______________</span></div>
+<div class="f2"><div class="fl">Trail</div><div class="fl">Park or area</div>
+<div class="fl">Distance <span class="u"><b></b>mi / <b></b>km</span></div><div class="fl">Time on trail</div>
+<div class="fl">Temperature <span class="u"><b></b>&deg;F / <b></b>&deg;C</span></div><div class="fl">Climb <span class="u"><b></b>ft / <b></b>m</span></div></div>
+<div class="ol">Snow</div><div class="opts"><span>Powder</span><span>Packed</span><span>Wet / heavy</span><span>Crust</span><span>Ice</span></div>
+<div class="ol">Traction used</div><div class="opts"><span>Snowshoes</span><span>Spikes / cleats</span><span>Boots only</span></div>
+<div class="f2"><div class="fl">Who came</div><div class="fl">Snowshoe size</div></div>
+<div class="fl">What worked</div><div class="fl">Next time</div><div class="nl"></div></div><div class="wlog"><div class="top"><h3>Outing 6</h3><span>Date ______________</span></div>
+<div class="f2"><div class="fl">Trail</div><div class="fl">Park or area</div>
+<div class="fl">Distance <span class="u"><b></b>mi / <b></b>km</span></div><div class="fl">Time on trail</div>
+<div class="fl">Temperature <span class="u"><b></b>&deg;F / <b></b>&deg;C</span></div><div class="fl">Climb <span class="u"><b></b>ft / <b></b>m</span></div></div>
+<div class="ol">Snow</div><div class="opts"><span>Powder</span><span>Packed</span><span>Wet / heavy</span><span>Crust</span><span>Ice</span></div>
+<div class="ol">Traction used</div><div class="opts"><span>Snowshoes</span><span>Spikes / cleats</span><span>Boots only</span></div>
+<div class="f2"><div class="fl">Who came</div><div class="fl">Snowshoe size</div></div>
+<div class="fl">What worked</div><div class="fl">Next time</div><div class="nl"></div></div><div class="folio"><span>Snowshoeing for Beginners</span><span>16</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Winter trail log</div><h2>My outings</h2></div><div class="r">Outings 7 and 8</div></div><div class="wlog"><div class="top"><h3>Outing 7</h3><span>Date ______________</span></div>
+<div class="f2"><div class="fl">Trail</div><div class="fl">Park or area</div>
+<div class="fl">Distance <span class="u"><b></b>mi / <b></b>km</span></div><div class="fl">Time on trail</div>
+<div class="fl">Temperature <span class="u"><b></b>&deg;F / <b></b>&deg;C</span></div><div class="fl">Climb <span class="u"><b></b>ft / <b></b>m</span></div></div>
+<div class="ol">Snow</div><div class="opts"><span>Powder</span><span>Packed</span><span>Wet / heavy</span><span>Crust</span><span>Ice</span></div>
+<div class="ol">Traction used</div><div class="opts"><span>Snowshoes</span><span>Spikes / cleats</span><span>Boots only</span></div>
+<div class="f2"><div class="fl">Who came</div><div class="fl">Snowshoe size</div></div>
+<div class="fl">What worked</div><div class="fl">Next time</div><div class="nl"></div></div><div class="wlog"><div class="top"><h3>Outing 8</h3><span>Date ______________</span></div>
+<div class="f2"><div class="fl">Trail</div><div class="fl">Park or area</div>
+<div class="fl">Distance <span class="u"><b></b>mi / <b></b>km</span></div><div class="fl">Time on trail</div>
+<div class="fl">Temperature <span class="u"><b></b>&deg;F / <b></b>&deg;C</span></div><div class="fl">Climb <span class="u"><b></b>ft / <b></b>m</span></div></div>
+<div class="ol">Snow</div><div class="opts"><span>Powder</span><span>Packed</span><span>Wet / heavy</span><span>Crust</span><span>Ice</span></div>
+<div class="ol">Traction used</div><div class="opts"><span>Snowshoes</span><span>Spikes / cleats</span><span>Boots only</span></div>
+<div class="f2"><div class="fl">Who came</div><div class="fl">Snowshoe size</div></div>
+<div class="fl">What worked</div><div class="fl">Next time</div><div class="nl"></div></div><div class="folio"><span>Snowshoeing for Beginners</span><span>17</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Winter trail log</div><h2>My outings</h2></div><div class="r">Outings 9 and 10</div></div><div class="wlog"><div class="top"><h3>Outing 9</h3><span>Date ______________</span></div>
+<div class="f2"><div class="fl">Trail</div><div class="fl">Park or area</div>
+<div class="fl">Distance <span class="u"><b></b>mi / <b></b>km</span></div><div class="fl">Time on trail</div>
+<div class="fl">Temperature <span class="u"><b></b>&deg;F / <b></b>&deg;C</span></div><div class="fl">Climb <span class="u"><b></b>ft / <b></b>m</span></div></div>
+<div class="ol">Snow</div><div class="opts"><span>Powder</span><span>Packed</span><span>Wet / heavy</span><span>Crust</span><span>Ice</span></div>
+<div class="ol">Traction used</div><div class="opts"><span>Snowshoes</span><span>Spikes / cleats</span><span>Boots only</span></div>
+<div class="f2"><div class="fl">Who came</div><div class="fl">Snowshoe size</div></div>
+<div class="fl">What worked</div><div class="fl">Next time</div><div class="nl"></div></div><div class="wlog"><div class="top"><h3>Outing 10</h3><span>Date ______________</span></div>
+<div class="f2"><div class="fl">Trail</div><div class="fl">Park or area</div>
+<div class="fl">Distance <span class="u"><b></b>mi / <b></b>km</span></div><div class="fl">Time on trail</div>
+<div class="fl">Temperature <span class="u"><b></b>&deg;F / <b></b>&deg;C</span></div><div class="fl">Climb <span class="u"><b></b>ft / <b></b>m</span></div></div>
+<div class="ol">Snow</div><div class="opts"><span>Powder</span><span>Packed</span><span>Wet / heavy</span><span>Crust</span><span>Ice</span></div>
+<div class="ol">Traction used</div><div class="opts"><span>Snowshoes</span><span>Spikes / cleats</span><span>Boots only</span></div>
+<div class="f2"><div class="fl">Who came</div><div class="fl">Snowshoe size</div></div>
+<div class="fl">What worked</div><div class="fl">Next time</div><div class="nl"></div></div><div class="folio"><span>Snowshoeing for Beginners</span><span>18</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Before every outing</div><h2>Official sources</h2></div><div class="r">Check these,<br>not old posts</div></div>
+<p class="lead">Conditions change week to week in winter. These official sites have the current word on closures, snow and safety.</p>
+<div class="res">
+<div><h3>National Park Service</h3><p>Each park's page has alerts, winter road closures and where snowshoeing is allowed. Some parks run ranger-led snowshoe walks.</p><div class="u">nps.gov</div></div>
+<div><h3>US Forest Service</h3><p>National forest pages list winter trails, sno-parks, road status and permits.</p><div class="u">fs.usda.gov</div></div>
+<div><h3>Parks Canada</h3><p>Trail conditions, winter closures and avalanche information for Canada's national parks.</p><div class="u">parks.canada.ca</div></div>
+<div><h3>State and provincial parks</h3><p>Many have groomed or marked winter trails and rent snowshoes. Check your state or provincial parks website.</p><div class="u">Your state or province</div></div>
+<div><h3>Avalanche forecasts, US</h3><p>Find your regional avalanche center, the daily forecast and training providers.</p><div class="u">avalanche.org</div></div>
+<div><h3>Avalanche forecasts, Canada</h3><p>Avalanche Canada forecasts, trip planning and courses.</p><div class="u">avalanche.ca</div></div>
+<div><h3>Weather</h3><p>Forecasts, wind chill and winter storm warnings.</p><div class="u">weather.gov &middot; weather.gc.ca</div></div>
+<div><h3>Cold weather health</h3><p>Frostbite and hypothermia: signs and what to do.</p><div class="u">cdc.gov &middot; canada.ca</div></div>
+<div><h3>Leave No Trace</h3><p>The seven principles, including winter travel tips.</p><div class="u">lnt.org</div></div>
+<div><h3>Wildlife agencies</h3><p>Hunting season dates and where to wear blaze orange.</p><div class="u">Your state or province</div></div></div>
+<div class="lab" style="margin-top:12pt">My local sources and phone numbers</div><div class="notes"></div><div class="folio"><span>Snowshoeing for Beginners</span><span>19</span></div></section><section class="page back fill"><div class="brand">HikeSupply Co.</div>
+<div><h2>Keep going all winter</h2>
+<div class="bk" style="margin-top:14pt">
+<div><h3>Winter Hiking Guide &amp; Cold-Weather Checklist</h3><p>Our full guide to winter hiking: layering, cold, short days and safety, with checklists.</p><div class="u">hikesupplyco.com</div></div>
+<div><h3>Chain Ice Cleats</h3><p>Stainless steel spikes that slip over your boots, for packed snow and icy trails where snowshoes are too much.</p><div class="u">hikesupplyco.com</div></div></div>
+<p style="margin-top:22pt;font-size:11pt;max-width:6.4in">Thank you for buying from a small hiking shop. If this guide helped you, we would love to hear about your first snowshoe outing.</p></div>
+<div><p style="font-size:8.6pt;max-width:6.6in">This guide gives general outdoor information, not medical or avalanche safety training. Check the official website of the park or forest and the weather and avalanche forecasts before every outing, follow the snowshoe maker's instructions, and stay within your experience. For personal use: print as many copies as you like for yourself and your own household. Cover photo: Simon Migaj / Pexels.</p>
+<p style="font-size:10pt;margin:0;font-weight:600;color:#F5F1EA">hikesupplyco.com</p></div></section></body></html>
