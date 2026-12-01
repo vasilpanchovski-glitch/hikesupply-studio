@@ -1,0 +1,203 @@
+{
+ "date": "2026-12-01",
+ "previous": "2026-11-25",
+ "group": "a",
+ "note": "Group A, Giving Tuesday (last day of the Black Friday sales). Compared with the last group A run (Nov 25). This run could not open pages directly (no approval for direct page fetches in an unattended run), so only pages that came up in web search were read. We're in the Rockies, Traverse with Tonia (Payhip) and MarcisShoppe could not be read: left empty, not guessed. Cascade Mountain Tech: only an older public long-term review. Empty fields mean the page did not show the number.",
+ "sellers": [
+  {
+   "name": "We're in the Rockies",
+   "products": [],
+   "offers": [],
+   "notes": "not readable this run; Nov 25 banner said Black Friday sale ends Dec 1"
+  },
+  {
+   "name": "Traverse with Tonia (Payhip)",
+   "products": [],
+   "offers": [],
+   "notes": "not readable this run"
+  },
+  {
+   "name": "Montem",
+   "shop": {
+    "free_shipping_over": 100
+   },
+   "products": [
+    {
+     "title": "The All Tips Bundle",
+     "price": 20.76,
+     "was": 32.97,
+     "notes": "was 22.06 on Nov 25"
+    },
+    {
+     "title": "Ultra On The Go Bundle",
+     "price": 15.8,
+     "was": 24.99,
+     "notes": "was 16.79"
+    },
+    {
+     "title": "The Ultra On The Go (Advanced) Bundle",
+     "price": 29.59,
+     "was": 46.97,
+     "notes": "was 31.44"
+    },
+    {
+     "title": "All Baskets Bundle",
+     "price": 22.4,
+     "was": 35.98,
+     "notes": "was 23.80"
+    },
+    {
+     "title": "The Hydro Bundle",
+     "price": 88.18,
+     "was": 136.97,
+     "notes": "was 98.56"
+    },
+    {
+     "title": "The Hammock Bundle",
+     "price": 41.39,
+     "was": 67.95,
+     "notes": "was 57.76"
+    },
+    {
+     "title": "The Nordic Bundle",
+     "price": 85.98,
+     "was": 128.97,
+     "notes": "was 89.24"
+    },
+    {
+     "title": "The Adventure Bundle",
+     "price": 58.39,
+     "was": 96.44,
+     "notes": "was 62.04"
+    },
+    {
+     "title": "The Shocker Bundle",
+     "price": 74.39,
+     "was": 123.98,
+     "notes": "was 92.99"
+    },
+    {
+     "title": "The Ultra Light Bundle",
+     "price": 89.54,
+     "was": 114.94,
+     "notes": "was 97.70"
+    },
+    {
+     "title": "The Ultra Bundle",
+     "price": 77.54,
+     "was": 105.99,
+     "notes": "was 90.09"
+    },
+    {
+     "title": "The Hiker Bundle / 3K Carbon Fiber Bundle / Backpacker Bundle",
+     "price": null,
+     "notes": "still sold out"
+    }
+   ],
+   "offers": [
+    "every bundle cut further (about 4-28% below the Nov 25 price), still no Black Friday or Cyber Monday banner or code",
+    "free standard shipping over $100"
+   ],
+   "marketing": {
+    "tactics": [
+     "quiet extra markdown on bundles over Cyber week, no banner",
+     "free shipping threshold"
+    ]
+   },
+   "source": "https://montemlife.com/bundle-products"
+  },
+  {
+   "name": "DearSummit",
+   "products": [
+    {
+     "title": "The Trail Journal, prompted pocket hiking log",
+     "sale_price_eur": 10.16,
+     "was_eur": 13.55,
+     "notes": "25% off still shown, but the shop is 'taking a short break' and the item cannot be bought; shop rating 5.0 from 1,269 shop reviews",
+     "url": "https://www.etsy.com/ie/listing/710475099/the-trail-journal-prompted-hiking-log"
+    }
+   ],
+   "offers": [
+    "25% off shown, shop on a break"
+   ],
+   "marketing": {
+    "tactics": [
+     "paused Etsy shop during the gift season (likely sold out of stock); also sold through outdoor shops"
+    ]
+   }
+  },
+  {
+   "name": "MarcisShoppe",
+   "products": [],
+   "offers": [],
+   "notes": "not readable this run"
+  },
+  {
+   "name": "Cascade Mountain Tech",
+   "products": [],
+   "reviews": {
+    "complaints": [
+     "carbide tips fall out of a soft socket and wear to nubs",
+     "plastic lock ferrules crack from lock pressure (3 of 4 poles in one long-term test)"
+    ],
+    "source": "https://andrewskurka.com/long-term-review-cascade-mountain-tech-quick-lock-poles/",
+    "date": "2015-11"
+   }
+  },
+  {
+   "name": "Darn Tough (hiking socks)",
+   "products": [
+    {
+     "title": "9 Darn Tough styles on REI deals",
+     "notes": "$16.87-23.87, 25-38% off (most 25%)"
+    }
+   ],
+   "offers": [
+    "REI member code CYBER26: extra 25% off one REI Outlet item",
+    "the 3+ pairs 10% off line seen Nov 25 was not shown on today's deals page"
+   ],
+   "marketing": {
+    "tactics": [
+     "outlet markdowns",
+     "member-only Cyber code"
+    ]
+   },
+   "source": "https://www.rei.com/b/darn-tough/c/socks/f/scd-deals"
+  }
+ ],
+ "other_seen": [
+  {
+   "name": "Gift Planner Studio (Payhip)",
+   "title": "2027 Hiking Journal & Trail Log, printable and fillable, 28 pages, US Letter and A4, 52 weekly hike ideas",
+   "price": 6.0,
+   "notes": "'On Sale', no old price, no reviews shown",
+   "source": "https://payhip.com/b/IWGbT"
+  },
+  {
+   "name": "DeclutterAndSell (Etsy, UK)",
+   "title": "Hiking Log Google Sheets: 52 hikes tracker, 64 national parks, 14 US long trails, dog hikes, kit list",
+   "price": 10.39,
+   "notes": "no reviews, 0 sales; Etsy sitewide code EXTRA20 (20% off, max $10) ended Dec 1",
+   "source": "https://www.etsy.com/listing/4613353636"
+  }
+ ],
+ "changes_vs_previous": [
+  "Montem cut every bundle price again over Cyber week, still without any sale banner",
+  "DearSummit's Etsy shop is on a break: the Trail Journal can't be bought right now",
+  "New 2027 hiking journals are out: a $6 28-page printable (Letter and A4) on Payhip and a $10.39 Google Sheets tracker on Etsy (0 sales); our 2027 Year Planner is $5.99, same band",
+  "REI Darn Tough deals: 9 styles at 25-38% off, plus a member code"
+ ],
+ "how_they_sell": {
+  "repeats": [
+   "price cuts against a 'was' price with no end date shown (Montem, Gift Planner Studio 'On Sale', Tonia earlier)",
+   "free shipping only over a threshold (Montem $100)",
+   "year-dated planners for the New Year (2027 journal, 52-hike trackers)"
+  ],
+  "we_do_not_use_yet": [
+   "none new: we already have a 2027 planner, a gift set and free shipping on every order"
+  ]
+ },
+ "marketing": {
+  "note": "few social or blog results this run; New Year 2027 logs are the visible new push in digital"
+ }
+}
