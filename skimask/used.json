@@ -229,6 +229,17 @@
    "music": "socks/music/embers.mp3",
    "voice": "af_heart",
    "note": "m04 not usable as a video shot: goggles up, real eyes show through the mask. Unused openings left: photos m02, m05; clip k04."
+  },
+  {
+   "id": "mpp05",
+   "card": "mk11",
+   "shots": [
+    "m05"
+   ],
+   "headlines": [
+    "HE SAID DRESS NICE"
+   ],
+   "note": "Slot Dec 2. Unused openings left: photo m02, clip k04. Material low."
   }
  ]
 }
