@@ -78,8 +78,9 @@
   "url": "https://www.pexels.com/photo/31612084/",
   "alt": "Misty forested mountain in fog",
   "used": true,
-  "pinUsed": "pb20261119-10",
-  "pinUsedAt": "2026-11-19"
+  "pinUsed": "pb20261201-7",
+  "pinUsedAt": "2026-11-19",
+  "pinDate": "2026-12-01"
  },
  "32746384": {
   "photographer": "Noel Aph",
@@ -496,7 +497,9 @@
   "url": "https://www.pexels.com/photo/9508457/",
   "alt": "Trail food: noodles cooking in a pot on a backpacking stove",
   "used": true,
-  "topic": "trail food"
+  "topic": "trail food",
+  "pinUsed": "pb20261201-9",
+  "pinDate": "2026-12-01"
  },
  "8052683": {
   "photographer": "Taryn Elliott",
@@ -512,7 +515,9 @@
   "url": "https://www.pexels.com/photo/31439584/",
   "alt": "Parent hike with toddler: toddler walking down a forest trail, seen from behind",
   "used": true,
-  "topic": "toddler hiking"
+  "topic": "toddler hiking",
+  "pinUsed": "pb20261201-6",
+  "pinDate": "2026-12-01"
  },
  "35104322": {
   "photographer": "OĞUZHAN YAVUZ",
@@ -706,7 +711,9 @@
   "url": "https://www.pexels.com/photo/13702943/",
   "alt": "Hiker with a leather backpack walking a gravel trail, seen from behind",
   "used": false,
-  "topic": "backpack on trail"
+  "topic": "backpack on trail",
+  "pinUsed": "pb20261201-10",
+  "pinDate": "2026-12-01"
  },
  "17267386": {
   "photographer": "iddea photo",
@@ -780,7 +787,9 @@
   "url": "https://www.pexels.com/photo/36033569/",
   "alt": "Grand Canyon at sunrise under a wide sky",
   "used": false,
-  "topic": "Grand Canyon"
+  "topic": "Grand Canyon",
+  "pinUsed": "pb20261201-8",
+  "pinDate": "2026-12-01"
  },
  "36408091": {
   "photographer": "Petra Nesti",
