@@ -1,0 +1,12 @@
+{
+ "id": "sv07",
+ "music": "socks/music/embers.mp3",
+ "music_start": 3.95,
+ "cover_at": 1.2,
+ "segments": [
+  {"clip": "v01", "start": 0.3, "dur": 3.0, "title": "COLD DAY OUT?\nWARM FEET IN.", "fade": 0, "pos": "top", "size": 112},
+  {"clip": "v05", "start": 0.4, "dur": 2.8, "title": "SOFT LOOPS\nUNDER EVERY STEP", "pos": "top", "size": 110},
+  {"clip": "v03", "start": 0.3, "dur": 2.8, "title": "WICKS SWEAT,\nNO WOOL ITCH", "pos": "top", "size": 112},
+  {"clip": "v12", "start": 0.0, "dur": 4.8, "title": "BUY 2 PAIRS,\nTHE 3RD IS FREE", "sub": "80% merino · $19.99 a pair · all December\nLink in bio", "pos": "top", "shade": 0.8, "size": 100}
+ ]
+}
