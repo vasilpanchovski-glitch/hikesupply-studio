@@ -240,6 +240,25 @@
     "HE SAID DRESS NICE"
    ],
    "note": "Slot Dec 2. Unused openings left: photo m02, clip k04. Material low."
+  },
+  {
+   "id": "mv09",
+   "card": "mk12",
+   "shots": [
+    "m02",
+    "m06",
+    "k05",
+    "k04"
+   ],
+   "headlines": [
+    "MOM ASKED FOR A NORMAL PHOTO",
+    "WE TRIED. TWICE.",
+    "SHE STOPPED ASKING",
+    "FUNNY OLD MAN SKI MASK"
+   ],
+   "music": "socks/music/embers.mp3",
+   "voice": "af_heart",
+   "note": "Slot Dec 3. Opening m02 (last unused photo opening). Fresh openings left: clip k04 only (k04 shows real faces with masks rolled up, so a weak opener). Material very low."
   }
  ]
 }
