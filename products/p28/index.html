@@ -1,0 +1,589 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../_kit/brand.css"><style>
+@media print{html,body{background:#fff}}
+.lab{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--forest);margin:11pt 0 3pt}
+.wl{border-bottom:0.8pt solid #CFC7B6;height:24pt}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:0 22pt}
+.f3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 18pt}
+.fl{display:flex;align-items:flex-end;gap:6pt;height:25pt;border-bottom:0.8pt solid #CFC7B6;font:600 7.8pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest);padding-bottom:3pt}
+.fl .u{margin-left:auto;font-weight:500;color:#8B8577;letter-spacing:.04em;text-transform:none;font-size:8.5pt}
+.fl .u b{display:inline-block;width:0.45in}
+.ph{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2pt solid var(--forest);padding-bottom:7pt;margin-bottom:10pt}
+.ph h2{margin:0;font-size:21pt}
+.ph .r{font:700 7.5pt/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--sage);text-align:right}
+.pg{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,1fr);gap:8pt 11pt;height:8.42in}
+.pk{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 10pt 8pt;display:grid;grid-template-columns:1fr 0.98in;gap:0 9pt}
+.pk .nm{display:flex;align-items:flex-start;gap:6pt}
+.pk .nm i{flex:none;width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;margin-top:2pt}
+.pk h3{margin:0;font-size:12.6pt;line-height:1.08}
+.pk .st{font:700 7pt/1 var(--sans);letter-spacing:.12em;color:var(--clay);margin:4pt 0 0 17pt}
+.pk .st .nr{display:inline-block;margin-left:5pt;padding:1.5pt 4pt;border:0.8pt solid var(--clay);border-radius:3pt;letter-spacing:.06em}
+.pk .tr{font-size:8.6pt;line-height:1.3;margin-top:6pt}
+.pk .tr b{display:block;color:var(--forest);font-size:9pt}
+.pk .tr span{display:block;color:#5F5F5A}
+.pk .en{font-size:7.9pt;line-height:1.28;color:#6B6B66;margin-top:4pt}
+.pk .vd{display:flex;align-items:flex-end;gap:5pt;font:700 6.8pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin-top:auto;padding-top:4pt}
+.pk .vd s{flex:1;border-bottom:0.8pt solid #BDB5A4;height:12pt;text-decoration:none}
+.pk .l{display:flex;flex-direction:column}
+.stamp{border:1.1pt dashed #B9B1A0;border-radius:6pt;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5pt;font:700 6.3pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#B0A898}
+.pk.blank{background:var(--soft);border-color:var(--soft);display:block}
+.az{columns:3;column-gap:16pt;font-size:9.8pt;margin-top:6pt}
+.az div{display:flex;align-items:center;gap:6pt;padding:5.6pt 0;border-bottom:0.6pt solid var(--line);break-inside:avoid}
+.az div i{flex:none;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff}
+.az div em{font-style:normal;margin-left:auto;font:700 7pt/1 var(--sans);letter-spacing:.08em;color:var(--sage)}
+.az div b{font-weight:500;font-size:7.5pt;color:var(--sage);width:13pt}
+.ca{columns:3;column-gap:16pt;font-size:9.2pt}
+.ca .prov{break-inside:avoid;margin-bottom:11pt}
+.ca h4{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin:0 0 3pt;padding-top:3pt}
+.ca div.r{display:flex;align-items:flex-start;gap:6pt;padding:4.6pt 0;border-bottom:0.6pt solid var(--line)}
+.ca div.r i{flex:none;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;margin-top:1pt}
+.ca div.r em{font-style:normal;font:700 6.6pt/1 var(--sans);letter-spacing:.06em;color:var(--sage);margin-left:auto;padding-top:2pt}
+.t10{display:grid;grid-template-columns:1fr 1fr;gap:9pt 12pt}
+.t10>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;display:grid;grid-template-columns:22pt 1fr;gap:0 6pt}
+.t10 .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.t10 h3{margin:0 0 4pt;font-size:13pt}
+.t10 p{margin:0;font-size:9.2pt;line-height:1.38}
+.t10 p.s{color:#6B6B66;font-size:8.8pt;margin-top:4pt}
+.steps2{display:grid;grid-template-columns:1fr 1fr;gap:10pt 16pt}
+.steps2>div{display:grid;grid-template-columns:28pt 1fr;gap:8pt;padding:9pt 0;border-bottom:0.6pt solid var(--line)}
+.steps2 .n{font:600 20pt/1 var(--serif);color:var(--clay)}
+.steps2 h3{margin:0 0 3pt;font-size:12.5pt}
+.steps2 p{margin:0;font-size:9.8pt;line-height:1.42}
+.pass{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.pass>div{background:#fff;border:1pt solid var(--line);border-radius:9pt;padding:11pt 13pt}
+.pass h3{margin:0 0 4pt;font-size:13pt}
+.pass p{margin:0 0 4pt;font-size:9.6pt;line-height:1.42}
+.pass .pr{font:600 13.5pt/1.15 var(--serif);color:var(--clay);margin:2pt 0 5pt}
+.log{border:1pt solid #CFC7B6;border-radius:9pt;background:#fff;padding:11pt 13pt;margin-bottom:12pt}
+.log .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:2pt}
+.log .top h3{margin:0;font-size:14pt}
+.opts{display:flex;flex-wrap:wrap;gap:4pt 11pt;font-size:8.8pt;margin-top:5pt}
+.opts span::before{content:"";display:inline-block;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-right:4pt;vertical-align:-1pt;background:#fff}
+.lg{display:grid;grid-template-columns:1fr 1.15in;gap:0 12pt}
+.lg .stamp{height:1.15in;margin-top:8pt}
+.goal{display:grid;grid-template-columns:22pt 1.7fr 1fr 1fr 0.8fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:30pt;padding-bottom:4pt;font-size:9pt}
+.goal.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.5pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.goal .n{font:600 14pt/1 var(--serif);color:var(--clay)}
+.seas{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt;margin-top:8pt}
+.seas>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;height:2.12in}
+.seas h3{margin:0 0 2pt;font-size:12.5pt}
+.seas p{margin:0;font-size:8.4pt;color:#6B6B66}
+.seas .wl{height:21pt}
+.cnt{display:grid;grid-template-columns:repeat(8,1fr);gap:5pt}
+.cnt div{height:0.44in;width:0.44in;justify-self:center;border:1pt solid #CFC7B6;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font:600 8.5pt/1 var(--serif);color:#A39C8D}
+.cnt div.ms{border:1.6pt solid var(--clay);color:var(--clay)}
+.sts{display:grid;grid-template-columns:repeat(8,1fr);gap:5pt}
+.sts div{border:1pt solid #CFC7B6;border-radius:5pt;background:#fff;text-align:center;padding:5pt 0;font:700 8.5pt/1 var(--sans);letter-spacing:.06em;color:var(--forest)}
+.tot{display:grid;grid-template-columns:repeat(4,1fr);gap:10pt;margin-top:8pt}
+.tot>div{background:var(--soft);border-radius:8pt;padding:10pt 12pt;height:0.85in;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.lnt{display:grid;grid-template-columns:1fr 1fr;gap:4pt 18pt}
+.lnt>div{display:grid;grid-template-columns:24pt 1fr;gap:8pt;padding:11pt 0;border-bottom:0.6pt solid var(--line)}
+.lnt .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.lnt h3{margin:0 0 4pt;font-size:13pt}
+.lnt p{margin:0;font-size:10.2pt;line-height:1.45}
+.free{border:1pt solid #CFC7B6;border-radius:10pt;background:#fff;position:relative;height:8.55in}
+.free span{position:absolute;left:12pt;top:10pt;font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#A39C8D}
+.back{background:var(--forest);color:var(--stone);display:flex;flex-direction:column;justify-content:space-between}
+.back h2{color:var(--stone);font-size:28pt}
+.back p{color:#D9DED6}
+.back .brand{font:700 9pt/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--sage)}
+.bk{display:grid;grid-template-columns:1fr 1fr;gap:14pt}
+.bk>div{border:1pt solid #5C6E5E;border-radius:10pt;padding:14pt 16pt}
+.bk h3{color:var(--stone);margin:0 0 6pt;font-size:15pt}
+.bk p{font-size:10pt;margin:0 0 8pt}
+.bk .u{font:600 8.6pt/1.4 var(--sans);color:#E9C9B6;}
+html.bw .page{background:#fff}
+html.bw{--forest:#222;--clay:#444;--sage:#666;--rust:#333;--soft:#fff}
+html.bw .cover,html.bw .back{background:#fff;color:#222;border:2pt solid #222}
+html.bw .cover h1,html.bw .back h2,html.bw .bk h3{color:#222}
+html.bw .cover .sub,html.bw .cover .meta,html.bw .cover .brand,html.bw .back p,html.bw .back .brand{color:#333 !important}
+html.bw .bk .u{color:#222}
+html.bw .bk>div{border-color:#999}
+html.bw .cover svg *{fill:none !important;stroke:#222 !important}
+html.bw .box,html.bw .tot>div,html.bw .pk.blank{background:#fff;border:0.8pt solid #999}
+html.bw .warn{background:#fff}
+html.bw .box.forest{color:#222}html.bw .box.forest h3{color:#222}
+.cover.photo{position:relative;overflow:hidden;background:#1F3A2E}
+.cover.photo .cphoto{position:absolute;inset:0;background:url(cover-photo.jpg) center top/cover no-repeat}
+.cover.photo .cshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,38,30,.55) 0%,rgba(20,38,30,0) 18%,rgba(20,38,30,0) 42%,rgba(20,38,30,.82) 70%,rgba(20,38,30,.96) 100%)}
+.cover.photo .brand{color:#F5F1EA;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.cover.photo .bwart{display:none}
+.cover.photo .sub{color:#E4E8E1}
+html.bw .cover.photo .cphoto,html.bw .cover.photo .cshade{display:none}
+html.bw .cover.photo .bwart{display:flex}
+html.bw .cover.photo .brand{text-shadow:none}
+</style><style>
+.meal{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt 8pt}
+.meal .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5pt solid var(--forest);padding-bottom:5pt}
+.meal .top h3{margin:0;font-size:13.5pt}
+.meal .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.mr{display:grid;grid-template-columns:0.72in 1fr 0.55in;gap:0 8pt;border-bottom:0.6pt solid var(--line)}
+.mr .k{font:700 7.3pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);padding-top:7pt}
+.mr .w{border-left:0.6pt dashed #CFC7B6;font:600 6.6pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#A39C8D;padding:7pt 0 0 6pt}
+.mr .t .wl{height:19pt;border-bottom:0.6pt solid #E4DED2}
+.mr .t .wl:last-child{border-bottom:0}
+.m2{display:grid;grid-template-columns:1fr 1fr;gap:12pt}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.idea>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.idea h3{margin:0 0 3pt;font-size:12.5pt}
+.idea .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:5pt}
+.idea ul{margin:0;padding-left:13pt;font-size:9.4pt;line-height:1.42}
+.idea p{margin:0;font-size:9.3pt;line-height:1.42}
+.combo{display:grid;grid-template-columns:1fr 1fr;gap:9pt 14pt}
+.combo>div{border-bottom:0.6pt solid var(--line);padding:6pt 0 8pt}
+.combo h3{margin:0 0 3pt;font-size:12pt}
+.combo p{margin:0;font-size:9.3pt;line-height:1.4}
+.combo .tg{font:700 6.8pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.hr{display:grid;grid-template-columns:0.7in 1fr 0.9in 0.45in;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:31pt;padding-bottom:4pt;font-size:9pt}
+.hr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.hr .n{font:600 12pt/1 var(--serif);color:var(--clay)}
+.hr i{width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;justify-self:center}
+.fw{display:grid;grid-template-columns:2.3in 1fr 0.75in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:23.5pt;padding-bottom:4pt;font-size:9pt}
+.fw.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.fw span{color:#A39C8D;font-size:8pt;text-align:right}
+.shop{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt 12pt}
+.shop>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:8pt 10pt 4pt}
+.shop h3{margin:0 0 2pt;font-size:11pt}
+.shop .r{display:flex;align-items:flex-end;gap:6pt;height:19pt;border-bottom:0.6pt solid #E4DED2}
+.shop .r i{flex:none;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-bottom:3pt}
+.shop .r:last-child{border-bottom:0}
+.grp{display:grid;grid-template-columns:1.25in 1.6in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:30pt;padding-bottom:4pt;font-size:9pt}
+.grp.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.at{display:grid;grid-template-columns:1.9in 0.85in 0.85in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:24pt;padding-bottom:4pt;font-size:9pt}
+.at.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.rng{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.rng>div{background:var(--soft);border-radius:8pt;padding:11pt 12pt}
+.rng .stat{font-size:21pt}
+.rng .u{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin:4pt 0 5pt}
+.rng p{margin:0;font-size:9.1pt;line-height:1.38}
+.tl{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:8pt 0 4pt;border-top:2pt solid var(--forest)}
+.tl>div{padding:7pt 6pt 0;border-left:0.6pt solid var(--line);font-size:8.6pt;line-height:1.3}
+.tl>div:first-child{border-left:0}
+.tl b{display:block;font:600 12pt/1 var(--serif);color:var(--clay);margin-bottom:3pt}
+.md .mr{grid-template-columns:0.55in 1fr 0.36in;gap:0 5pt}
+.md .mr .k{font-size:6.6pt;letter-spacing:.06em}
+.md .mr .w{font-size:5.6pt;letter-spacing:.02em;padding-left:4pt}
+.cmp{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.cmp>div{background:#fff;border:1pt solid var(--line);border-radius:9pt;padding:11pt 12pt}
+.cmp h3{margin:0 0 3pt;font-size:13pt}
+.cmp .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:6pt}
+.cmp p{font-size:9.2pt;line-height:1.4;margin:0 0 5pt}
+.mr .t .wl{border-bottom:0.6pt solid #CFC7B6 !important}
+html.bw .cmp>div,html.bw .meal,html.bw .idea>div,html.bw .shop>div{background:#fff}
+html.bw .rng>div{background:#fff;border:0.8pt solid #999}
+</style><style>
+.tk{display:grid;grid-template-columns:1fr;gap:0}
+.tk>div{display:grid;grid-template-columns:30pt 1fr 14pt;gap:8pt;align-items:center;padding:6pt 0;border-bottom:0.6pt solid var(--line)}
+.tk .n{font:600 19pt/1 var(--serif);color:var(--clay);text-align:center}
+.tk h3{margin:0;font-size:11.5pt}
+.tk p{margin:1pt 0 0;font-size:9.2pt;line-height:1.35}
+.tk i{width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;background:#fff}
+.ck3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4pt 16pt}
+.ck3 h3{margin:4pt 0 2pt;font-size:11.5pt}
+.ck3 ul.check{margin:0 0 6pt}
+.ck3 ul.check li{font-size:9pt;padding:2.6pt 0 2.6pt 17pt}
+.ck3 ul.check li::before{top:4pt;width:9pt;height:9pt}
+.ck2 ul.check li{font-size:9.6pt}
+.sea{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.sea>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.sea h3{margin:0 0 3pt;font-size:13pt}
+.sea .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.sea ul{margin:0;padding-left:13pt;font-size:9.2pt;line-height:1.4}
+.ms{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.ms>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;height:1.55in}
+.ms h3{margin:0 0 2pt;font-size:12pt}
+.ms .fl{height:20pt}
+.ms .wl{height:20pt}
+.hl{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt;margin-bottom:9pt}
+.hl .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.2pt solid var(--forest);padding-bottom:4pt}
+.hl .top h3{margin:0;font-size:12.5pt}
+.hl .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.hl .fl{height:21pt}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:8pt 16pt}
+.res>div{border-bottom:0.6pt solid var(--line);padding:6pt 0 8pt}
+.res h3{margin:0 0 2pt;font-size:12pt}
+.res p{margin:0;font-size:9.2pt;line-height:1.4}
+.res .u{font:600 8.4pt/1.3 var(--sans);color:var(--clay);margin-top:3pt}
+.sig{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.sig>div{border-top:2pt solid var(--forest);padding-top:6pt}
+.sig h3{margin:0 0 3pt;font-size:12pt}
+.sig ul{margin:0;padding-left:13pt;font-size:9.1pt;line-height:1.38}
+html.bw .sea>div,html.bw .ms>div,html.bw .hl{background:#fff}
+.page.fill{display:flex;flex-direction:column}
+.page.fill>*{flex:none}
+.page.fill>.notes{flex:1 1 0;min-height:0;margin-bottom:2pt;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 23pt,#CFC7B6 23pt,#CFC7B6 23.8pt)}
+.lead{font-size:13pt}
+.idea>div{padding:12pt 14pt}
+.idea h3{font-size:13.5pt}
+.idea p,.idea ul{font-size:10.2pt;line-height:1.48}
+ul.check li{font-size:10.2pt;padding:4.6pt 0 4.6pt 20pt}
+ul.check li::before{top:6pt}
+.ck3 ul.check li{font-size:9.8pt;padding:3.6pt 0 3.6pt 17pt}
+.ck3 h3{font-size:12.5pt;margin:8pt 0 3pt}
+.steps2 p{font-size:10.4pt}
+.combo p,.rng p,.cmp p,.res p{font-size:10pt;line-height:1.45}
+.sea ul,.sig ul{font-size:10pt;line-height:1.45}
+.sea>div{padding:12pt 14pt}
+ol.steps li{font-size:10.5pt}
+.tk p{font-size:9.8pt}
+.hl .fl{height:25pt}
+.ms>div{height:2.08in}
+.ms .wl{height:24pt}
+html.bw .page.fill>.notes{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 23pt,#999 23pt,#999 23.8pt)}
+</style><style>
+.cover.photo .cphoto{background-position:center 40%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.two>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.two h3{margin:0 0 4pt;font-size:13pt}
+.two p,.two ul{margin:0;font-size:10.2pt;line-height:1.48}
+.two ul{padding-left:14pt}
+.tag{display:inline-block;font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.fn{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt 10pt;height:4.42in;display:flex;flex-direction:column}
+.fn+.fn{margin-top:12pt}
+.fn .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.4pt solid var(--forest);padding-bottom:4pt}
+.fn .top h3{margin:0;font-size:13pt}
+.fn .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.fn .body{flex:1;display:grid;grid-template-columns:1fr 2.1in;gap:0 14pt;min-height:0}
+.fn .fl{height:22pt}
+.fn .wl{height:21pt}
+.fn .body>div:first-child{display:flex;flex-direction:column;min-height:0}
+.fn .nl{flex:1 1 0;min-height:0;margin-top:6pt;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 20pt,#CFC7B6 20pt,#CFC7B6 20.8pt)}
+html.bw .fn .nl{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 20pt,#999 20pt,#999 20.8pt)}
+.fn .ol{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin:7pt 0 0}
+.fn .opts{font-size:8.5pt;margin-top:4pt;gap:3pt 9pt}
+.fn .sk{display:flex;flex-direction:column;gap:8pt;padding-top:8pt}
+.fn .sk div{flex:1;border:1.1pt dashed #B9B1A0;border-radius:6pt;position:relative}
+.fn .sk div span{position:absolute;left:7pt;top:6pt;font:700 6.6pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#A39C8D}
+.ll{display:grid;grid-template-columns:1fr 1fr;gap:0 20pt}
+.lr{display:grid;grid-template-columns:20pt 1fr 0.62in 0.95in;gap:0 6pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:25.4pt;padding-bottom:3pt;font-size:9pt}
+.lr .n{font:600 10.5pt/1 var(--serif);color:var(--clay)}
+.lr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.lr i{display:block;border-left:0.6pt dashed #DCD5C7;height:14pt}
+.sr{display:grid;grid-template-columns:1.9fr 0.8in 1.3fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:24pt;padding-bottom:3pt;font-size:9pt}
+.sr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.mt{display:grid;grid-template-columns:0.55in repeat(5,0.6in) 1fr;gap:0 8pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:40pt;padding-bottom:4pt;font-size:9pt}
+.mt.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
+.mt b{font:600 11pt/1 var(--serif);color:var(--clay)}
+.mt i{display:block;height:24pt;border-left:0.6pt dashed #DCD5C7}
+.fs{display:grid;grid-template-columns:1.5fr 1.7fr 0.9in 1.2fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:44pt;padding-bottom:4pt;font-size:9pt}
+.fs.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.look{background:var(--soft);border-radius:8pt;padding:11pt 14pt;margin-bottom:6pt}
+.look h3{margin:0 0 4pt;font-size:12.5pt}
+.look ul{margin:0;padding-left:14pt;font-size:10pt;line-height:1.48;columns:2;column-gap:22pt}
+.look li{break-inside:avoid;margin-bottom:3pt}
+.sz{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;margin:6pt 0 4pt}
+.sz>div{background:#fff;border:1pt solid #CFC7B6;border-radius:7pt;padding:8pt 10pt}
+.sz b{display:block;font:600 12pt/1.1 var(--serif);color:var(--forest)}
+.sz span{font-size:9pt;color:#5F5F5A}
+.sk60{display:grid;grid-template-columns:1fr 2.1in;gap:14pt;align-items:stretch}
+.sk60 .bx{border:1.1pt dashed #B9B1A0;border-radius:6pt;background:#fff;position:relative;min-height:1.6in}
+.sk60 .bx span{position:absolute;left:7pt;top:6pt;font:700 6.6pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#A39C8D}
+.gl{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt}
+.gl>div{background:var(--soft);border-radius:8pt;padding:9pt 10pt;height:0.8in;font:700 7pt/1.25 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.firsts>div{display:grid;grid-template-columns:14pt 1fr 1.3in;gap:8pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;padding:8pt 0 4pt;font-size:10pt}
+.firsts i{width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;background:#fff;align-self:center}
+.firsts span.d{font:600 7pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--sage);text-align:right}
+.ruleset>div{display:grid;grid-template-columns:24pt 1fr;gap:8pt;padding:8pt 0;border-bottom:0.6pt solid var(--line)}
+.ruleset .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.ruleset h3{margin:0 0 3pt;font-size:12.5pt}
+.ruleset p{margin:0;font-size:10pt;line-height:1.45}
+html.bw .two>div,html.bw .fn,html.bw .sz>div,html.bw .sk60 .bx{background:#fff}
+html.bw .look,html.bw .gl>div{background:#fff;border:0.8pt solid #999}
+</style></head><body><section class="page cover photo fill"><div class="cphoto"></div><div class="cshade"></div><div class="brand" style="position:relative">HikeSupply Co.</div>
+<div class="art bwart"><svg width="460" height="300" viewBox="0 0 460 300" fill="none" stroke="#2C3B2E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0 250 L110 140 L170 190 L260 90 L360 200 L410 160 L460 210"/>
+<path d="M60 250 v-60 M60 205 l-22 22 M60 205 l22 22 M60 190 l-16 16 M60 190 l16 16 M60 176 l-10 10 M60 176 l10 10"/>
+<path d="M300 120 q18 -14 36 -2 q12 -10 26 -2 M335 118 l4 6"/>
+<path d="M150 290 q40 -30 80 0 M190 290 v-26 M180 270 q10 -14 20 0"/>
+<path d="M330 286 l8 -14 l8 14 M352 278 l8 -14 l8 14"/></svg></div>
+<div style="position:relative"><h1>Trail Nature Journal &amp; Birding Life List</h1><p class="sub" style="max-width:6.2in">Field notes for hikers who want to notice more: a life list for your first 100 birds, pages for 16 birds, 8 wildflowers and plants, 4 trees and 4 animal tracks, four season pages, a monthly tally and your favourite spots.</p>
+<div class="meta" style="margin-top:22pt"><span>32 printable pages</span><span>Inches and cm</span><span>US and Canada</span></div></div></section><section class="page fill"><div class="kicker">Start here</div><h2>How to use this journal</h2>
+<p class="lead">You do not need to be an expert. This journal helps you slow down on the trail, notice one thing well, and keep a record of what you found through the seasons.</p>
+<div class="steps2">
+<div><div class="n">1</div><div><h3>Read the short guide</h3><p>Pages 3 to 5: set a few nature goals, learn what to look at in a bird, plant, tree or track, and how to watch wildlife without disturbing it.</p></div></div>
+<div><div class="n">2</div><div><h3>One entry per sighting</h3><p>Use one field note box per bird, plant, tree or track. On a busy day, pick the one you saw best and fill that in fully.</p></div></div>
+<div><div class="n">3</div><div><h3>Sketch, then name it</h3><p>Write what you see first and guess the name later. A rough sketch and a few notes are enough to check the ID at home.</p></div></div>
+<div><div class="n">4</div><div><h3>Keep the lists going</h3><p>Add every new bird to the life list (pages 6 and 7), firsts of the year to the season pages and your counts to the monthly tally.</p></div></div></div>
+<div class="box" style="margin-top:14pt"><h3 style="margin-top:0">Print tips</h3><p style="margin:0">Print on US Letter or A4 at 100% (or "fit to page"). The printer-friendly file uses much less ink. Print the field note pages as often as you like for your own use. Card stock and a small binder or clipboard work well on the trail; a pencil writes in cold and damp weather when pens do not.</p></div>
+<div class="warn"><b>Leave it as you found it.</b> This journal is for looking, sketching and writing. Take notes and photos, not flowers, feathers, nests or rocks. Page 5 explains why.</div>
+<div class="lab" style="margin-top:8pt">This journal belongs to</div><div class="wl"></div>
+<div class="lab">Started on</div><div class="wl"></div><div class="folio"><span>Trail Nature Journal</span><span>2</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Goals</div><h2>My 2027 nature goals</h2></div><div class="r">Notice more<br>this year</div></div>
+<p class="lead">Small, clear goals keep you looking. Pick a few that make you want to get outside.</p>
+<div class="lab">Numbers I want to reach</div>
+<div class="gl"><div>New birds</div><div>Wildflowers and plants</div><div>Trees I can name</div><div>Animal tracks</div></div>
+<div class="lab" style="margin-top:14pt">Firsts to try</div>
+<div class="firsts">
+<div><i></i><span>A sunrise hike (start in the dark, back with daylight to spare)</span><span class="d">Date</span></div>
+<div><i></i><span>Learn 10 bird songs by ear</span><span class="d">Date</span></div>
+<div><i></i><span>Hear an owl calling</span><span class="d">Date</span></div>
+<div><i></i><span>Join a guided bird walk or a bird count</span><span class="d">Date</span></div>
+<div><i></i><span>Find and sketch tracks in snow or mud</span><span class="d">Date</span></div>
+<div><i></i><span>Photograph 10 wildflowers without picking one</span><span class="d">Date</span></div>
+<div><i></i><span>Name 5 trees by their bark alone</span><span class="d">Date</span></div>
+<div><i></i><span>Visit a new park or nature reserve</span><span class="d">Date</span></div>
+<div><i></i><span>Take a friend or child on a "notice more" walk</span><span class="d">Date</span></div></div>
+<div class="lab" style="margin-top:14pt">Places I want to explore</div><div class="notes"></div><div class="folio"><span>Trail Nature Journal</span><span>3</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Skills</div><h2>How to observe</h2></div><div class="r">Look first,<br>name it later</div></div>
+<p class="lead">Most wrong IDs come from naming too fast. Watch for a while and note these six things before you look anything up.</p>
+<div class="sz"><div><b>Size</b><span>Compare with a bird or object you know</span></div><div><b>Shape</b><span>Bill, tail, legs, overall outline</span></div><div><b>Colour</b><span>Where each colour sits, not just which</span></div><div><b>Behaviour</b><span>Hops, walks, climbs, hovers, flicks</span></div></div>
+<div class="sz" style="margin-top:0"><div><b>Habitat</b><span>Forest, meadow, water, shrubs, rock</span></div><div><b>Sound</b><span>Song, call, drumming, rustle</span></div><div><b>Time</b><span>Hour, season, weather</span></div><div><b>Where</b><span>Place and rough elevation</span></div></div>
+<div class="two" style="margin-top:6pt">
+<div><span class="tag">Birds</span><h3>Use three sizes you know</h3><p>A house sparrow is about 6 in (16 cm), an American robin about 10 in (25 cm) and an American crow about 17 in (45 cm). "Between robin and crow" is a very useful note. Look for wing bars, eye rings and the shape of the bill.</p></div>
+<div><span class="tag">Plants</span><h3>Count and look closely</h3><p>Count the petals, note the flower colour and look at the leaves: their shape, whether the edge is smooth or toothed, and whether they grow opposite each other or alternate up the stem. Leaves of three: let it be (poison ivy).</p></div>
+<div><span class="tag">Trees</span><h3>Bark, leaves and cones</h3><p>Note the bark (smooth, furrowed, peeling, plates), the leaves or needles and any cones, nuts or fruit. With conifers, check whether needles grow in bundles (pines) or one by one (spruce, fir and others).</p></div>
+<div><span class="tag">Tracks</span><h3>Measure before you guess</h3><p>Measure length and width and count the toes. Dog family tracks usually show claws; cat tracks usually do not. Deer leave two pointed halves. Note the pattern too: how far apart and how the prints are grouped.</p></div></div>
+<h3>Sketch in 60 seconds</h3>
+<div class="sk60"><ol class="steps" style="margin:0"><li>Draw two ovals: a small one for the head, a bigger one for the body.</li><li>Add the bill, tail and legs as simple lines.</li><li>Draw arrows to the markings and write the colours in words.</li><li>Add size, time and what it was doing. Done: the sketch is a note, not art.</li></ol><div class="bx"><span>Practice sketch</span></div></div><div class="folio"><span>Trail Nature Journal</span><span>4</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Trail ethics</div><h2>Respect wildlife and plants</h2></div><div class="r">If it reacts to you,<br>you are too close</div></div>
+<p class="lead">Good observers are invisible. If an animal stops feeding, stares at you, moves away or calls in alarm, step back.</p>
+<div class="ruleset">
+<div><div class="n">1</div><div><h3>Keep your distance</h3><p>Use binoculars or a zoom lens instead of walking closer. Many national parks ask you to stay at least 25 yards (23 m) from most wildlife and 100 yards (91 m) from bears and wolves. Rules differ by park: check the park's own page.</p></div></div>
+<div><div class="n">2</div><div><h3>Never feed wildlife</h3><p>Human food makes animals sick and teaches them to approach people, which often ends badly for the animal. Pack out every crumb and peel.</p></div></div>
+<div><div class="n">3</div><div><h3>Leave nests and young alone</h3><p>Watch nests from far away and only briefly. A young bird on the ground is usually being cared for by its parents nearby. Nests, eggs and feathers of most wild birds are protected by law in the US and Canada: sketch them, do not collect them.</p></div></div>
+<div><div class="n">4</div><div><h3>Go easy on bird song playback</h3><p>Playing recordings to call birds in stresses them. Use it rarely or not at all, never near nests or for rare birds, and never where a park does not allow it.</p></div></div>
+<div><div class="n">5</div><div><h3>Do not pick or dig plants</h3><p>In US national parks and in Canada's national parks it is not allowed to pick flowers or take plants, rocks, antlers or other natural objects. Other parks and reserves have their own rules. Photograph and sketch instead.</p></div></div>
+<div><div class="n">6</div><div><h3>Stay on the trail</h3><p>Stepping off the path to get closer tramples plants and nests. On muddy trails, walk through the middle instead of widening the path.</p></div></div>
+<div><div class="n">7</div><div><h3>Never eat what you find</h3><p>Do not eat wild plants, berries or mushrooms based on a book, an app or this journal. Many look-alikes are poisonous.</p></div></div></div>
+<p class="small" style="margin-top:8pt">Follow park rules. Check the National Park Service (nps.gov), Parks Canada (parks.canada.ca), your state or provincial parks and Leave No Trace (lnt.org).</p>
+<div class="lab" style="margin-top:6pt">Park rules to remember where I hike</div><div class="notes"></div><div class="folio"><span>Trail Nature Journal</span><span>5</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Birding life list</div><h2>My first 100 birds</h2></div><div class="r">Birds 1 to 50</div></div>
+<div class="ll"><div><div class="lr h"><span>#</span><span>Species</span><span>Date</span><span>Place</span></div><div class="lr"><span class="n">1</span><span></span><span></span><span></span></div><div class="lr"><span class="n">2</span><span></span><span></span><span></span></div><div class="lr"><span class="n">3</span><span></span><span></span><span></span></div><div class="lr"><span class="n">4</span><span></span><span></span><span></span></div><div class="lr"><span class="n">5</span><span></span><span></span><span></span></div><div class="lr"><span class="n">6</span><span></span><span></span><span></span></div><div class="lr"><span class="n">7</span><span></span><span></span><span></span></div><div class="lr"><span class="n">8</span><span></span><span></span><span></span></div><div class="lr"><span class="n">9</span><span></span><span></span><span></span></div><div class="lr"><span class="n">10</span><span></span><span></span><span></span></div><div class="lr"><span class="n">11</span><span></span><span></span><span></span></div><div class="lr"><span class="n">12</span><span></span><span></span><span></span></div><div class="lr"><span class="n">13</span><span></span><span></span><span></span></div><div class="lr"><span class="n">14</span><span></span><span></span><span></span></div><div class="lr"><span class="n">15</span><span></span><span></span><span></span></div><div class="lr"><span class="n">16</span><span></span><span></span><span></span></div><div class="lr"><span class="n">17</span><span></span><span></span><span></span></div><div class="lr"><span class="n">18</span><span></span><span></span><span></span></div><div class="lr"><span class="n">19</span><span></span><span></span><span></span></div><div class="lr"><span class="n">20</span><span></span><span></span><span></span></div><div class="lr"><span class="n">21</span><span></span><span></span><span></span></div><div class="lr"><span class="n">22</span><span></span><span></span><span></span></div><div class="lr"><span class="n">23</span><span></span><span></span><span></span></div><div class="lr"><span class="n">24</span><span></span><span></span><span></span></div><div class="lr"><span class="n">25</span><span></span><span></span><span></span></div></div><div><div class="lr h"><span>#</span><span>Species</span><span>Date</span><span>Place</span></div><div class="lr"><span class="n">26</span><span></span><span></span><span></span></div><div class="lr"><span class="n">27</span><span></span><span></span><span></span></div><div class="lr"><span class="n">28</span><span></span><span></span><span></span></div><div class="lr"><span class="n">29</span><span></span><span></span><span></span></div><div class="lr"><span class="n">30</span><span></span><span></span><span></span></div><div class="lr"><span class="n">31</span><span></span><span></span><span></span></div><div class="lr"><span class="n">32</span><span></span><span></span><span></span></div><div class="lr"><span class="n">33</span><span></span><span></span><span></span></div><div class="lr"><span class="n">34</span><span></span><span></span><span></span></div><div class="lr"><span class="n">35</span><span></span><span></span><span></span></div><div class="lr"><span class="n">36</span><span></span><span></span><span></span></div><div class="lr"><span class="n">37</span><span></span><span></span><span></span></div><div class="lr"><span class="n">38</span><span></span><span></span><span></span></div><div class="lr"><span class="n">39</span><span></span><span></span><span></span></div><div class="lr"><span class="n">40</span><span></span><span></span><span></span></div><div class="lr"><span class="n">41</span><span></span><span></span><span></span></div><div class="lr"><span class="n">42</span><span></span><span></span><span></span></div><div class="lr"><span class="n">43</span><span></span><span></span><span></span></div><div class="lr"><span class="n">44</span><span></span><span></span><span></span></div><div class="lr"><span class="n">45</span><span></span><span></span><span></span></div><div class="lr"><span class="n">46</span><span></span><span></span><span></span></div><div class="lr"><span class="n">47</span><span></span><span></span><span></span></div><div class="lr"><span class="n">48</span><span></span><span></span><span></span></div><div class="lr"><span class="n">49</span><span></span><span></span><span></span></div><div class="lr"><span class="n">50</span><span></span><span></span><span></span></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>6</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Birding life list</div><h2>Life list, continued</h2></div><div class="r">Birds 51 to 100</div></div>
+<div class="ll"><div><div class="lr h"><span>#</span><span>Species</span><span>Date</span><span>Place</span></div><div class="lr"><span class="n">51</span><span></span><span></span><span></span></div><div class="lr"><span class="n">52</span><span></span><span></span><span></span></div><div class="lr"><span class="n">53</span><span></span><span></span><span></span></div><div class="lr"><span class="n">54</span><span></span><span></span><span></span></div><div class="lr"><span class="n">55</span><span></span><span></span><span></span></div><div class="lr"><span class="n">56</span><span></span><span></span><span></span></div><div class="lr"><span class="n">57</span><span></span><span></span><span></span></div><div class="lr"><span class="n">58</span><span></span><span></span><span></span></div><div class="lr"><span class="n">59</span><span></span><span></span><span></span></div><div class="lr"><span class="n">60</span><span></span><span></span><span></span></div><div class="lr"><span class="n">61</span><span></span><span></span><span></span></div><div class="lr"><span class="n">62</span><span></span><span></span><span></span></div><div class="lr"><span class="n">63</span><span></span><span></span><span></span></div><div class="lr"><span class="n">64</span><span></span><span></span><span></span></div><div class="lr"><span class="n">65</span><span></span><span></span><span></span></div><div class="lr"><span class="n">66</span><span></span><span></span><span></span></div><div class="lr"><span class="n">67</span><span></span><span></span><span></span></div><div class="lr"><span class="n">68</span><span></span><span></span><span></span></div><div class="lr"><span class="n">69</span><span></span><span></span><span></span></div><div class="lr"><span class="n">70</span><span></span><span></span><span></span></div><div class="lr"><span class="n">71</span><span></span><span></span><span></span></div><div class="lr"><span class="n">72</span><span></span><span></span><span></span></div><div class="lr"><span class="n">73</span><span></span><span></span><span></span></div><div class="lr"><span class="n">74</span><span></span><span></span><span></span></div><div class="lr"><span class="n">75</span><span></span><span></span><span></span></div></div><div><div class="lr h"><span>#</span><span>Species</span><span>Date</span><span>Place</span></div><div class="lr"><span class="n">76</span><span></span><span></span><span></span></div><div class="lr"><span class="n">77</span><span></span><span></span><span></span></div><div class="lr"><span class="n">78</span><span></span><span></span><span></span></div><div class="lr"><span class="n">79</span><span></span><span></span><span></span></div><div class="lr"><span class="n">80</span><span></span><span></span><span></span></div><div class="lr"><span class="n">81</span><span></span><span></span><span></span></div><div class="lr"><span class="n">82</span><span></span><span></span><span></span></div><div class="lr"><span class="n">83</span><span></span><span></span><span></span></div><div class="lr"><span class="n">84</span><span></span><span></span><span></span></div><div class="lr"><span class="n">85</span><span></span><span></span><span></span></div><div class="lr"><span class="n">86</span><span></span><span></span><span></span></div><div class="lr"><span class="n">87</span><span></span><span></span><span></span></div><div class="lr"><span class="n">88</span><span></span><span></span><span></span></div><div class="lr"><span class="n">89</span><span></span><span></span><span></span></div><div class="lr"><span class="n">90</span><span></span><span></span><span></span></div><div class="lr"><span class="n">91</span><span></span><span></span><span></span></div><div class="lr"><span class="n">92</span><span></span><span></span><span></span></div><div class="lr"><span class="n">93</span><span></span><span></span><span></span></div><div class="lr"><span class="n">94</span><span></span><span></span><span></span></div><div class="lr"><span class="n">95</span><span></span><span></span><span></span></div><div class="lr"><span class="n">96</span><span></span><span></span><span></span></div><div class="lr"><span class="n">97</span><span></span><span></span><span></span></div><div class="lr"><span class="n">98</span><span></span><span></span><span></span></div><div class="lr"><span class="n">99</span><span></span><span></span><span></span></div><div class="lr"><span class="n">100</span><span></span><span></span><span></span></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>7</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Bird field notes</div><h2>Birds I saw</h2></div><div class="r">Birds 1 and 2</div></div><div class="fn"><div class="top"><h3>Bird 1</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="fn"><div class="top"><h3>Bird 2</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>8</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Bird field notes</div><h2>Birds I saw</h2></div><div class="r">Birds 3 and 4</div></div><div class="fn"><div class="top"><h3>Bird 3</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="fn"><div class="top"><h3>Bird 4</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>9</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Bird field notes</div><h2>Birds I saw</h2></div><div class="r">Birds 5 and 6</div></div><div class="fn"><div class="top"><h3>Bird 5</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="fn"><div class="top"><h3>Bird 6</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>10</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Bird field notes</div><h2>Birds I saw</h2></div><div class="r">Birds 7 and 8</div></div><div class="fn"><div class="top"><h3>Bird 7</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="fn"><div class="top"><h3>Bird 8</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>11</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Bird field notes</div><h2>Birds I saw</h2></div><div class="r">Birds 9 and 10</div></div><div class="fn"><div class="top"><h3>Bird 9</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="fn"><div class="top"><h3>Bird 10</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>12</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Bird field notes</div><h2>Birds I saw</h2></div><div class="r">Birds 11 and 12</div></div><div class="fn"><div class="top"><h3>Bird 11</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="fn"><div class="top"><h3>Bird 12</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>13</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Bird field notes</div><h2>Birds I saw</h2></div><div class="r">Birds 13 and 14</div></div><div class="fn"><div class="top"><h3>Bird 13</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="fn"><div class="top"><h3>Bird 14</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>14</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Bird field notes</div><h2>Birds I saw</h2></div><div class="r">Birds 15 and 16</div></div><div class="fn"><div class="top"><h3>Bird 15</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="fn"><div class="top"><h3>Bird 16</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="fl">Weather</div>
+<div class="ol">Size</div><div class="opts"><span>Sparrow</span><span>Robin</span><span>Crow</span><span>Bigger</span></div>
+<div class="ol">Seen in</div><div class="opts"><span>Forest</span><span>Meadow</span><span>Water</span><span>Shrubs</span><span>Overhead</span></div>
+<div class="fl">Colours and markings</div><div class="wl"></div>
+<div class="fl">Call or song</div><div class="fl">What it was doing</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: bill, tail,<br>markings</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>15</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Wildflower and plant notes</div><h2>Plants I found</h2></div><div class="r">Plants 1 and 2</div></div><div class="fn"><div class="top"><h3>Plant 1</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div>
+<div class="ol">Type</div><div class="opts"><span>Wildflower</span><span>Shrub</span><span>Fern</span><span>Grass</span><span>Other</span></div>
+<div class="ol">Leaves</div><div class="opts"><span>Smooth edge</span><span>Toothed</span><span>Lobed</span><span>Compound</span><span>Needle-like</span></div>
+<div class="ol">Leaves grow</div><div class="opts"><span>Opposite</span><span>Alternate</span><span>In a ring</span><span>From the base</span></div>
+<div class="f2"><div class="fl">Flower colour</div><div class="fl">Petals</div>
+<div class="fl">Height <span class="u"><b></b>in / <b></b>cm</span></div><div class="fl">Habitat</div></div>
+<div class="fl">Smell, texture, insects on it</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: flower</span></div><div><span>Sketch: leaf</span></div></div></div></div><div class="fn"><div class="top"><h3>Plant 2</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div>
+<div class="ol">Type</div><div class="opts"><span>Wildflower</span><span>Shrub</span><span>Fern</span><span>Grass</span><span>Other</span></div>
+<div class="ol">Leaves</div><div class="opts"><span>Smooth edge</span><span>Toothed</span><span>Lobed</span><span>Compound</span><span>Needle-like</span></div>
+<div class="ol">Leaves grow</div><div class="opts"><span>Opposite</span><span>Alternate</span><span>In a ring</span><span>From the base</span></div>
+<div class="f2"><div class="fl">Flower colour</div><div class="fl">Petals</div>
+<div class="fl">Height <span class="u"><b></b>in / <b></b>cm</span></div><div class="fl">Habitat</div></div>
+<div class="fl">Smell, texture, insects on it</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: flower</span></div><div><span>Sketch: leaf</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>16</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Wildflower and plant notes</div><h2>Plants I found</h2></div><div class="r">Plants 3 and 4</div></div><div class="fn"><div class="top"><h3>Plant 3</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div>
+<div class="ol">Type</div><div class="opts"><span>Wildflower</span><span>Shrub</span><span>Fern</span><span>Grass</span><span>Other</span></div>
+<div class="ol">Leaves</div><div class="opts"><span>Smooth edge</span><span>Toothed</span><span>Lobed</span><span>Compound</span><span>Needle-like</span></div>
+<div class="ol">Leaves grow</div><div class="opts"><span>Opposite</span><span>Alternate</span><span>In a ring</span><span>From the base</span></div>
+<div class="f2"><div class="fl">Flower colour</div><div class="fl">Petals</div>
+<div class="fl">Height <span class="u"><b></b>in / <b></b>cm</span></div><div class="fl">Habitat</div></div>
+<div class="fl">Smell, texture, insects on it</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: flower</span></div><div><span>Sketch: leaf</span></div></div></div></div><div class="fn"><div class="top"><h3>Plant 4</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div>
+<div class="ol">Type</div><div class="opts"><span>Wildflower</span><span>Shrub</span><span>Fern</span><span>Grass</span><span>Other</span></div>
+<div class="ol">Leaves</div><div class="opts"><span>Smooth edge</span><span>Toothed</span><span>Lobed</span><span>Compound</span><span>Needle-like</span></div>
+<div class="ol">Leaves grow</div><div class="opts"><span>Opposite</span><span>Alternate</span><span>In a ring</span><span>From the base</span></div>
+<div class="f2"><div class="fl">Flower colour</div><div class="fl">Petals</div>
+<div class="fl">Height <span class="u"><b></b>in / <b></b>cm</span></div><div class="fl">Habitat</div></div>
+<div class="fl">Smell, texture, insects on it</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: flower</span></div><div><span>Sketch: leaf</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>17</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Wildflower and plant notes</div><h2>Plants I found</h2></div><div class="r">Plants 5 and 6</div></div><div class="fn"><div class="top"><h3>Plant 5</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div>
+<div class="ol">Type</div><div class="opts"><span>Wildflower</span><span>Shrub</span><span>Fern</span><span>Grass</span><span>Other</span></div>
+<div class="ol">Leaves</div><div class="opts"><span>Smooth edge</span><span>Toothed</span><span>Lobed</span><span>Compound</span><span>Needle-like</span></div>
+<div class="ol">Leaves grow</div><div class="opts"><span>Opposite</span><span>Alternate</span><span>In a ring</span><span>From the base</span></div>
+<div class="f2"><div class="fl">Flower colour</div><div class="fl">Petals</div>
+<div class="fl">Height <span class="u"><b></b>in / <b></b>cm</span></div><div class="fl">Habitat</div></div>
+<div class="fl">Smell, texture, insects on it</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: flower</span></div><div><span>Sketch: leaf</span></div></div></div></div><div class="fn"><div class="top"><h3>Plant 6</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div>
+<div class="ol">Type</div><div class="opts"><span>Wildflower</span><span>Shrub</span><span>Fern</span><span>Grass</span><span>Other</span></div>
+<div class="ol">Leaves</div><div class="opts"><span>Smooth edge</span><span>Toothed</span><span>Lobed</span><span>Compound</span><span>Needle-like</span></div>
+<div class="ol">Leaves grow</div><div class="opts"><span>Opposite</span><span>Alternate</span><span>In a ring</span><span>From the base</span></div>
+<div class="f2"><div class="fl">Flower colour</div><div class="fl">Petals</div>
+<div class="fl">Height <span class="u"><b></b>in / <b></b>cm</span></div><div class="fl">Habitat</div></div>
+<div class="fl">Smell, texture, insects on it</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: flower</span></div><div><span>Sketch: leaf</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>18</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Wildflower and plant notes</div><h2>Plants I found</h2></div><div class="r">Plants 7 and 8</div></div><div class="fn"><div class="top"><h3>Plant 7</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div>
+<div class="ol">Type</div><div class="opts"><span>Wildflower</span><span>Shrub</span><span>Fern</span><span>Grass</span><span>Other</span></div>
+<div class="ol">Leaves</div><div class="opts"><span>Smooth edge</span><span>Toothed</span><span>Lobed</span><span>Compound</span><span>Needle-like</span></div>
+<div class="ol">Leaves grow</div><div class="opts"><span>Opposite</span><span>Alternate</span><span>In a ring</span><span>From the base</span></div>
+<div class="f2"><div class="fl">Flower colour</div><div class="fl">Petals</div>
+<div class="fl">Height <span class="u"><b></b>in / <b></b>cm</span></div><div class="fl">Habitat</div></div>
+<div class="fl">Smell, texture, insects on it</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: flower</span></div><div><span>Sketch: leaf</span></div></div></div></div><div class="fn"><div class="top"><h3>Plant 8</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div>
+<div class="ol">Type</div><div class="opts"><span>Wildflower</span><span>Shrub</span><span>Fern</span><span>Grass</span><span>Other</span></div>
+<div class="ol">Leaves</div><div class="opts"><span>Smooth edge</span><span>Toothed</span><span>Lobed</span><span>Compound</span><span>Needle-like</span></div>
+<div class="ol">Leaves grow</div><div class="opts"><span>Opposite</span><span>Alternate</span><span>In a ring</span><span>From the base</span></div>
+<div class="f2"><div class="fl">Flower colour</div><div class="fl">Petals</div>
+<div class="fl">Height <span class="u"><b></b>in / <b></b>cm</span></div><div class="fl">Habitat</div></div>
+<div class="fl">Smell, texture, insects on it</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch: flower</span></div><div><span>Sketch: leaf</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>19</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Tree notes</div><h2>Trees I met</h2></div><div class="r">Trees 1 and 2</div></div><div class="fn"><div class="top"><h3>Tree 1</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="f2"><div class="fl">Height guess <span class="u"><b></b>ft / m</span></div><div class="fl">Trunk width</div></div>
+<div class="ol">Bark</div><div class="opts"><span>Smooth</span><span>Furrowed</span><span>Peeling</span><span>Plates</span><span>Papery</span></div>
+<div class="ol">Leaves</div><div class="opts"><span>Broad leaves</span><span>Needles in bundles</span><span>Single needles</span><span>Scales</span></div>
+<div class="f2"><div class="fl">Leaf length <span class="u"><b></b>in / cm</span></div><div class="fl">Colour now</div></div>
+<div class="fl">Cones, nuts, fruit or buds</div><div class="fl">Animals or birds using it</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Bark rubbing<br>paper on bark, rub<br>with a crayon side</span></div><div><span>Leaf or needle</span></div></div></div></div><div class="fn"><div class="top"><h3>Tree 2</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="f2"><div class="fl">Height guess <span class="u"><b></b>ft / m</span></div><div class="fl">Trunk width</div></div>
+<div class="ol">Bark</div><div class="opts"><span>Smooth</span><span>Furrowed</span><span>Peeling</span><span>Plates</span><span>Papery</span></div>
+<div class="ol">Leaves</div><div class="opts"><span>Broad leaves</span><span>Needles in bundles</span><span>Single needles</span><span>Scales</span></div>
+<div class="f2"><div class="fl">Leaf length <span class="u"><b></b>in / cm</span></div><div class="fl">Colour now</div></div>
+<div class="fl">Cones, nuts, fruit or buds</div><div class="fl">Animals or birds using it</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Bark rubbing<br>paper on bark, rub<br>with a crayon side</span></div><div><span>Leaf or needle</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>20</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Tree notes</div><h2>Trees I met</h2></div><div class="r">Trees 3 and 4</div></div><div class="fn"><div class="top"><h3>Tree 3</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="f2"><div class="fl">Height guess <span class="u"><b></b>ft / m</span></div><div class="fl">Trunk width</div></div>
+<div class="ol">Bark</div><div class="opts"><span>Smooth</span><span>Furrowed</span><span>Peeling</span><span>Plates</span><span>Papery</span></div>
+<div class="ol">Leaves</div><div class="opts"><span>Broad leaves</span><span>Needles in bundles</span><span>Single needles</span><span>Scales</span></div>
+<div class="f2"><div class="fl">Leaf length <span class="u"><b></b>in / cm</span></div><div class="fl">Colour now</div></div>
+<div class="fl">Cones, nuts, fruit or buds</div><div class="fl">Animals or birds using it</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Bark rubbing<br>paper on bark, rub<br>with a crayon side</span></div><div><span>Leaf or needle</span></div></div></div></div><div class="fn"><div class="top"><h3>Tree 4</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div><div class="f2"><div class="fl">Height guess <span class="u"><b></b>ft / m</span></div><div class="fl">Trunk width</div></div>
+<div class="ol">Bark</div><div class="opts"><span>Smooth</span><span>Furrowed</span><span>Peeling</span><span>Plates</span><span>Papery</span></div>
+<div class="ol">Leaves</div><div class="opts"><span>Broad leaves</span><span>Needles in bundles</span><span>Single needles</span><span>Scales</span></div>
+<div class="f2"><div class="fl">Leaf length <span class="u"><b></b>in / cm</span></div><div class="fl">Colour now</div></div>
+<div class="fl">Cones, nuts, fruit or buds</div><div class="fl">Animals or birds using it</div>
+<div class="f2"><div class="fl">My ID</div><div class="fl">Checked with</div></div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Bark rubbing<br>paper on bark, rub<br>with a crayon side</span></div><div><span>Leaf or needle</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>21</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Tracks and signs</div><h2>Who passed here?</h2></div><div class="r">Tracks 1 and 2</div></div><div class="fn"><div class="top"><h3>Track 1</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div>
+<div class="ol">Surface</div><div class="opts"><span>Snow</span><span>Mud</span><span>Sand</span><span>Dust</span></div>
+<div class="f2"><div class="fl">Length <span class="u"><b></b>in / cm</span></div><div class="fl">Width <span class="u"><b></b>in / cm</span></div></div>
+<div class="f2"><div class="fl">Stride <span class="u"><b></b>in / cm</span></div><div class="fl">Toes</div></div>
+<div class="ol">Claws</div><div class="opts"><span>Showing</span><span>Not showing</span><span>Hooves</span></div>
+<div class="ol">Other signs</div><div class="opts"><span>Scat</span><span>Chewed</span><span>Feathers</span><span>Path</span><span>Den</span></div>
+<div class="fl">What made it (my guess)</div><div class="fl">Checked with</div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch one print<br>and the pattern</span></div></div></div></div><div class="fn"><div class="top"><h3>Track 2</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div>
+<div class="ol">Surface</div><div class="opts"><span>Snow</span><span>Mud</span><span>Sand</span><span>Dust</span></div>
+<div class="f2"><div class="fl">Length <span class="u"><b></b>in / cm</span></div><div class="fl">Width <span class="u"><b></b>in / cm</span></div></div>
+<div class="f2"><div class="fl">Stride <span class="u"><b></b>in / cm</span></div><div class="fl">Toes</div></div>
+<div class="ol">Claws</div><div class="opts"><span>Showing</span><span>Not showing</span><span>Hooves</span></div>
+<div class="ol">Other signs</div><div class="opts"><span>Scat</span><span>Chewed</span><span>Feathers</span><span>Path</span><span>Den</span></div>
+<div class="fl">What made it (my guess)</div><div class="fl">Checked with</div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch one print<br>and the pattern</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>22</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Tracks and signs</div><h2>Who passed here?</h2></div><div class="r">Tracks 3 and 4</div></div><div class="fn"><div class="top"><h3>Track 3</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div>
+<div class="ol">Surface</div><div class="opts"><span>Snow</span><span>Mud</span><span>Sand</span><span>Dust</span></div>
+<div class="f2"><div class="fl">Length <span class="u"><b></b>in / cm</span></div><div class="fl">Width <span class="u"><b></b>in / cm</span></div></div>
+<div class="f2"><div class="fl">Stride <span class="u"><b></b>in / cm</span></div><div class="fl">Toes</div></div>
+<div class="ol">Claws</div><div class="opts"><span>Showing</span><span>Not showing</span><span>Hooves</span></div>
+<div class="ol">Other signs</div><div class="opts"><span>Scat</span><span>Chewed</span><span>Feathers</span><span>Path</span><span>Den</span></div>
+<div class="fl">What made it (my guess)</div><div class="fl">Checked with</div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch one print<br>and the pattern</span></div></div></div></div><div class="fn"><div class="top"><h3>Track 4</h3><span>Date ______________&nbsp;&nbsp; Time ________</span></div>
+<div class="body"><div><div class="fl">Place</div>
+<div class="ol">Surface</div><div class="opts"><span>Snow</span><span>Mud</span><span>Sand</span><span>Dust</span></div>
+<div class="f2"><div class="fl">Length <span class="u"><b></b>in / cm</span></div><div class="fl">Width <span class="u"><b></b>in / cm</span></div></div>
+<div class="f2"><div class="fl">Stride <span class="u"><b></b>in / cm</span></div><div class="fl">Toes</div></div>
+<div class="ol">Claws</div><div class="opts"><span>Showing</span><span>Not showing</span><span>Hooves</span></div>
+<div class="ol">Other signs</div><div class="opts"><span>Scat</span><span>Chewed</span><span>Feathers</span><span>Path</span><span>Den</span></div>
+<div class="fl">What made it (my guess)</div><div class="fl">Checked with</div><div class="ol">More notes</div><div class="nl"></div></div><div class="sk"><div><span>Sketch one print<br>and the pattern</span></div></div></div></div><div class="folio"><span>Trail Nature Journal</span><span>23</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Seasons</div><h2>Winter firsts</h2></div><div class="r">Bare trees, clear tracks</div></div>
+<div class="look"><h3>What to look for in winter</h3><ul><li>Fresh snow shows tracks best, often the morning after a snowfall</li><li>Birds gather where food is: berry bushes, conifers and feeders</li><li>Bare branches make birds and old nests easier to see (leave nests alone)</li><li>Learn trees by bark, buds and twigs</li><li>Some owls call and start nesting in late winter</li><li>Bird counts run from mid-December to early January</li></ul></div>
+<div class="sr h"><span>First of the year: what I saw</span><span>Date</span><span>Where</span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="lab" style="margin-top:10pt">Best moment of the winter</div><div class="notes"></div><div class="folio"><span>Trail Nature Journal</span><span>24</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Seasons</div><h2>Spring firsts</h2></div><div class="r">Songs at dawn, early flowers</div></div>
+<div class="look"><h3>What to look for in spring</h3><ul><li>Migrating birds return; in much of the US and Canada the peak is April and May</li><li>Birds sing most in the first hours after sunrise</li><li>Early wildflowers bloom on the forest floor before the trees leaf out</li><li>Soft mud holds clear tracks</li><li>Muddy trails: walk through the middle, not around</li><li>Nesting season starts: give nests extra space</li></ul></div>
+<div class="sr h"><span>First of the year: what I saw</span><span>Date</span><span>Where</span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="lab" style="margin-top:10pt">Best moment of the spring</div><div class="notes"></div><div class="folio"><span>Trail Nature Journal</span><span>25</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Seasons</div><h2>Summer firsts</h2></div><div class="r">Peak flowers, young animals</div></div>
+<div class="look"><h3>What to look for in summer</h3><ul><li>Wildflowers peak; higher up in the mountains they bloom later in the summer</li><li>Young birds leave the nest; parents are usually close by, so leave them</li><li>Butterflies, bees and dragonflies are easiest to watch on warm days</li><li>Go early: animals are more active in the cool morning</li><li>Heat and ticks: carry water and do a tick check after the hike</li><li>Long days: plan a sunrise or evening walk, back before dark</li></ul></div>
+<div class="sr h"><span>First of the year: what I saw</span><span>Date</span><span>Where</span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="lab" style="margin-top:10pt">Best moment of the summer</div><div class="notes"></div><div class="folio"><span>Trail Nature Journal</span><span>26</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Seasons</div><h2>Fall firsts</h2></div><div class="r">Migration, colour, seeds</div></div>
+<div class="look"><h3>What to look for in fall</h3><ul><li>Birds migrate south; hawks often follow ridges on clear fall days</li><li>Leaves change colour: note the date for each tree you know</li><li>Look for seeds, nuts, cones and berries, and who eats them</li><li>Mushrooms appear after rain: photograph them, never eat them</li><li>Hunting seasons open: wear blaze orange where hunting is allowed</li><li>Days get short: check the sunset time before you start</li></ul></div>
+<div class="sr h"><span>First of the year: what I saw</span><span>Date</span><span>Where</span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="sr"><span></span><span></span><span></span></div><div class="lab" style="margin-top:10pt">Best moment of the fall</div><div class="notes"></div><div class="folio"><span>Trail Nature Journal</span><span>27</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Tally</div><h2>Monthly sightings</h2></div><div class="r">One year<br>at a glance</div></div>
+<p style="font-size:10pt;margin:0 0 4pt">Count new entries each month (not repeats). Add the totals at the end of the year.</p>
+<div class="mt h"><span>Month</span><span>Hikes</span><span>Birds</span><span>Plants</span><span>Trees</span><span>Tracks</span><span>Best sighting</span></div><div class="mt"><b>Jan</b><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="mt"><b>Feb</b><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="mt"><b>Mar</b><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="mt"><b>Apr</b><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="mt"><b>May</b><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="mt"><b>Jun</b><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="mt"><b>Jul</b><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="mt"><b>Aug</b><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="mt"><b>Sep</b><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="mt"><b>Oct</b><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="mt"><b>Nov</b><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="mt"><b>Dec</b><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="tot" style="margin-top:12pt"><div>Total hikes</div><div>Total birds</div><div>Plants and trees</div><div>Tracks</div></div><div class="folio"><span>Trail Nature Journal</span><span>28</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Places</div><h2>My favourite spots</h2></div><div class="r">Where to go<br>back to</div></div>
+<p style="font-size:10pt;margin:0 0 4pt">Keep the places that gave you the best sightings. Write the trail or area, not exact nest or den sites.</p><div class="fs h"><span>Place</span><span>What I saw</span><span>Best season</span><span>Notes (parking, best time)</span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="fs"><span></span><span></span><span></span><span></span></div><div class="folio"><span>Trail Nature Journal</span><span>29</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Sketches</div><h2>Sketch page</h2></div><div class="r">Anything worth<br>remembering</div></div>
+<div class="free" style="height:8.62in"><span>Sketch, date and place</span></div><div class="folio"><span>Trail Nature Journal</span><span>30</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Identification</div><h2>Where to check your IDs</h2></div><div class="r">Your notes plus<br>a second source</div></div>
+<p class="lead">An ID from a single photo or a single app can be wrong. Check two sources, and when in doubt write "maybe" next to the name.</p>
+<div class="res">
+<div><h3>Bird ID apps</h3><p>Free apps from bird research groups suggest birds from a photo, a description or a recording of the song. Treat the answer as a suggestion and compare it with your notes.</p></div>
+<div><h3>Plant ID apps</h3><p>Photo apps are a good start for wildflowers and trees. Photograph the flower, the leaves and the whole plant. Never use an app to decide if something is safe to eat.</p></div>
+<div><h3>Regional field guides</h3><p>A printed guide for your region (eastern or western North America, or your state or province) works without signal and shows look-alikes side by side.</p></div>
+<div><h3>Community science sites</h3><p>Some free sites let you share sightings with photos so other naturalists can help with the ID, and your records help researchers.</p></div>
+<div><h3>Park rangers and visitor centers</h3><p>Rangers know what lives in their park and often post recent sightings. Many parks run free guided walks.</p></div>
+<div><h3>Nature centers and bird clubs</h3><p>Local nature centers, Audubon chapters (US) and naturalist clubs run beginner walks where you can learn songs and tracks in person.</p></div>
+<div><h3>Bird counts</h3><p>The Christmas Bird Count runs from mid-December to early January (Audubon in the US, Birds Canada in Canada). Beginners are welcome on many count teams.</p></div>
+<div><h3>Official sources</h3><p>Park rules and wildlife safety: nps.gov, parks.canada.ca, your state or provincial wildlife agency, and lnt.org.</p></div></div>
+<div class="lab" style="margin-top:10pt">My apps, guides and local groups</div><div class="notes"></div><div class="folio"><span>Trail Nature Journal</span><span>31</span></div></section><section class="page back fill"><div class="brand">HikeSupply Co.</div>
+<div><h2>Keep noticing</h2>
+<div class="bk" style="margin-top:14pt">
+<div><h3>Hiking Journal &amp; Trail Log</h3><p>Log every hike: route, distance, weather, how it felt and what you want to remember.</p><div class="u">hikesupplyco.com</div></div>
+<div><h3>Pocket Trail Log</h3><p>A print-and-fold mini journal that fits in a pocket for quick notes on the trail.</p><div class="u">hikesupplyco.com</div></div></div>
+<p style="margin-top:22pt;font-size:11pt;max-width:6.4in">Thank you for buying from a small hiking shop. We hope this journal helps you see a little more on every hike.</p></div>
+<div><p style="font-size:8.6pt;max-width:6.6in">This journal gives general nature-watching information. Follow the rules of each park, keep a safe distance from wildlife, and never eat wild plants, berries or mushrooms. Distances and sizes are approximate. For personal use: print as many copies as you like for yourself and your own household. Cover photo: - landsmann - / Pexels.</p>
+<p style="font-size:10pt;margin:0;font-weight:600;color:#F5F1EA">hikesupplyco.com</p></div></section></body></html>
