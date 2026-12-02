@@ -643,7 +643,9 @@
   "url": "https://www.pexels.com/photo/13230183/",
   "alt": "Yellowstone geyser steaming under a cloudy sky",
   "used": false,
-  "topic": "Yellowstone"
+  "topic": "Yellowstone",
+  "pinUsed": "pb20261202-4",
+  "pinDate": "2026-12-02"
  },
  "20563956": {
   "photographer": "Vasilis Karkalas",
@@ -766,7 +768,9 @@
   "url": "https://www.pexels.com/photo/31203678/",
   "alt": "Small hikers on a misty mountain ridge",
   "used": false,
-  "topic": "mountain ridge hiker"
+  "topic": "mountain ridge hiker",
+  "pinUsed": "pb20261202-10",
+  "pinDate": "2026-12-02"
  },
  "34327268": {
   "photographer": "Sonia Mk",
@@ -796,7 +800,9 @@
   "url": "https://www.pexels.com/photo/36408091/",
   "alt": "Red rock fins and junipers in Arches National Park",
   "used": false,
-  "topic": "Arches"
+  "topic": "Arches",
+  "pinUsed": "pb20261202-9",
+  "pinDate": "2026-12-02"
  },
  "40514354": {
   "photographer": "Aman Kushwaha",
@@ -819,7 +825,9 @@
   "url": "https://www.pexels.com/photo/6775235/",
   "alt": "Small hiker on a rocky summit under a bright sky",
   "used": false,
-  "topic": "mountain ridge hiker"
+  "topic": "mountain ridge hiker",
+  "pinUsed": "pb20261202-7",
+  "pinDate": "2026-12-02"
  },
  "8909682": {
   "photographer": "Rockwell branding agency",
