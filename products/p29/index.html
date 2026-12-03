@@ -1,0 +1,534 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../_kit/brand.css"><style>
+@media print{html,body{background:#fff}}
+.lab{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--forest);margin:11pt 0 3pt}
+.wl{border-bottom:0.8pt solid #CFC7B6;height:24pt}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:0 22pt}
+.f3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 18pt}
+.fl{display:flex;align-items:flex-end;gap:6pt;height:25pt;border-bottom:0.8pt solid #CFC7B6;font:600 7.8pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest);padding-bottom:3pt}
+.fl .u{margin-left:auto;font-weight:500;color:#8B8577;letter-spacing:.04em;text-transform:none;font-size:8.5pt}
+.fl .u b{display:inline-block;width:0.45in}
+.ph{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2pt solid var(--forest);padding-bottom:7pt;margin-bottom:10pt}
+.ph h2{margin:0;font-size:21pt}
+.ph .r{font:700 7.5pt/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--sage);text-align:right}
+.pg{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,1fr);gap:8pt 11pt;height:8.42in}
+.pk{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 10pt 8pt;display:grid;grid-template-columns:1fr 0.98in;gap:0 9pt}
+.pk .nm{display:flex;align-items:flex-start;gap:6pt}
+.pk .nm i{flex:none;width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;margin-top:2pt}
+.pk h3{margin:0;font-size:12.6pt;line-height:1.08}
+.pk .st{font:700 7pt/1 var(--sans);letter-spacing:.12em;color:var(--clay);margin:4pt 0 0 17pt}
+.pk .st .nr{display:inline-block;margin-left:5pt;padding:1.5pt 4pt;border:0.8pt solid var(--clay);border-radius:3pt;letter-spacing:.06em}
+.pk .tr{font-size:8.6pt;line-height:1.3;margin-top:6pt}
+.pk .tr b{display:block;color:var(--forest);font-size:9pt}
+.pk .tr span{display:block;color:#5F5F5A}
+.pk .en{font-size:7.9pt;line-height:1.28;color:#6B6B66;margin-top:4pt}
+.pk .vd{display:flex;align-items:flex-end;gap:5pt;font:700 6.8pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin-top:auto;padding-top:4pt}
+.pk .vd s{flex:1;border-bottom:0.8pt solid #BDB5A4;height:12pt;text-decoration:none}
+.pk .l{display:flex;flex-direction:column}
+.stamp{border:1.1pt dashed #B9B1A0;border-radius:6pt;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5pt;font:700 6.3pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#B0A898}
+.pk.blank{background:var(--soft);border-color:var(--soft);display:block}
+.az{columns:3;column-gap:16pt;font-size:9.8pt;margin-top:6pt}
+.az div{display:flex;align-items:center;gap:6pt;padding:5.6pt 0;border-bottom:0.6pt solid var(--line);break-inside:avoid}
+.az div i{flex:none;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff}
+.az div em{font-style:normal;margin-left:auto;font:700 7pt/1 var(--sans);letter-spacing:.08em;color:var(--sage)}
+.az div b{font-weight:500;font-size:7.5pt;color:var(--sage);width:13pt}
+.ca{columns:3;column-gap:16pt;font-size:9.2pt}
+.ca .prov{break-inside:avoid;margin-bottom:11pt}
+.ca h4{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin:0 0 3pt;padding-top:3pt}
+.ca div.r{display:flex;align-items:flex-start;gap:6pt;padding:4.6pt 0;border-bottom:0.6pt solid var(--line)}
+.ca div.r i{flex:none;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;margin-top:1pt}
+.ca div.r em{font-style:normal;font:700 6.6pt/1 var(--sans);letter-spacing:.06em;color:var(--sage);margin-left:auto;padding-top:2pt}
+.t10{display:grid;grid-template-columns:1fr 1fr;gap:9pt 12pt}
+.t10>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;display:grid;grid-template-columns:22pt 1fr;gap:0 6pt}
+.t10 .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.t10 h3{margin:0 0 4pt;font-size:13pt}
+.t10 p{margin:0;font-size:9.2pt;line-height:1.38}
+.t10 p.s{color:#6B6B66;font-size:8.8pt;margin-top:4pt}
+.steps2{display:grid;grid-template-columns:1fr 1fr;gap:10pt 16pt}
+.steps2>div{display:grid;grid-template-columns:28pt 1fr;gap:8pt;padding:9pt 0;border-bottom:0.6pt solid var(--line)}
+.steps2 .n{font:600 20pt/1 var(--serif);color:var(--clay)}
+.steps2 h3{margin:0 0 3pt;font-size:12.5pt}
+.steps2 p{margin:0;font-size:9.8pt;line-height:1.42}
+.pass{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.pass>div{background:#fff;border:1pt solid var(--line);border-radius:9pt;padding:11pt 13pt}
+.pass h3{margin:0 0 4pt;font-size:13pt}
+.pass p{margin:0 0 4pt;font-size:9.6pt;line-height:1.42}
+.pass .pr{font:600 13.5pt/1.15 var(--serif);color:var(--clay);margin:2pt 0 5pt}
+.log{border:1pt solid #CFC7B6;border-radius:9pt;background:#fff;padding:11pt 13pt;margin-bottom:12pt}
+.log .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:2pt}
+.log .top h3{margin:0;font-size:14pt}
+.opts{display:flex;flex-wrap:wrap;gap:4pt 11pt;font-size:8.8pt;margin-top:5pt}
+.opts span::before{content:"";display:inline-block;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-right:4pt;vertical-align:-1pt;background:#fff}
+.lg{display:grid;grid-template-columns:1fr 1.15in;gap:0 12pt}
+.lg .stamp{height:1.15in;margin-top:8pt}
+.goal{display:grid;grid-template-columns:22pt 1.7fr 1fr 1fr 0.8fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:30pt;padding-bottom:4pt;font-size:9pt}
+.goal.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.5pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.goal .n{font:600 14pt/1 var(--serif);color:var(--clay)}
+.seas{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt;margin-top:8pt}
+.seas>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;height:2.12in}
+.seas h3{margin:0 0 2pt;font-size:12.5pt}
+.seas p{margin:0;font-size:8.4pt;color:#6B6B66}
+.seas .wl{height:21pt}
+.cnt{display:grid;grid-template-columns:repeat(8,1fr);gap:5pt}
+.cnt div{height:0.44in;width:0.44in;justify-self:center;border:1pt solid #CFC7B6;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font:600 8.5pt/1 var(--serif);color:#A39C8D}
+.cnt div.ms{border:1.6pt solid var(--clay);color:var(--clay)}
+.sts{display:grid;grid-template-columns:repeat(8,1fr);gap:5pt}
+.sts div{border:1pt solid #CFC7B6;border-radius:5pt;background:#fff;text-align:center;padding:5pt 0;font:700 8.5pt/1 var(--sans);letter-spacing:.06em;color:var(--forest)}
+.tot{display:grid;grid-template-columns:repeat(4,1fr);gap:10pt;margin-top:8pt}
+.tot>div{background:var(--soft);border-radius:8pt;padding:10pt 12pt;height:0.85in;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.lnt{display:grid;grid-template-columns:1fr 1fr;gap:4pt 18pt}
+.lnt>div{display:grid;grid-template-columns:24pt 1fr;gap:8pt;padding:11pt 0;border-bottom:0.6pt solid var(--line)}
+.lnt .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.lnt h3{margin:0 0 4pt;font-size:13pt}
+.lnt p{margin:0;font-size:10.2pt;line-height:1.45}
+.free{border:1pt solid #CFC7B6;border-radius:10pt;background:#fff;position:relative;height:8.55in}
+.free span{position:absolute;left:12pt;top:10pt;font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#A39C8D}
+.back{background:var(--forest);color:var(--stone);display:flex;flex-direction:column;justify-content:space-between}
+.back h2{color:var(--stone);font-size:28pt}
+.back p{color:#D9DED6}
+.back .brand{font:700 9pt/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--sage)}
+.bk{display:grid;grid-template-columns:1fr 1fr;gap:14pt}
+.bk>div{border:1pt solid #5C6E5E;border-radius:10pt;padding:14pt 16pt}
+.bk h3{color:var(--stone);margin:0 0 6pt;font-size:15pt}
+.bk p{font-size:10pt;margin:0 0 8pt}
+.bk .u{font:600 8.6pt/1.4 var(--sans);color:#E9C9B6;}
+html.bw .page{background:#fff}
+html.bw{--forest:#222;--clay:#444;--sage:#666;--rust:#333;--soft:#fff}
+html.bw .cover,html.bw .back{background:#fff;color:#222;border:2pt solid #222}
+html.bw .cover h1,html.bw .back h2,html.bw .bk h3{color:#222}
+html.bw .cover .sub,html.bw .cover .meta,html.bw .cover .brand,html.bw .back p,html.bw .back .brand{color:#333 !important}
+html.bw .bk .u{color:#222}
+html.bw .bk>div{border-color:#999}
+html.bw .cover svg *{fill:none !important;stroke:#222 !important}
+html.bw .box,html.bw .tot>div,html.bw .pk.blank{background:#fff;border:0.8pt solid #999}
+html.bw .warn{background:#fff}
+html.bw .box.forest{color:#222}html.bw .box.forest h3{color:#222}
+.cover.photo{position:relative;overflow:hidden;background:#1F3A2E}
+.cover.photo .cphoto{position:absolute;inset:0;background:url(cover-photo.jpg) center top/cover no-repeat}
+.cover.photo .cshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,38,30,.55) 0%,rgba(20,38,30,0) 18%,rgba(20,38,30,0) 42%,rgba(20,38,30,.82) 70%,rgba(20,38,30,.96) 100%)}
+.cover.photo .brand{color:#F5F1EA;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.cover.photo .bwart{display:none}
+.cover.photo .sub{color:#E4E8E1}
+html.bw .cover.photo .cphoto,html.bw .cover.photo .cshade{display:none}
+html.bw .cover.photo .bwart{display:flex}
+html.bw .cover.photo .brand{text-shadow:none}
+</style><style>
+.meal{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt 8pt}
+.meal .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5pt solid var(--forest);padding-bottom:5pt}
+.meal .top h3{margin:0;font-size:13.5pt}
+.meal .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.mr{display:grid;grid-template-columns:0.72in 1fr 0.55in;gap:0 8pt;border-bottom:0.6pt solid var(--line)}
+.mr .k{font:700 7.3pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);padding-top:7pt}
+.mr .w{border-left:0.6pt dashed #CFC7B6;font:600 6.6pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#A39C8D;padding:7pt 0 0 6pt}
+.mr .t .wl{height:19pt;border-bottom:0.6pt solid #E4DED2}
+.mr .t .wl:last-child{border-bottom:0}
+.m2{display:grid;grid-template-columns:1fr 1fr;gap:12pt}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.idea>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.idea h3{margin:0 0 3pt;font-size:12.5pt}
+.idea .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:5pt}
+.idea ul{margin:0;padding-left:13pt;font-size:9.4pt;line-height:1.42}
+.idea p{margin:0;font-size:9.3pt;line-height:1.42}
+.combo{display:grid;grid-template-columns:1fr 1fr;gap:9pt 14pt}
+.combo>div{border-bottom:0.6pt solid var(--line);padding:6pt 0 8pt}
+.combo h3{margin:0 0 3pt;font-size:12pt}
+.combo p{margin:0;font-size:9.3pt;line-height:1.4}
+.combo .tg{font:700 6.8pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.hr{display:grid;grid-template-columns:0.7in 1fr 0.9in 0.45in;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:31pt;padding-bottom:4pt;font-size:9pt}
+.hr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.hr .n{font:600 12pt/1 var(--serif);color:var(--clay)}
+.hr i{width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;justify-self:center}
+.fw{display:grid;grid-template-columns:2.3in 1fr 0.75in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:23.5pt;padding-bottom:4pt;font-size:9pt}
+.fw.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.fw span{color:#A39C8D;font-size:8pt;text-align:right}
+.shop{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt 12pt}
+.shop>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:8pt 10pt 4pt}
+.shop h3{margin:0 0 2pt;font-size:11pt}
+.shop .r{display:flex;align-items:flex-end;gap:6pt;height:19pt;border-bottom:0.6pt solid #E4DED2}
+.shop .r i{flex:none;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-bottom:3pt}
+.shop .r:last-child{border-bottom:0}
+.grp{display:grid;grid-template-columns:1.25in 1.6in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:30pt;padding-bottom:4pt;font-size:9pt}
+.grp.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.at{display:grid;grid-template-columns:1.9in 0.85in 0.85in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:24pt;padding-bottom:4pt;font-size:9pt}
+.at.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.rng{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.rng>div{background:var(--soft);border-radius:8pt;padding:11pt 12pt}
+.rng .stat{font-size:21pt}
+.rng .u{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin:4pt 0 5pt}
+.rng p{margin:0;font-size:9.1pt;line-height:1.38}
+.tl{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:8pt 0 4pt;border-top:2pt solid var(--forest)}
+.tl>div{padding:7pt 6pt 0;border-left:0.6pt solid var(--line);font-size:8.6pt;line-height:1.3}
+.tl>div:first-child{border-left:0}
+.tl b{display:block;font:600 12pt/1 var(--serif);color:var(--clay);margin-bottom:3pt}
+.md .mr{grid-template-columns:0.55in 1fr 0.36in;gap:0 5pt}
+.md .mr .k{font-size:6.6pt;letter-spacing:.06em}
+.md .mr .w{font-size:5.6pt;letter-spacing:.02em;padding-left:4pt}
+.cmp{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.cmp>div{background:#fff;border:1pt solid var(--line);border-radius:9pt;padding:11pt 12pt}
+.cmp h3{margin:0 0 3pt;font-size:13pt}
+.cmp .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:6pt}
+.cmp p{font-size:9.2pt;line-height:1.4;margin:0 0 5pt}
+.mr .t .wl{border-bottom:0.6pt solid #CFC7B6 !important}
+html.bw .cmp>div,html.bw .meal,html.bw .idea>div,html.bw .shop>div{background:#fff}
+html.bw .rng>div{background:#fff;border:0.8pt solid #999}
+</style><style>
+.tk{display:grid;grid-template-columns:1fr;gap:0}
+.tk>div{display:grid;grid-template-columns:30pt 1fr 14pt;gap:8pt;align-items:center;padding:6pt 0;border-bottom:0.6pt solid var(--line)}
+.tk .n{font:600 19pt/1 var(--serif);color:var(--clay);text-align:center}
+.tk h3{margin:0;font-size:11.5pt}
+.tk p{margin:1pt 0 0;font-size:9.2pt;line-height:1.35}
+.tk i{width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;background:#fff}
+.ck3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4pt 16pt}
+.ck3 h3{margin:4pt 0 2pt;font-size:11.5pt}
+.ck3 ul.check{margin:0 0 6pt}
+.ck3 ul.check li{font-size:9pt;padding:2.6pt 0 2.6pt 17pt}
+.ck3 ul.check li::before{top:4pt;width:9pt;height:9pt}
+.ck2 ul.check li{font-size:9.6pt}
+.sea{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.sea>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.sea h3{margin:0 0 3pt;font-size:13pt}
+.sea .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.sea ul{margin:0;padding-left:13pt;font-size:9.2pt;line-height:1.4}
+.ms{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.ms>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;height:1.55in}
+.ms h3{margin:0 0 2pt;font-size:12pt}
+.ms .fl{height:20pt}
+.ms .wl{height:20pt}
+.hl{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt;margin-bottom:9pt}
+.hl .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.2pt solid var(--forest);padding-bottom:4pt}
+.hl .top h3{margin:0;font-size:12.5pt}
+.hl .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.hl .fl{height:21pt}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:8pt 16pt}
+.res>div{border-bottom:0.6pt solid var(--line);padding:6pt 0 8pt}
+.res h3{margin:0 0 2pt;font-size:12pt}
+.res p{margin:0;font-size:9.2pt;line-height:1.4}
+.res .u{font:600 8.4pt/1.3 var(--sans);color:var(--clay);margin-top:3pt}
+.sig{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.sig>div{border-top:2pt solid var(--forest);padding-top:6pt}
+.sig h3{margin:0 0 3pt;font-size:12pt}
+.sig ul{margin:0;padding-left:13pt;font-size:9.1pt;line-height:1.38}
+html.bw .sea>div,html.bw .ms>div,html.bw .hl{background:#fff}
+.page.fill{display:flex;flex-direction:column}
+.page.fill>*{flex:none}
+.page.fill>.notes{flex:1 1 0;min-height:0;margin-bottom:2pt;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 23pt,#CFC7B6 23pt,#CFC7B6 23.8pt)}
+.lead{font-size:13pt}
+.idea>div{padding:12pt 14pt}
+.idea h3{font-size:13.5pt}
+.idea p,.idea ul{font-size:10.2pt;line-height:1.48}
+ul.check li{font-size:10.2pt;padding:4.6pt 0 4.6pt 20pt}
+ul.check li::before{top:6pt}
+.ck3 ul.check li{font-size:9.8pt;padding:3.6pt 0 3.6pt 17pt}
+.ck3 h3{font-size:12.5pt;margin:8pt 0 3pt}
+.steps2 p{font-size:10.4pt}
+.combo p,.rng p,.cmp p,.res p{font-size:10pt;line-height:1.45}
+.sea ul,.sig ul{font-size:10pt;line-height:1.45}
+.sea>div{padding:12pt 14pt}
+ol.steps li{font-size:10.5pt}
+.tk p{font-size:9.8pt}
+.hl .fl{height:25pt}
+.ms>div{height:2.08in}
+.ms .wl{height:24pt}
+html.bw .page.fill>.notes{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 23pt,#999 23pt,#999 23.8pt)}
+</style><style>
+.cover.photo .cphoto{background-position:center 40%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.two>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.two h3{margin:0 0 4pt;font-size:13pt}
+.two p,.two ul{margin:0;font-size:10.2pt;line-height:1.48}
+.two ul{padding-left:14pt}
+.tag{display:inline-block;font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.fn{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt 10pt;height:4.42in;display:flex;flex-direction:column}
+.fn+.fn{margin-top:12pt}
+.fn .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.4pt solid var(--forest);padding-bottom:4pt}
+.fn .top h3{margin:0;font-size:13pt}
+.fn .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.fn .body{flex:1;display:grid;grid-template-columns:1fr 2.1in;gap:0 14pt;min-height:0}
+.fn .fl{height:22pt}
+.fn .wl{height:21pt}
+.fn .body>div:first-child{display:flex;flex-direction:column;min-height:0}
+.fn .nl{flex:1 1 0;min-height:0;margin-top:6pt;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 20pt,#CFC7B6 20pt,#CFC7B6 20.8pt)}
+html.bw .fn .nl{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 20pt,#999 20pt,#999 20.8pt)}
+.fn .ol{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin:7pt 0 0}
+.fn .opts{font-size:8.5pt;margin-top:4pt;gap:3pt 9pt}
+.fn .sk{display:flex;flex-direction:column;gap:8pt;padding-top:8pt}
+.fn .sk div{flex:1;border:1.1pt dashed #B9B1A0;border-radius:6pt;position:relative}
+.fn .sk div span{position:absolute;left:7pt;top:6pt;font:700 6.6pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#A39C8D}
+.ll{display:grid;grid-template-columns:1fr 1fr;gap:0 20pt}
+.lr{display:grid;grid-template-columns:20pt 1fr 0.62in 0.95in;gap:0 6pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:25.4pt;padding-bottom:3pt;font-size:9pt}
+.lr .n{font:600 10.5pt/1 var(--serif);color:var(--clay)}
+.lr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.lr i{display:block;border-left:0.6pt dashed #DCD5C7;height:14pt}
+.sr{display:grid;grid-template-columns:1.9fr 0.8in 1.3fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:24pt;padding-bottom:3pt;font-size:9pt}
+.sr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.mt{display:grid;grid-template-columns:0.55in repeat(5,0.6in) 1fr;gap:0 8pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:40pt;padding-bottom:4pt;font-size:9pt}
+.mt.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
+.mt b{font:600 11pt/1 var(--serif);color:var(--clay)}
+.mt i{display:block;height:24pt;border-left:0.6pt dashed #DCD5C7}
+.fs{display:grid;grid-template-columns:1.5fr 1.7fr 0.9in 1.2fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:44pt;padding-bottom:4pt;font-size:9pt}
+.fs.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.look{background:var(--soft);border-radius:8pt;padding:11pt 14pt;margin-bottom:6pt}
+.look h3{margin:0 0 4pt;font-size:12.5pt}
+.look ul{margin:0;padding-left:14pt;font-size:10pt;line-height:1.48;columns:2;column-gap:22pt}
+.look li{break-inside:avoid;margin-bottom:3pt}
+.sz{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;margin:6pt 0 4pt}
+.sz>div{background:#fff;border:1pt solid #CFC7B6;border-radius:7pt;padding:8pt 10pt}
+.sz b{display:block;font:600 12pt/1.1 var(--serif);color:var(--forest)}
+.sz span{font-size:9pt;color:#5F5F5A}
+.sk60{display:grid;grid-template-columns:1fr 2.1in;gap:14pt;align-items:stretch}
+.sk60 .bx{border:1.1pt dashed #B9B1A0;border-radius:6pt;background:#fff;position:relative;min-height:1.6in}
+.sk60 .bx span{position:absolute;left:7pt;top:6pt;font:700 6.6pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#A39C8D}
+.gl{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt}
+.gl>div{background:var(--soft);border-radius:8pt;padding:9pt 10pt;height:0.8in;font:700 7pt/1.25 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.firsts>div{display:grid;grid-template-columns:14pt 1fr 1.3in;gap:8pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;padding:8pt 0 4pt;font-size:10pt}
+.firsts i{width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;background:#fff;align-self:center}
+.firsts span.d{font:600 7pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--sage);text-align:right}
+.ruleset>div{display:grid;grid-template-columns:24pt 1fr;gap:8pt;padding:8pt 0;border-bottom:0.6pt solid var(--line)}
+.ruleset .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.ruleset h3{margin:0 0 3pt;font-size:12.5pt}
+.ruleset p{margin:0;font-size:10pt;line-height:1.45}
+html.bw .two>div,html.bw .fn,html.bw .sz>div,html.bw .sk60 .bx{background:#fff}
+html.bw .look,html.bw .gl>div{background:#fff;border:0.8pt solid #999}
+</style><style>
+.cover.photo .cphoto{background-position:center 30%}
+.rw{display:grid;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;padding-bottom:4pt;font-size:9pt}
+.rw.h{border-bottom:1.5pt solid var(--forest);height:auto !important;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--forest)}
+.rw .n{font:600 11pt/1 var(--serif);color:var(--clay)}
+.rw i{display:block;height:16pt;border-left:0.6pt dashed #DCD5C7}
+.fx{display:flex;align-items:flex-end;gap:6pt;height:26pt;border-bottom:0.8pt solid #CFC7B6;font:600 7.6pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest);padding-bottom:3pt}
+.fx .u{margin-left:auto;font-weight:500;color:#8B8577;letter-spacing:.03em;text-transform:none;font-size:8.5pt}
+.fx .u b{display:inline-block;width:0.5in}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 22pt}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 16pt}
+.card{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:10pt 13pt}
+.card h3{margin:0 0 4pt;font-size:13pt}
+.card p{margin:0 0 4pt;font-size:9.6pt;line-height:1.42}
+.ck{list-style:none;padding:0;margin:2pt 0 0;font-size:9.6pt}
+.ck li{display:grid;grid-template-columns:14pt 1fr;gap:5pt;padding:4.4pt 0;border-bottom:0.6pt solid var(--line);line-height:1.32}
+.ck li::before{content:"";width:9.5pt;height:9.5pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;margin-top:1pt}
+.ckh{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin:10pt 0 2pt}
+.ann{background:#fff;border:1.4pt solid var(--forest);border-radius:10pt;padding:12pt 16pt}
+.ann .tt{font:600 18pt/1.1 var(--serif);color:var(--forest);border-bottom:0.8pt solid #CFC7B6;height:34pt;display:flex;align-items:flex-end;padding-bottom:4pt;margin-bottom:2pt}
+.ann .tt span{font:700 7pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--sage);margin-left:auto}
+.diff{display:flex;flex-wrap:wrap;gap:4pt 12pt;font-size:9pt;margin:6pt 0 2pt}
+.diff span::before{content:"";display:inline-block;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-right:4pt;vertical-align:-1pt;background:#fff}
+.script{border-left:3pt solid var(--forest);padding:2pt 0 2pt 12pt;margin:0 0 9pt}
+.script h3{margin:0 0 2pt;font-size:12pt}
+.script p{margin:0;font-size:9.9pt;line-height:1.45}
+.script p.say{font-style:italic;color:#4A4A46}
+.cut{border:1.3pt dashed #9C9483;border-radius:10pt;padding:12pt 15pt;position:relative;background:#fff}
+.cut::before{content:"cut here";position:absolute;top:-6pt;right:16pt;background:var(--paper);padding:0 5pt;font:700 6.5pt/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#9C9483}
+.cut h3{margin:0 0 5pt;font-size:13.5pt}
+.cut ul{margin:0;padding-left:13pt;font-size:9.4pt;line-height:1.42}
+.cut li{margin-bottom:2pt}
+.mon{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:8pt 11pt;display:flex;flex-direction:column}
+.mon h3{margin:0;font-size:13pt;border-bottom:1.3pt solid var(--forest);padding-bottom:3pt}
+.mon .l{flex:1;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 21pt,#DCD5C7 21pt,#DCD5C7 21.8pt)}
+.mg{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:10pt 12pt;height:8.3in}
+.th{display:grid;grid-template-columns:1fr 1fr;gap:6pt 16pt}
+.th>div{display:grid;grid-template-columns:20pt 1fr;gap:6pt;padding:6.5pt 0;border-bottom:0.6pt solid var(--line)}
+.th .n{font:600 13pt/1 var(--serif);color:var(--clay)}
+.th h3{margin:0 0 2pt;font-size:11.2pt}
+.th p{margin:0;font-size:8.9pt;line-height:1.36;color:#4F4F4B}
+.em{display:grid;grid-template-columns:26pt 1fr;gap:8pt;padding:7pt 0;border-bottom:0.6pt solid var(--line)}
+.em .n{font:600 17pt/1 var(--serif);color:var(--clay)}
+.em h3{margin:0 0 2pt;font-size:12pt}
+.em p{margin:0;font-size:9.7pt;line-height:1.42}
+.tel{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;margin-top:6pt}
+.tel>div{background:var(--soft);border-radius:8pt;padding:8pt 10pt;height:0.62in;font:700 6.8pt/1.25 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.hc{display:grid;grid-template-columns:0.75in 1.6fr 0.55in 0.55in 0.6in 1.6fr;gap:0 8pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:27pt;padding-bottom:4pt;font-size:9pt}
+html.bw .card,html.bw .ann,html.bw .cut,html.bw .mon{background:#fff}
+html.bw .tel>div{background:#fff;border:0.8pt solid #999}
+html.bw .mon .l{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 21pt,#999 21pt,#999 21.8pt)}
+</style></head><body><section class="page cover photo fill"><div class="cphoto"></div><div class="cshade"></div><div class="brand" style="position:relative">HikeSupply Co.</div>
+<div class="art bwart"><svg width="460" height="300" viewBox="0 0 460 300" fill="none" stroke="#2C3B2E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0 250 L120 120 L190 180 L280 70 L380 190 L460 130"/>
+<path d="M40 280 C120 250 200 270 260 230 S380 200 440 160" stroke-dasharray="2 10"/>
+<circle cx="120" cy="252" r="7"/><path d="M120 259 v12 M113 264 h14 M120 271 l-6 10 M120 271 l6 10"/>
+<circle cx="200" cy="248" r="7"/><path d="M200 255 v12 M193 260 h14 M200 267 l-6 10 M200 267 l6 10"/>
+<circle cx="280" cy="222" r="7"/><path d="M280 229 v12 M273 234 h14 M280 241 l-6 10 M280 241 l6 10"/>
+<circle cx="360" cy="196" r="7"/><path d="M360 203 v12 M353 208 h14 M360 215 l-6 10 M360 215 l6 10"/></svg></div>
+<div style="position:relative"><h1>Hike Leader&rsquo;s Kit</h1><p class="sub" style="max-width:6.2in">Group hike planner, roster and trailhead checklists for club and Meetup leaders, scout and youth group adults, and the friend who plans the weekend hike. Plan it, brief it, count everyone back.</p>
+<div class="meta" style="margin-top:22pt"><span>22 printable pages</span><span>Miles and km</span><span>US and Canada</span></div></div></section><section class="page fill"><div class="kicker">Start here</div><h2>How to use this kit</h2>
+<p class="lead">Leading a group hike is mostly paperwork you do in your head: who is coming, how far, when to turn back, who walks last. This kit puts it on paper so nothing is forgotten and anyone can step in as co-leader.</p>
+<div class="steps2">
+<div><div class="n">1</div><div><h3>Before the hike</h3><p>Choose a hike that suits the slowest member (page 3), send the announcement (page 4), work through the leader checklist (page 5) and collect sign-ups (page 6).</p></div></div>
+<div><div class="n">2</div><div><h3>At the trailhead</h3><p>Sort the cars (page 7), check the group gear (page 8), read the briefing out loud (page 9) and start the head count log (page 10).</p></div></div>
+<div><div class="n">3</div><div><h3>On the trail</h3><p>Carry the turnaround card (page 11) and the emergency page (page 12). Leave the trip plan (page 13) with someone at home before you go.</p></div></div>
+<div><div class="n">4</div><div><h3>After the hike</h3><p>Fill in the short report (page 14), add the hike to your season calendar and history log (pages 15 to 18) and pick the next theme (page 19).</p></div></div></div>
+<div class="box" style="margin-top:12pt"><h3 style="margin-top:0">Who it is for</h3><p style="margin:0">Hiking club and Meetup organizers, scout and youth group adults, church and work groups, and friends who take turns planning. It fits day hikes for groups of about 4 to 15 people. It is a planning tool, not training: a first-aid course (wilderness first aid if you can) is the best thing any leader can add.</p></div>
+<div class="box" style="margin-top:0"><h3 style="margin-top:0">Print tips</h3><p style="margin:0">Print on US Letter or A4 at 100% (or "fit to page"). The printer-friendly files use much less ink. Print the roster, briefing, head count and report pages for every hike. A clipboard and a pencil work in cold or wet weather.</p></div>
+<div class="warn"><b>One rule above all:</b> the group is only as fast as its slowest member, and nobody hikes alone. Everything in this kit comes back to that.</div>
+<div class="g2" style="margin-top:6pt"><div class="fx">This kit belongs to</div><div class="fx">Group or club</div></div><div class="folio"><span>Hike Leader's Kit</span><span>2</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Plan</div><h2>Choosing a hike for a group</h2></div><div class="r">Plan for the<br>slowest hiker</div></div>
+<p class="lead">Pick a hike the least experienced person can finish with energy left. A hike that is easy for the leader can be a long, hard day for a new member.</p>
+<div class="two">
+<div><span class="tag">Distance and climb</span><h3>Think in hours, not miles</h3><p>Groups move slower than one hiker: more breaks, more stops to regroup. As a rough planning pace for a mixed group, use about 1.5 mph (2.5 km/h) on easy trail, plus about 30 minutes for every 1,000 ft (300 m) of climb, plus breaks. Adjust it after your first hikes together.</p></div>
+<div><span class="tag">Daylight</span><h3>Finish with light to spare</h3><p>Check the sunset time for the trail and date. Plan to be back at the cars at least one hour before sunset, and set a turnaround time that makes that true even if the group is slow. Everyone carries a headlamp anyway.</p></div>
+<div><span class="tag">Rules</span><h3>Group size and permits</h3><p>Many wilderness areas limit group size, often to 12 people or fewer, and some parks need a permit or reservation for organized groups, or a commercial permit if anyone is paid. Rules differ by place: check with the park or forest office before you announce.</p></div>
+<div><span class="tag">Trail</span><h3>Know the route yourself</h3><p>Hike or scout the route first if you can. Note the junctions, water, toilets, exposed or steep parts, bail-out points and where phones have signal. Check recent trail reports and closures on the official site.</p></div></div>
+<div class="lab" style="margin-top:12pt">Hike planning worksheet</div>
+<div class="g2"><div class="fx">Trail and area</div><div class="fx">Date</div>
+<div class="fx">Round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Moving time estimate</div><div class="fx">Plus breaks and regroups</div>
+<div class="fx">Sunrise / sunset</div><div class="fx">Turnaround time</div>
+<div class="fx">Group size limit here</div><div class="fx">Permit or reservation needed?</div>
+<div class="fx">Land manager phone</div><div class="fx">Closures or warnings checked on</div>
+<div class="fx">Bail-out points</div><div class="fx">Where phones have signal</div></div>
+<div class="lab" style="margin-top:10pt">Notes about the route</div><div class="notes"></div><div class="folio"><span>Hike Leader's Kit</span><span>3</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Invite</div><h2>Hike announcement</h2></div><div class="r">Copy it into your<br>email, chat or Meetup</div></div>
+<p style="font-size:10pt;margin:0 0 8pt">A clear invite brings the right people. Say honestly how hard it is: a hiker who knows what to expect is a hiker who finishes.</p>
+<div class="ann"><div class="tt">Hike name<span>Fill in</span></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">Meet at (time)</div>
+<div class="fx">Meeting point</div><div class="fx">Start hiking at</div>
+<div class="fx">Distance<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Expected pace</div><div class="fx">Back at the cars by</div></div>
+<div class="lab">Difficulty</div><div class="diff"><span>Easy: mostly flat, short</span><span>Moderate: some steady climbs</span><span>Hard: long day, steep or rough trail</span></div>
+<div class="lab">What to bring</div><div class="diff"><span>2 L (2 qt) water or more</span><span>Lunch and snacks</span><span>Rain jacket</span><span>Warm layer</span><span>Headlamp</span><span>Hiking shoes with grip</span><span>Sun hat and sunscreen</span><span>Any personal medicine</span><span>Phone, charged</span></div>
+<div class="lab">Turn-back rule</div><div style="font-size:9.6pt;line-height:1.42">We turn around at <b>________</b> wherever we are, or earlier if the weather turns or anyone is unwell. The leader decides and nobody is left behind.</div>
+<div class="fx">Dogs allowed?</div><div class="fx">Kids welcome? (age)</div>
+<div class="fx">Carpool from</div><div class="fx">Sign up by (date) with</div>
+<div class="fx">Leader and phone</div><div class="fx">Cancellation: how and when you will hear</div></div>
+<div class="lab" style="margin-top:10pt">Extra details (parking fee, toilets, what happens after)</div><div class="notes"></div><div class="folio"><span>Hike Leader's Kit</span><span>4</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Prepare</div><h2>Leader&rsquo;s pre-hike checklist</h2></div><div class="r">Week before, day before,<br>morning of</div></div>
+<div class="g2"><div>
+<div class="ckh">A week before</div>
+<ul class="ck"><li><span>Route checked on the official site: open, no closures</span></li><li><span>Group size limit and any permit or reservation sorted</span></li><li><span>Announcement sent with the honest difficulty</span></li><li><span>Co-leader or sweep chosen (page 9)</span></li><li><span>Sign-up list started (page 6)</span></li><li><span>Carpool plan started (page 7)</span></li><li><span>Parking: fee, pass and size of the lot checked</span></li><li><span>First-aid kit restocked and in date</span></li></ul>
+<div class="ckh">The day before</div>
+<ul class="ck"><li><span>Weather forecast for the trail, not the town</span></li><li><span>Go or no-go decided; cancel early if needed</span></li><li><span>Final roster with emergency contacts printed</span></li><li><span>Reminder sent: time, place, what to bring</span></li><li><span>Trip plan left with someone at home (page 13)</span></li><li><span>Phone, headlamp and power bank charged</span></li><li><span>Map downloaded or printed, plus compass</span></li></ul>
+</div><div>
+<div class="ckh">Morning of</div>
+<ul class="ck"><li><span>Check the forecast and any alerts again</span></li><li><span>Pack the group gear (page 8)</span></li><li><span>Roster, briefing and head count pages on a clipboard</span></li><li><span>Arrive early at the meeting point</span></li><li><span>Count heads and match names to the roster</span></li><li><span>Check everyone has water, layers and food</span></li><li><span>Check footwear: no sandals on rough trail</span></li><li><span>Ask about anything the leader should know</span></li><li><span>Agree who sweeps and set the turnaround time</span></li><li><span>Read the briefing (page 9)</span></li><li><span>Note the start time and count (page 10)</span></li></ul>
+<div class="ckh">If you are not sure</div>
+<p style="font-size:9.6pt;line-height:1.42;margin:4pt 0 0">A shorter hike, an earlier turnaround or a cancelled hike is always a good call. Nobody remembers the hike you cut short; everyone remembers a rescue.</p>
+</div></div>
+<div class="lab" style="margin-top:10pt">My own additions</div><div class="notes"></div><div class="folio"><span>Hike Leader's Kit</span><span>5</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Sign-up</div><h2>Sign-up and roster</h2></div><div class="r">Bring it on the hike,<br>shred it after</div></div>
+<div class="g3" style="margin-bottom:4pt"><div class="fx">Hike</div><div class="fx">Date</div><div class="fx">Leader / sweep</div></div>
+<div class="rw h" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr"><span>#</span><span>Name</span><span>Phone</span><span>Emergency contact and phone</span><span>Experience</span><span>Notes they chose to share</span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">1</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">2</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">3</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">4</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">5</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">6</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">7</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">8</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">9</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">10</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">11</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">12</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">13</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">14</span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:18pt 1.3fr 1fr 1.5fr 0.8in 1.3fr;height:30pt"><span class="n">15</span><span></span><span></span><span></span><span></span><span></span></div>
+<p class="small" style="margin-top:8pt">Ask only what you need for the hike. Health notes are optional and are the person's own choice to share (for example "carries an epinephrine auto-injector in the top pocket"). Keep this page private and destroy it after the hike.</p><div class="folio"><span>Hike Leader's Kit</span><span>6</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Travel</div><h2>Carpool and trailhead parking</h2></div><div class="r">Fewer cars,<br>easier parking</div></div>
+<p style="font-size:10pt;margin:0 0 8pt">Trailhead lots fill early and many are small. Fewer cars help the trail and make the head count easy: everyone who arrives together leaves together.</p>
+<div class="g2" style="gap:10pt 14pt"><div class="card"><h3>Car 1</h3>
+<div class="fx">Driver and phone</div><div class="fx">Leaves from, at</div>
+<div class="fx">Seats free</div><div class="fx">Passengers</div><div class="fx"></div><div class="fx">Parking pass or fee</div></div><div class="card"><h3>Car 2</h3>
+<div class="fx">Driver and phone</div><div class="fx">Leaves from, at</div>
+<div class="fx">Seats free</div><div class="fx">Passengers</div><div class="fx"></div><div class="fx">Parking pass or fee</div></div><div class="card"><h3>Car 3</h3>
+<div class="fx">Driver and phone</div><div class="fx">Leaves from, at</div>
+<div class="fx">Seats free</div><div class="fx">Passengers</div><div class="fx"></div><div class="fx">Parking pass or fee</div></div><div class="card"><h3>Car 4</h3>
+<div class="fx">Driver and phone</div><div class="fx">Leaves from, at</div>
+<div class="fx">Seats free</div><div class="fx">Passengers</div><div class="fx"></div><div class="fx">Parking pass or fee</div></div></div>
+<div class="g2" style="margin-top:8pt"><div class="fx">Trailhead name and address</div><div class="fx">Backup parking</div>
+<div class="fx">Pass or fee needed</div><div class="fx">Drive time</div></div>
+<div class="box" style="margin-top:10pt"><h3 style="margin-top:0">Good carpool habits</h3><p style="margin:0">Agree on sharing gas costs before the day. Park only in marked spaces and never block gates or other cars. Drivers wait at the lot until every passenger is back. No car leaves until the leader has counted everyone out.</p></div><div class="folio"><span>Hike Leader's Kit</span><span>7</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Gear</div><h2>Group gear checklist</h2></div><div class="r">Leader, sweep<br>and every hiker</div></div>
+<div class="g2"><div>
+<div class="ckh">The leader carries</div>
+<ul class="ck"><li><span>Map of the area and a compass, plus the route on a phone</span></li><li><span>This kit: roster, briefing, head count, emergency page</span></li><li><span>First-aid kit sized for the group</span></li><li><span>Whistle</span></li><li><span>Headlamp and spare batteries or power bank</span></li><li><span>Extra water, 1 L (1 qt) or more</span></li><li><span>Extra snacks</span></li><li><span>Spare warm layer and hat</span></li><li><span>Emergency blanket or bivy</span></li><li><span>Pen or pencil</span></li><li><span>Satellite messenger or beacon if there is no signal</span></li></ul>
+</div><div>
+<div class="ckh">The sweep carries</div>
+<ul class="ck"><li><span>Phone with the leader's number and the roster</span></li><li><span>Whistle</span></li><li><span>Small first-aid kit</span></li><li><span>Headlamp</span></li><li><span>Copy of the route and the turnaround time</span></li></ul>
+<div class="ckh">Every hiker brings</div>
+<ul class="ck"><li><span>Water: about 2 L (2 qt) for a day hike, more in heat</span></li><li><span>Food for the day plus a spare snack</span></li><li><span>Rain jacket and a warm layer</span></li><li><span>Headlamp</span></li><li><span>Sun protection</span></li><li><span>Shoes with good grip</span></li><li><span>Own medicine, and tell the leader where it is</span></li></ul>
+</div></div>
+<div class="lab" style="margin-top:10pt">Extras for this hike (season, water crossing, snow)</div><div class="notes"></div><div class="folio"><span>Hike Leader's Kit</span><span>8</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Trailhead</div><h2>Trailhead briefing</h2></div><div class="r">Read it out loud,<br>about 3 minutes</div></div>
+<p style="font-size:10pt;margin:0 0 10pt">Gather everyone in a circle before you start. Fill in the blanks the night before.</p>
+<div class="script"><h3>1. Welcome and names</h3><p class="say">"Welcome! Quick round of names. I am ________, your leader. ________ is our sweep today: they walk last and nobody walks behind them."</p></div>
+<div class="script"><h3>2. The route</h3><p class="say">"We hike ______ mi (______ km) with about ______ ft (______ m) of climb. We should be back here by ______. The hardest part is ______."</p></div>
+<div class="script"><h3>3. Pace and regroup points</h3><p class="say">"We go at the pace of the slowest person, and that is fine. Stay between me and the sweep. We stop and wait at every junction and at ______. If you need a break, a toilet stop or you feel unwell, tell me or the sweep: no one gets left."</p></div>
+<div class="script"><h3>4. Turnaround</h3><p class="say">"Our turnaround time is ______. We turn back then wherever we are, or earlier for weather or if anyone is struggling."</p></div>
+<div class="script"><h3>5. If you get separated</h3><p class="say">"If you lose the group, stop and stay where you are. Do not try to catch up on a different trail. Call or text me. Three blasts on a whistle means 'I need help'. We will come back for you."</p></div>
+<div class="script"><h3>6. Leave No Trace</h3><p class="say">"Stay on the trail and walk single file on narrow paths. Pack out everything, including food scraps. Keep voices down near wildlife and other hikers, and give animals plenty of space."</p></div>
+<div class="script"><h3>7. Last checks</h3><p class="say">"Everyone has water, a layer and a headlamp? Anything I should know about? Then let's count off: ______ people. Let's go."</p></div>
+<div class="lab" style="margin-top:4pt">Extra points for this hike</div><div class="notes"></div><div class="folio"><span>Hike Leader's Kit</span><span>9</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">On the trail</div><h2>Head count and regroup log</h2></div><div class="r">Count at every<br>stop and junction</div></div>
+<div class="g3" style="margin-bottom:6pt"><div class="fx">Hike</div><div class="fx">Date</div><div class="fx">Started with (people)</div></div>
+<div class="hc rw h" style="height:auto"><span>Time</span><span>Place</span><span>Count</span><span>Of</span><span>All ok?</span><span>Notes</span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="hc"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="g3" style="margin-top:8pt"><div class="fx">Start time</div><div class="fx">Turnaround reached at</div><div class="fx">All back at cars at</div></div>
+<p class="small" style="margin-top:6pt">Count at the start, at every junction, at lunch, at the turnaround and at the cars. If the count is short, stop the group and follow page 12.</p><div class="folio"><span>Hike Leader's Kit</span><span>10</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Decide</div><h2>Turnaround and weather card</h2></div><div class="r">Cut out and keep<br>in your pocket</div></div>
+<p style="font-size:10pt;margin:0 0 12pt">Decide the turnaround rules at home, when nobody is tired or excited about the summit. On the trail, the card decides.</p>
+<div class="cut"><h3>We turn back if any of these is true</h3>
+<div class="g2"><ul>
+<li>It is our turnaround time: ________</li>
+<li>Thunder is heard. When thunder roars, lightning is close enough to strike: get off summits, ridges and open ground</li>
+<li>The weather is worse than forecast: strong wind, heavy rain, snow, fog on an exposed route</li>
+<li>Anyone is hurt, sick, very cold, dizzy or confused</li></ul>
+<ul>
+<li>Anyone is out of water or food</li>
+<li>We are much slower than planned and will not be back an hour before sunset</li>
+<li>The trail is unsafe: ice, high water at a crossing, washout</li>
+<li>The leader or sweep has a bad feeling. No vote needed</li></ul></div></div>
+<div class="cut" style="margin-top:16pt"><h3>Wallet card: this hike</h3>
+<div class="g2"><div class="fx">Hike</div><div class="fx">Date</div><div class="fx">Turnaround time</div><div class="fx">Sunset</div><div class="fx">Leader phone</div><div class="fx">Sweep phone</div><div class="fx">People in group</div><div class="fx">Emergency number: 911</div></div></div>
+<div class="box" style="margin-top:16pt"><h3 style="margin-top:0">How to turn a group around</h3><p style="margin:0">Say it early, calmly and as a plan, not a failure: "We have reached our turnaround, so lunch here and we head down at ____." Do not split the group so some can go on. The summit will still be there next time.</p></div>
+<div class="lab" style="margin-top:6pt">Notes</div><div class="notes"></div><div class="folio"><span>Hike Leader's Kit</span><span>11</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Emergency</div><h2>If something goes wrong</h2></div><div class="r">Stop, think,<br>then act</div></div>
+<div class="em"><div class="n">1</div><div><h3>Stop and keep the group together</h3><p>Stop everyone in a safe spot. Count heads. Do not let others wander off to look for help or for a missing hiker.</p></div></div>
+<div class="em"><div class="n">2</div><div><h3>Make the scene safe</h3><p>Look for falling rock, traffic, water, lightning or cold before you go to someone who is hurt. Do not become a second patient.</p></div></div>
+<div class="em"><div class="n">3</div><div><h3>Care for the person</h3><p>Give the first aid you are trained to give. Keep them warm and dry: put something between them and the ground. Do not move someone with a possible head, neck or back injury unless they are in danger where they are.</p></div></div>
+<div class="em"><div class="n">4</div><div><h3>Call for help early</h3><p>Call 911 in the US and Canada. If there is no signal, try from higher ground, send a text, or use a satellite messenger. One person calls; give the details below. Stay on the line and keep the phone's battery for rescuers.</p></div></div>
+<div class="em"><div class="n">5</div><div><h3>Someone missing?</h3><p>Go back to the last place you saw them as a group and blow three whistle blasts. If you do not find them quickly, call 911: it is better to call early.</p></div></div>
+<div class="em"><div class="n">6</div><div><h3>Never leave anyone alone</h3><p>If people must go for help, send at least two together, with a written note of the location and the person's condition. Someone stays with the injured person.</p></div></div>
+<div class="lab" style="margin-top:10pt">Tell rescuers</div>
+<div class="tel"><div>Exact location: trail, landmark, GPS coordinates</div><div>What happened and when</div><div>Number of people hurt and how</div><div>Group size, gear, weather now</div></div>
+<div class="g2" style="margin-top:6pt"><div class="fx">Our location (coordinates)</div><div class="fx">Park or ranger phone</div></div>
+<div class="lab" style="margin-top:8pt">Notes and other numbers (park dispatch, nearest hospital)</div><div class="notes"></div>
+<p class="small" style="margin-top:4pt">This page is not first-aid training. Take a first-aid or wilderness first-aid course, and follow the advice of the 911 operator and rescuers.</p><div class="folio"><span>Hike Leader's Kit</span><span>12</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Stay safe</div><h2>Trip plan</h2></div><div class="r">Leave it with someone<br>who is not hiking</div></div>
+<p style="font-size:10pt;margin:0 0 6pt">Give this page (or a photo of it) to someone at home. If you are not back, they call for help: that is how rescuers know where to look.</p>
+<div class="g2"><div class="fx">Group leader</div><div class="fx">Leader phone</div>
+<div class="fx">Co-leader / sweep</div><div class="fx">Sweep phone</div>
+<div class="fx">Trail and trailhead</div><div class="fx">Park, forest or area</div>
+<div class="fx">Date</div><div class="fx">Start hiking at</div>
+<div class="fx">Route (and any planned side trip)</div><div class="fx">Number of people</div>
+<div class="fx">Car(s): make, colour, plate</div><div class="fx">Where parked</div>
+<div class="fx">Expected back at the cars</div><div class="fx">Expected home</div></div>
+<div class="box" style="margin-top:12pt"><h3 style="margin-top:0">If we are not back</h3>
+<div class="g2"><div class="fx">Call the group if no word by</div><div class="fx">Then call 911 or the park at</div>
+<div class="fx">Park or ranger station phone</div><div class="fx">Local sheriff or police (non-emergency)</div></div></div>
+<div class="lab">Group members (or attach the roster)</div>
+<div class="g2"><div class="fx"></div><div class="fx"></div><div class="fx"></div><div class="fx"></div><div class="fx"></div><div class="fx"></div><div class="fx"></div><div class="fx"></div></div>
+<div class="lab" style="margin-top:8pt">Gear the group carries (colours of jackets and tents help searchers)</div><div class="notes"></div>
+<div class="fx">Left with (name and phone)</div><div class="folio"><span>Hike Leader's Kit</span><span>13</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">After</div><h2>Post-hike report</h2></div><div class="r">Five minutes tonight,<br>a better next hike</div></div>
+<div class="g2"><div class="fx">Hike</div><div class="fx">Date</div>
+<div class="fx">Started with (people)</div><div class="fx">Finished with (people)</div>
+<div class="fx">Distance<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Total time</div>
+<div class="fx">Leader</div><div class="fx">Sweep</div>
+<div class="fx">Weather</div><div class="fx">Trail conditions</div></div>
+<div class="lab">How it went</div><div class="diff"><span>Too easy</span><span>About right</span><span>Too hard</span><span>Pace was fine</span><span>Too many stops</span><span>Too few stops</span></div>
+<div class="lab">Issues and near misses (blisters, wrong turn, someone too slow, gear left behind)</div><div class="notes" style="flex:0 0 1.3in"></div>
+<div class="lab">What we would do differently</div><div class="notes" style="flex:0 0 1in"></div>
+<div class="lab">Ideas and requests from the group</div><div class="notes" style="flex:0 0 1in"></div>
+<div class="lab">Follow-ups (thank-you message, photos, lost and found, report trail problems to the land manager)</div>
+<ul class="ck"><li><span></span></li><li><span></span></li><li><span></span></li></ul>
+<div class="notes"></div><div class="folio"><span>Hike Leader's Kit</span><span>14</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Season calendar</div><h2>Hike calendar</h2></div><div class="r">January to June</div></div>
+<p style="font-size:9.6pt;margin:0 0 8pt">Write each planned hike: date, trail, leader. Mark holidays, park closures and permit dates.</p>
+<div class="mg"><div class="mon"><h3>January</h3><div class="l"></div></div><div class="mon"><h3>February</h3><div class="l"></div></div><div class="mon"><h3>March</h3><div class="l"></div></div><div class="mon"><h3>April</h3><div class="l"></div></div><div class="mon"><h3>May</h3><div class="l"></div></div><div class="mon"><h3>June</h3><div class="l"></div></div></div><div class="folio"><span>Hike Leader's Kit</span><span>15</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Season calendar</div><h2>Hike calendar, continued</h2></div><div class="r">July to December</div></div>
+<p style="font-size:9.6pt;margin:0 0 8pt">Write each planned hike: date, trail, leader. Mark holidays, park closures and permit dates.</p>
+<div class="mg"><div class="mon"><h3>July</h3><div class="l"></div></div><div class="mon"><h3>August</h3><div class="l"></div></div><div class="mon"><h3>September</h3><div class="l"></div></div><div class="mon"><h3>October</h3><div class="l"></div></div><div class="mon"><h3>November</h3><div class="l"></div></div><div class="mon"><h3>December</h3><div class="l"></div></div></div><div class="folio"><span>Hike Leader's Kit</span><span>16</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">History</div><h2>Hike history log</h2></div><div class="r">Every group hike<br>in one place</div></div>
+<div class="rw h" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr"><span>Date</span><span>Trail</span><span>Distance</span><span>Group</span><span>Leader</span><span>Sweep</span><span>Notes</span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="folio"><span>Hike Leader's Kit</span><span>17</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">History</div><h2>Hike history log, continued</h2></div><div class="r">Every group hike<br>in one place</div></div>
+<div class="rw h" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr"><span>Date</span><span>Trail</span><span>Distance</span><span>Group</span><span>Leader</span><span>Sweep</span><span>Notes</span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rw" style="grid-template-columns:0.7in 1.7fr 0.75in 0.5in 1fr 1fr 1.2fr;height:28pt"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="folio"><span>Hike Leader's Kit</span><span>18</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Ideas</div><h2>20 hike themes for groups</h2></div><div class="r">Give people a reason<br>to sign up</div></div>
+<div class="th"><div><div class="n">1</div><div><h3>Sunrise hike</h3><p>Short trail to a viewpoint, start in the dark with headlamps, coffee at the top.</p></div></div><div><div class="n">2</div><div><h3>Waterfall hike</h3><p>Pick a falls with a safe, fenced viewpoint. Best after spring melt or rain.</p></div></div><div><div class="n">3</div><div><h3>Trail clean-up</h3><p>Bring bags and gloves, check with the land manager first, log what you collect.</p></div></div><div><div class="n">4</div><div><h3>Beginner day</h3><p>Under 3 mi (5 km), little climb, lots of stops to teach pace, layers and water.</p></div></div><div><div class="n">5</div><div><h3>First snow walk</h3><p>An easy, well-marked trail; traction for shoes, extra layers, short day.</p></div></div><div><div class="n">6</div><div><h3>Wildflower walk</h3><p>Peak bloom on a meadow trail. Photos only, no picking.</p></div></div><div><div class="n">7</div><div><h3>Bird walk</h3><p>Slow pace, binoculars, a local birder as guest. Early morning is best.</p></div></div><div><div class="n">8</div><div><h3>Fall colour hike</h3><p>A loop through hardwoods at peak colour. Wear bright colours in hunting season.</p></div></div><div><div class="n">9</div><div><h3>Full moon walk</h3><p>Easy, familiar trail only, everyone with a headlamp, back by a set time.</p></div></div><div><div class="n">10</div><div><h3>History hike</h3><p>Old roads, mines, homesteads or a fire tower. Read up and share a story.</p></div></div><div><div class="n">11</div><div><h3>Lake loop and picnic</h3><p>Flat and family friendly; lunch by the water, pack out everything.</p></div></div><div><div class="n">12</div><div><h3>Map and compass day</h3><p>Practice on an easy, well-marked trail. Each person leads one section.</p></div></div><div><div class="n">13</div><div><h3>Leave No Trace day</h3><p>Teach one principle at each stop. Ends with a short litter pick.</p></div></div><div><div class="n">14</div><div><h3>Summit goal</h3><p>For a fit group only: a longer climb with a firm turnaround time.</p></div></div><div><div class="n">15</div><div><h3>Kids and family hike</h3><p>Short, with a goal (creek, bridge, big rock). Snacks every 30 minutes.</p></div></div><div><div class="n">16</div><div><h3>Dog-friendly hike</h3><p>Only where dogs are allowed, on leash, with water and bags for the dog.</p></div></div><div><div class="n">17</div><div><h3>New members' hike</h3><p>Easy route, name game at the start, a buddy for each new hiker.</p></div></div><div><div class="n">18</div><div><h3>Park passport day</h3><p>Visit a new state or national park and get the passport stamp.</p></div></div><div><div class="n">19</div><div><h3>Solstice or equinox hike</h3><p>Mark the season: shortest day, longest day or first day of fall.</p></div></div><div><div class="n">20</div><div><h3>Thank-you hike</h3><p>For volunteers, sweeps and regular members. Favourite trail, treats after.</p></div></div></div>
+<div class="lab" style="margin-top:10pt">Our ideas for next season</div><div class="notes"></div><div class="folio"><span>Hike Leader's Kit</span><span>19</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Good to know</div><h2>Waivers, insurance and rules</h2></div><div class="r">We do not provide<br>legal documents</div></div>
+<p class="lead">This kit has no waiver or release form on purpose. The right form depends on your club, your state or province and where you hike.</p>
+<div class="two">
+<div><span class="tag">Clubs and Meetups</span><h3>Use your group&rsquo;s own forms</h3><p>Many hiking clubs and national organizations have their own sign-in sheet, waiver and leader rules. Use those, and ask your club how they want them kept.</p></div>
+<div><span class="tag">Scouts and youth groups</span><h3>Follow your organization</h3><p>Youth organizations have their own rules on adult-to-youth ratios, training, permission forms and medical forms. Those always come first.</p></div>
+<div><span class="tag">Insurance</span><h3>Ask before, not after</h3><p>Some clubs carry liability insurance for leaders; informal groups often have none. If you are unsure, ask your club or an insurance professional before you lead.</p></div>
+<div><span class="tag">Money</span><h3>Paid trips are different</h3><p>Charging people to lead a hike can need a commercial or special use permit on public land. Ask the park or forest office first.</p></div></div>
+<div class="lab" style="margin-top:12pt">Our group&rsquo;s rules and forms</div>
+<div class="g2"><div class="fx">Waiver or sign-in form used</div><div class="fx">Where forms are kept</div>
+<div class="fx">Leader training required</div><div class="fx">Ratio for youth hikes</div>
+<div class="fx">Insurance through</div><div class="fx">Who to report incidents to</div></div>
+<div class="lab" style="margin-top:10pt">Notes</div><div class="notes"></div>
+<p class="small">This page is general information, not legal advice.</p><div class="folio"><span>Hike Leader's Kit</span><span>20</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Sources</div><h2>Official sources</h2></div><div class="r">Check before<br>every hike</div></div>
+<p class="lead">Rules on group size, permits, fires, dogs and closures change and differ by place. These are the places to check.</p>
+<div class="res">
+<div><h3>National Park Service</h3><p>Each park&rsquo;s own page lists trail conditions, closures, group size limits and permits for organized groups.</p><div class="u">nps.gov</div></div>
+<div><h3>USDA Forest Service</h3><p>National forests and wilderness areas, including group size limits and special use permits. Call the local ranger district.</p><div class="u">fs.usda.gov</div></div>
+<div><h3>Bureau of Land Management</h3><p>Public lands across the West, with their own permit rules for groups and events.</p><div class="u">blm.gov</div></div>
+<div><h3>Parks Canada</h3><p>National parks in Canada: trail reports, closures, group rules and reservations.</p><div class="u">parks.canada.ca</div></div>
+<div><h3>State and provincial parks</h3><p>Each state or province runs its own parks, with their own group and permit rules.</p><div class="u">Your state or province&rsquo;s parks site</div></div>
+<div><h3>Weather</h3><p>Forecasts for the trail, not the nearest town, plus alerts and lightning safety.</p><div class="u">weather.gov &middot; weather.gc.ca</div></div>
+<div><h3>Leave No Trace</h3><p>The seven principles, with advice for groups and trainings for leaders.</p><div class="u">lnt.org</div></div>
+<div><h3>First-aid training</h3><p>First-aid and wilderness first-aid courses run by the Red Cross and other training groups.</p><div class="u">redcross.org &middot; redcross.ca</div></div></div>
+<div class="lab" style="margin-top:12pt">Local contacts for our usual trails</div>
+<div class="g2"><div class="fx">Ranger station</div><div class="fx">Phone</div><div class="fx">Ranger station</div><div class="fx">Phone</div><div class="fx">Trail reports site</div><div class="fx">Club contact</div></div>
+<div class="notes"></div><div class="folio"><span>Hike Leader's Kit</span><span>21</span></div></section><section class="page back fill"><div class="brand">HikeSupply Co.</div>
+<div><h2>Lead well, come back together</h2>
+<div class="bk" style="margin-top:14pt">
+<div><h3>Hiking Safety Guide</h3><p>The safety basics every hiker in your group should know, from planning to bad weather.</p><div class="u">hikesupplyco.com</div></div>
+<div><h3>Hiking Emergency Checklist</h3><p>A clear checklist of what to carry and what to do when a hike goes wrong.</p><div class="u">hikesupplyco.com</div></div></div>
+<p style="margin-top:22pt;font-size:11pt;max-width:6.4in">Thank you for buying from a small hiking shop, and thank you for being the person who gets others outside.</p></div>
+<div><p style="font-size:8.6pt;max-width:6.6in">This kit gives general planning information for day hikes. It is not first-aid training or legal advice. Follow the rules of each park and your own organization, check conditions with the land manager, and call 911 in an emergency. Paces and amounts are approximate. For personal and group use: print as many copies as you like for the hikes you lead. Cover photo: Vincent Alexander / Pexels.</p>
+<p style="font-size:10pt;margin:0;font-weight:600;color:#F5F1EA">hikesupplyco.com</p></div></section></body></html>
