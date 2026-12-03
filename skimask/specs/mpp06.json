@@ -1,0 +1,35 @@
+{
+ "id": "mpp06",
+ "dir": "skimask",
+ "img": "m03",
+ "focus": 0.0,
+ "title": "LAST ONE DOWN\nBUYS COCOA",
+ "big": "-15%",
+ "note": "WHEN YOU BUY\n3+ MASKS",
+ "sub": "2 masks save 10%  \u00b7  9 faces  \u00b7  from $17.99",
+ "size": 110,
+ "big_size": 190,
+ "head_side": "right",
+ "deal_side": "left",
+ "keep": [
+  [
+   0.19,
+   0.3,
+   0.35,
+   0.47
+  ],
+  [
+   0.43,
+   0.31,
+   0.52,
+   0.4
+  ],
+  [
+   0.6,
+   0.31,
+   0.72,
+   0.45
+  ]
+ ],
+ "gap": -110
+}

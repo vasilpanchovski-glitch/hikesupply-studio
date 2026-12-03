@@ -259,6 +259,17 @@
    "music": "socks/music/embers.mp3",
    "voice": "af_heart",
    "note": "Slot Dec 3. Opening m02 (last unused photo opening). Fresh openings left: clip k04 only (k04 shows real faces with masks rolled up, so a weak opener). Material very low."
+  },
+  {
+   "id": "mpp06",
+   "card": "mk13",
+   "shots": [
+    "m03"
+   ],
+   "headlines": [
+    "LAST ONE DOWN BUYS COCOA"
+   ],
+   "note": "Slot Dec 4. m03 never used as an opening before. Unused openings now: none (m04 eyes show, m07/m08 real eyes or faces); only re-use of m10/m11 (older than 7 days) is left. Material very low."
   }
  ]
 }
