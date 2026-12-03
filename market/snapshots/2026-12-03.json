@@ -1,0 +1,264 @@
+{
+ "date": "2026-12-03",
+ "previous": "2026-12-01",
+ "group": "b",
+ "note": "Group B, first run after the Black Friday sales ended (Dec 1). Compared with the last group B run (Nov 27). Shop pages that did not come up in a web search could not be opened in this unattended run (AnkaKidsStudio shop page, An Acre in the City on Payhip): left empty, not guessed; AnkaKidsStudio was read through its bestseller listing. Earth Pak: no new public data. Complaint mining covered snowshoes and beginner snowshoe mistakes, because our Snowshoeing for Beginners guide ($6.99) went live on Dec 1.",
+ "sellers": [
+  {
+   "name": "Dirt In My Shoes",
+   "shop": {
+    "rating": 4.94,
+    "reviews": 882
+   },
+   "products": [
+    {
+     "title": "Acadia Itinerary",
+     "price": 59
+    },
+    {
+     "title": "Arches Itinerary",
+     "price": 29
+    },
+    {
+     "title": "Bryce Canyon Itinerary",
+     "price": 29
+    },
+    {
+     "title": "Canyonlands Itinerary",
+     "price": 29
+    },
+    {
+     "title": "Capitol Reef Itinerary",
+     "price": 29
+    },
+    {
+     "title": "Glacier Itinerary",
+     "price": 59
+    },
+    {
+     "title": "Grand Canyon Itinerary",
+     "price": 44
+    },
+    {
+     "title": "Grand Teton Itinerary",
+     "price": 44
+    },
+    {
+     "title": "Great Smoky Mountains Itinerary",
+     "price": 59
+    },
+    {
+     "title": "Olympic Itinerary",
+     "price": 59
+    },
+    {
+     "title": "Rocky Mountain Itinerary",
+     "price": 44
+    },
+    {
+     "title": "South Dakota Itinerary",
+     "price": 69
+    },
+    {
+     "title": "Yellowstone Itinerary",
+     "price": 59
+    },
+    {
+     "title": "Yosemite Itinerary",
+     "price": 59
+    },
+    {
+     "title": "Zion Itinerary",
+     "price": 44
+    },
+    {
+     "title": "e-Gift Card",
+     "price": "from 10"
+    }
+   ],
+   "offers": [
+    "Black Friday 20% off ended on time; all prices back to full",
+    "buy 3+ itineraries, 10% off the whole order (back, no end date)",
+    "e-gift card from $10"
+   ],
+   "reviews": {
+    "praise": [],
+    "complaints": []
+   },
+   "marketing": {
+    "tactics": [
+     "sale ended on the promised date, then the standing multi-buy came back",
+     "free blog itineraries on dirtinmyshoes.com lead to the paid PDFs",
+     "gift card for holiday buyers"
+    ],
+    "traffic": "Google (blog itinerary posts), own site"
+   },
+   "source": "https://shop.dirtinmyshoes.com"
+  },
+  {
+   "name": "PrintablePatti",
+   "shop": {
+    "sales": "2.1k",
+    "rating": 4.9,
+    "reviews": 322
+   },
+   "products": [
+    {
+     "title": "Camping Checklist, Planner, Hiking Essentials ... Camping Log",
+     "price": 8.45,
+     "pages": 18,
+     "item_reviews": 2,
+     "favorites": 26,
+     "notes": "the November 50% sale is over, back to $8.45; 8.5x11 only; no refunds on downloads"
+    }
+   ],
+   "offers": [
+    "none now (50% November sale ended)"
+   ],
+   "reviews": {
+    "praise": [],
+    "complaints": []
+   },
+   "marketing": {
+    "tactics": [
+     "month-long half-price sale, then back to full price",
+     "keyword-stuffed title"
+    ],
+    "traffic": "Etsy search"
+   },
+   "source": "https://www.etsy.com/listing/898385376"
+  },
+  {
+   "name": "AnkaKidsStudio",
+   "shop": {
+    "sales": 492,
+    "rating": 5.0,
+    "reviews": 22
+   },
+   "products": [
+    {
+     "title": "Nature Scavenger Hunt Bundle for Kids (3 PDFs, 4 designs)",
+     "price": 3.38,
+     "bestseller": true,
+     "item_reviews": 10,
+     "item_rating": 5.0,
+     "favorites": 185,
+     "notes": "US Letter and A4; listed as 2.99 EUR, the small USD change is currency. Sales 480 -> 492 since Nov 21"
+    }
+   ],
+   "offers": [],
+   "reviews": {
+    "praise": [
+     "kids loved it",
+     "cute, fun design",
+     "PDF worked well"
+    ],
+    "complaints": []
+   },
+   "marketing": {
+    "tactics": [
+     "Bestseller badge",
+     "both paper sizes named",
+     "very low price"
+    ],
+    "traffic": "Etsy search"
+   },
+   "source": "https://www.etsy.com/listing/4506126306"
+  },
+  {
+   "name": "BigSkyChecklists",
+   "shop": {
+    "sales": 7,
+    "rating": 5.0,
+    "reviews": 3,
+    "listings": 36
+   },
+   "products": [
+    {
+     "title": "Ultimate Camping Planner Bundle",
+     "price": 3.99
+    },
+    {
+     "title": "Road Trip Camping Planner Bundle",
+     "price": 6.49
+    },
+    {
+     "title": "Ultimate Camping Checklist Bundle",
+     "price": 6.99
+    },
+    {
+     "title": "National Park Camping Checklist (Bear Aware)",
+     "price": 2.99
+    },
+    {
+     "title": "Last-Minute Camping Checklist",
+     "price": 1.99,
+     "notes": "one copy at $1.99, another at $2.99"
+    },
+    {
+     "title": "Backpacking Gear Checklist",
+     "price": 2.99
+    },
+    {
+     "title": "Emergency Preparedness Checklist",
+     "price": 3.99
+    }
+   ],
+   "offers": [
+    "no sale"
+   ],
+   "reviews": {
+    "complaints": []
+   },
+   "marketing": {
+    "tactics": [
+     "many duplicate listings",
+     "low prices $1.99-6.99"
+    ],
+    "traffic": "Etsy search"
+   },
+   "notes": "still 7 sales, unchanged since October: inactive. Candidate to replace in the monthly list review.",
+   "source": "https://www.etsy.com/shop/BigSkyChecklists"
+  },
+  {
+   "name": "An Acre in the City (Payhip)",
+   "products": [],
+   "offers": [],
+   "reviews": {},
+   "notes": "page not readable this run"
+  },
+  {
+   "name": "Earth Pak",
+   "products": [],
+   "reviews": {},
+   "notes": "no new public data"
+  }
+ ],
+ "other_seen": [
+  {
+   "name": "REI, MEC, MSR (Cascade Designs), L.L.Bean",
+   "what": "free printable snowshoeing checklists (PDF) rank at the top for 'snowshoeing checklist printable'; no paid Etsy snowshoe printable came up",
+   "source": "https://www.rei.com/dam/ea-printable-checklist-snowshoeing.pdf"
+  }
+ ],
+ "changes_vs_previous": [
+  "Dirt In My Shoes ended its 20% Black Friday sale on Dec 1 as promised; prices back to $29-$69 and the 3+ itineraries 10% deal is back; reviews 880 -> 882",
+  "PrintablePatti's 50% sale is over: back to $8.45",
+  "AnkaKidsStudio's scavenger hunt keeps selling: shop sales 480 -> 492 in 12 days at about $3.38",
+  "BigSkyChecklists unchanged (7 sales)"
+ ],
+ "how_they_sell": {
+  "repeats": [
+   "sales end on the stated date and prices go back to full (Dirt In My Shoes, PrintablePatti)",
+   "a standing multi-buy discount instead of sales (Dirt In My Shoes 3+ for 10%; earlier our o05 'any 2 guides 15%')",
+   "both paper sizes and very low prices on kids printables (AnkaKidsStudio)"
+  ],
+  "we_do_not_use_yet": [
+   "a standing multi-buy for guides (o05 ended; o11 Dec 9-24 and o22 Jan 1-10 are dated sales)"
+  ]
+ },
+ "marketing": {
+  "snowshoe_search": "free brand checklists (REI, MEC, MSR, L.L.Bean) own the snowshoe checklist searches, so a paid guide must show what it gives beyond a list"
+ },
+ "complaints_added": 12
+}

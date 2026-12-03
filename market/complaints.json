@@ -3,126 +3,6 @@
  "updated": "2026-12-01",
  "complaints": [
   {
-   "type": "water filter straw",
-   "product": "LifeStraw personal straw (Packstack review)",
-   "what": "silty or muddy water clogs the pre-filter fast and flow falls off",
-   "source": "https://www.packstack.io/reviews/water-system/lifestraw-personal-water-filter",
-   "where": "review-site",
-   "date": "2026-08-04",
-   "theme": "filter straw clogs / flow drops / hard to suck",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "water filter straw",
-   "product": "LifeStraw personal straw (Packstack review)",
-   "what": "sucking gets harder as the filter ages, well before rated lifespan",
-   "source": "https://www.packstack.io/reviews/water-system/lifestraw-personal-water-filter",
-   "where": "review-site",
-   "date": "2026-08-04",
-   "theme": "filter straw clogs / flow drops / hard to suck",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "water filter straw",
-   "product": "LifeStraw personal straw (Packstack review)",
-   "what": "in cold weather the tube stiffens and suction gets much harder",
-   "source": "https://www.packstack.io/reviews/water-system/lifestraw-personal-water-filter",
-   "where": "review-site",
-   "date": "2026-08-04",
-   "theme": "filter straw clogs / flow drops / hard to suck",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "water filter straw",
-   "product": "LifeStraw personal straw (Packstack review)",
-   "what": "does not remove viruses, which buyers don't always realise",
-   "source": "https://www.packstack.io/reviews/water-system/lifestraw-personal-water-filter",
-   "where": "review-site",
-   "date": "2026-08-04",
-   "theme": "filter limits not explained",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "water filter straw",
-   "product": "LifeStraw personal straw (Packstack review)",
-   "what": "you must drink at the source, awkward for filling bottles or cooking water",
-   "source": "https://www.packstack.io/reviews/water-system/lifestraw-personal-water-filter",
-   "where": "review-site",
-   "date": "2026-08-04",
-   "theme": "filter limits not explained",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "emergency bivy",
-   "product": "SOL Escape Bivvy (Packstack review)",
-   "what": "annoying condensation inside once nights dropped into the 30s F",
-   "source": "https://www.packstack.io/reviews/sleep-system/sol-survive-outdoors-longer-escape-bivvy",
-   "where": "review-site",
-   "date": "2026-07-23",
-   "theme": "emergency bivy: condensation, no insulation",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "emergency bivy",
-   "product": "SOL Escape Bivvy (Packstack review)",
-   "what": "reflective lining is not insulation; does not replace a pad or sleeping bag",
-   "source": "https://www.packstack.io/reviews/sleep-system/sol-survive-outdoors-longer-escape-bivvy",
-   "where": "review-site",
-   "date": "2026-07-23",
-   "theme": "emergency bivy: condensation, no insulation",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "emergency bivy",
-   "product": "SOL Escape Bivvy (Packstack review)",
-   "what": "regular size snug for tall or broad users",
-   "source": "https://www.packstack.io/reviews/sleep-system/sol-survive-outdoors-longer-escape-bivvy",
-   "where": "review-site",
-   "date": "2026-07-23",
-   "theme": "bivy too small",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "emergency bivy",
-   "product": "SOL emergency bivvy (ShopSavvy summary)",
-   "what": "no insulation beyond the coating, moisture builds up, needs extra layers in real cold",
-   "source": "https://shopsavvy.com/reviews-tldr/s.o.l.-emergency-bivvy",
-   "where": "review-site",
-   "date": "2024-09-26",
-   "theme": "emergency bivy: condensation, no insulation",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "emergency bivy",
-   "product": "SOL emergency bivvy (ShopSavvy summary)",
-   "what": "material feels stiff and is noisy",
-   "source": "https://shopsavvy.com/reviews-tldr/s.o.l.-emergency-bivvy",
-   "where": "review-site",
-   "date": "2024-09-26",
-   "theme": "stiff or noisy material",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "park journal",
-   "product": "National Parks Bucket Journal (My Bucket Journals)",
-   "what": "expected park recommendations, got a plain notes diary",
-   "source": "https://loox.io/s/EkbcStBlxO?page=9",
-   "where": "own-site",
-   "date": "",
-   "theme": "guide too limited / generic",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "park journal",
-   "product": "National Parks Bucket Journal (My Bucket Journals)",
-   "what": "expected details per park, got a generic checklist page",
-   "source": "https://loox.io/s/EkbcStBlxO?page=9",
-   "where": "own-site",
-   "date": "",
-   "theme": "guide too limited / generic",
-   "found": "2026-10-19"
-  },
-  {
    "type": "park journal",
    "product": "State Parks Bucket Journal, New Mexico (My Bucket Journals)",
    "what": "no statewide map or park maps",
@@ -3001,6 +2881,126 @@
    "date": "2015-11",
    "theme": "pole locks slip / poles collapse",
    "found": "2026-12-01"
+  },
+  {
+   "type": "snowshoes",
+   "product": "GoPlus budget snowshoes",
+   "what": "nylon heel strap can freeze when wet and its squeeze buckle clogs with snow and ice",
+   "source": "https://www.outdoorgearlab.com/reviews/snow-sports/snowshoes/goplus",
+   "where": "GearLab review",
+   "date": "2025-04",
+   "theme": "snowshoe straps and buckles stiff, freeze or hard to work with gloves",
+   "found": "2026-12-03"
+  },
+  {
+   "type": "snowshoes",
+   "product": "GoPlus budget snowshoes",
+   "what": "ratchet toe straps are awkward to use in gloves or mittens, release tab hard to see",
+   "source": "https://www.outdoorgearlab.com/reviews/snow-sports/snowshoes/goplus",
+   "where": "GearLab review",
+   "date": "2025-04",
+   "theme": "snowshoe straps and buckles stiff, freeze or hard to work with gloves",
+   "found": "2026-12-03"
+  },
+  {
+   "type": "snowshoes",
+   "product": "GoPlus budget snowshoes",
+   "what": "binding has up-and-down play on the deck, feels sloppy on rough ground",
+   "source": "https://www.outdoorgearlab.com/reviews/snow-sports/snowshoes/goplus",
+   "where": "GearLab review",
+   "date": "2025-04",
+   "theme": "snowshoe binding loose, foot moves, or plastic parts break",
+   "found": "2026-12-03"
+  },
+  {
+   "type": "snowshoes",
+   "product": "GoPlus budget snowshoes",
+   "what": "soft aluminum teeth bite poorly on hard snow and ice and dull fast",
+   "source": "https://www.outdoorgearlab.com/reviews/snow-sports/snowshoes/goplus",
+   "where": "GearLab review",
+   "date": "2025-04",
+   "theme": "snowshoe traction teeth weak on hard snow and ice, dull or clog",
+   "found": "2026-12-03"
+  },
+  {
+   "type": "snowshoes",
+   "product": "Yukon Charlie's snowshoe",
+   "what": "pivot rod broke on one shoe and bent on another pair; plastic cover cracked when new",
+   "source": "https://trailspace.com/gear/yukon-charlies/snowshoe",
+   "where": "Trailspace user review",
+   "date": "",
+   "theme": "snowshoe binding loose, foot moves, or plastic parts break",
+   "found": "2026-12-03"
+  },
+  {
+   "type": "snowshoes",
+   "product": "Yukon Charlie's snowshoe",
+   "what": "aluminum cleats dulled quickly and clogged with snow and ice",
+   "source": "https://trailspace.com/gear/yukon-charlies/snowshoe",
+   "where": "Trailspace user review",
+   "date": "",
+   "theme": "snowshoe traction teeth weak on hard snow and ice, dull or clog",
+   "found": "2026-12-03"
+  },
+  {
+   "type": "snowshoes",
+   "product": "Yukon Charlie's snowshoe",
+   "what": "foot shifts inside the binding and a plastic buckle broke",
+   "source": "https://trailspace.com/gear/yukon-charlies/snowshoe",
+   "where": "Trailspace user review",
+   "date": "",
+   "theme": "snowshoe binding loose, foot moves, or plastic parts break",
+   "found": "2026-12-03"
+  },
+  {
+   "type": "snowshoes",
+   "product": "Outbound snowshoe",
+   "what": "plastic binding holds broke and the rear binding is hard to get on",
+   "source": "https://www.trailspace.com/gear/outbound/snowshoe/",
+   "where": "Trailspace user review",
+   "date": "",
+   "theme": "snowshoe binding loose, foot moves, or plastic parts break",
+   "found": "2026-12-03"
+  },
+  {
+   "type": "snowshoes",
+   "product": "Outbound snowshoe",
+   "what": "loose strap ends flap and can trip you, nowhere to tuck them",
+   "source": "https://www.trailspace.com/gear/outbound/snowshoe/",
+   "where": "Trailspace user review",
+   "date": "",
+   "theme": "snowshoe straps and buckles stiff, freeze or hard to work with gloves",
+   "found": "2026-12-03"
+  },
+  {
+   "type": "snowshoes",
+   "product": "Outbound snowshoe",
+   "what": "straps go stiff in the cold and are hard to pull tight or undo",
+   "source": "https://www.trailspace.com/gear/outbound/snowshoe/",
+   "where": "Trailspace user review",
+   "date": "",
+   "theme": "snowshoe straps and buckles stiff, freeze or hard to work with gloves",
+   "found": "2026-12-03"
+  },
+  {
+   "type": "snowshoes",
+   "product": "snowshoes in general",
+   "what": "snowshoe frame edges wear holes in the bottom of pant legs; gaiters suggested",
+   "source": "https://cal1.lr.ggtyler.dev/r/snowshoeing/comments/1gfq880/you_wish_you_knew_then_what_you_know_now_mistakes",
+   "where": "r/snowshoeing thread",
+   "date": "2026-11",
+   "theme": "snowshoe frames rub and tear pant legs",
+   "found": "2026-12-03"
+  },
+  {
+   "type": "snowshoes",
+   "product": "compact modern snowshoes",
+   "what": "small modern snowshoes sink in deep powder",
+   "source": "https://cal1.lr.ggtyler.dev/r/snowshoeing/comments/1gfq880/you_wish_you_knew_then_what_you_know_now_mistakes",
+   "where": "r/snowshoeing thread",
+   "date": "2026-11",
+   "theme": "snowshoes too small to float in deep powder",
+   "found": "2026-12-03"
   }
  ],
  "themes": [
