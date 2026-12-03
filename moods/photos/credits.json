@@ -533,7 +533,9 @@
   "url": "https://www.pexels.com/photo/5765632/",
   "alt": "Toddler walking on a leafy park path, seen from behind",
   "used": true,
-  "topic": "toddler hiking"
+  "topic": "toddler hiking",
+  "pinUsed": "pb20261203-10",
+  "pinDate": "2026-12-03"
  },
  "762420": {
   "photographer": "Simon Migaj",
@@ -629,7 +631,9 @@
   "alt": "Snowy peaks under dark dramatic clouds",
   "used": true,
   "topic": "snowy peaks",
-  "moodUsed": "mw2026-12-07"
+  "moodUsed": "mw2026-12-07",
+  "pinUsed": "pb20261203-9",
+  "pinDate": "2026-12-03"
  },
  "17345019": {
   "photographer": "Yelena Wegel",
@@ -784,7 +788,9 @@
   "url": "https://www.pexels.com/photo/35549321/",
   "alt": "Brown hiking boot stepping into fresh snow",
   "used": false,
-  "topic": "snowy hiking boots"
+  "topic": "snowy hiking boots",
+  "pinUsed": "pb20261203-1",
+  "pinDate": "2026-12-03"
  },
  "36033569": {
   "photographer": "Matthew Hernandez",
@@ -862,6 +868,8 @@
   "url": "https://www.pexels.com/photo/32100798/",
   "alt": "Calm mountain lake with forest and rocky peaks",
   "used": false,
-  "topic": "alpine lake"
+  "topic": "alpine lake",
+  "pinUsed": "pb20261203-7",
+  "pinDate": "2026-12-03"
  }
 }
