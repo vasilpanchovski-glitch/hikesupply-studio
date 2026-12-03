@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-03",
+ "method": "WebSearch (standard, US) for each of the 29 questions in market/ai-questions.json, question text exactly; top up to 8 domains in result order (duplicates once, staging and country subdomains such as acceptance.sunset.com, adminonly.wta.org, oldprod.outdoors.org, ca.olight.com and t3.com/au folded into their main site, obvious spam, mirrors, resellers and syndicated copies marked). Plus site:hikesupplyco.com and 3 brand name searches. same_top5_as_previous compares the set of the first 5 domains with 2026-12-01 (order ignored).",
+ "previous": "2026-12-01",
+ "indexing": {
+  "site_search": "no hikesupplyco.com pages returned (only unrelated sites: trailspace, webflow, steepandcheap, fieldmag, hikerkind, rei, whittakermountaineering, nextadventure), same as every audit since Nov 15",
+  "name_searches": [
+   {
+    "query": "HikeSupply Co. merino wool socks",
+    "hikesupply_urls": []
+   },
+   {
+    "query": "hikesupplyco snowshoeing for beginners guide",
+    "hikesupply_urls": []
+   },
+   {
+    "query": "hikesupplyco winter hiking guide",
+    "hikesupply_urls": []
+   }
+  ],
+  "note": "Tenth audit in a row with none of our pages in this search tool. Socks search: peaksportscorvallis, REI, backcountry (Icebreaker, Smartwool, Simms), MEC, The North Face, La Sportiva, Scheels, Woolx, Icebreaker. Snowshoeing search: REI, active.com, outdoorsy, advnture, sectionhiker, MEC, Club Med, campspot, almanac and others. Winter guide search: gore-tex, backcountry, CNN, Green Mountain Club, wildlandtrekking, greenbelly, gearjunkie, publiclands, columbia, stio and others."
+ },
+ "results": [
+  {
+   "question": "free printable hiking checklist pdf",
+   "top": [
+    "rei.com (printable PDFs and expert-advice checklist)",
+    "checklist.com",
+    "appalachiantrail.org",
+    "backcountry.com",
+    "scholastic.com",
+    "windy.app"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "scholastic.com moved up into the top 5; windy.app slipped from 4th to 6th; trailhiking.com.au and the squarespace kids PDF no longer in the top 8"
+  },
+  {
+   "question": "hiking trip planner printable",
+   "top": [
+    "certtest.bart.gov (spam copy)",
+    "cache.studiobinder.com (spam copy)",
+    "wta.org (printable itinerary form)",
+    "backpacker.com",
+    "template.net",
+    "visme.co",
+    "scoutlife.org",
+    "mountaineers.org"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "Great Smoky Mountains trip planning guide pdf",
+   "top": [
+    "webarchive.library.unt.edu (archived nps.gov trip planner)",
+    "corpora.tika.apache.org (old gov PDF mirror)",
+    "slideshare.net",
+    "nps.gov",
+    "shakaguide.freshdesk.com",
+    "wilsoncsd.org",
+    "rei.com",
+    "aaa.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "nps.gov (FAQ page) and shakaguide.freshdesk.com moved into the top 5; wilsoncsd.org slipped to 6th; nationalparkstraveler.org and moontravelguides.com out of the top 8; rei.com and aaa.com new at 7th and 8th"
+  },
+  {
+   "question": "Smoky Mountains hiking itinerary 3 days",
+   "top": [
+    "aaa.com",
+    "fodors.com",
+    "neverendingfootsteps.com",
+    "wildlandtrekking.com",
+    "thewanderingqueen.com",
+    "foratravel.com",
+    "explore-share.com",
+    "nps.gov"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "thewanderingqueen.com moved up into 5th; dontstopliving.net dropped to 9th; nps.gov (Sugarlands itinerary) new at 8th"
+  },
+  {
+   "question": "Utah Mighty 5 road trip itinerary guide",
+   "top": [
+    "turo.com",
+    "thetravel.com",
+    "visitutah.com",
+    "shakaguide.com",
+    "aol.com",
+    "theblondeabroad.com",
+    "utah.com",
+    "earthtrekkers.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "shakaguide.com (up from 8th) and aol.com (new) entered the top 5; morethanjustparks.com fell to 9th or lower and earthtrekkers.com to 8th; utah.com new at 7th; ourescapeclause.com out"
+  },
+  {
+   "question": "beginner hiking guide pdf",
+   "top": [
+    "hikingguy.com",
+    "rei.com",
+    "artofmanliness.com",
+    "bhphotovideo.com",
+    "getoutside.ordnancesurvey.co.uk",
+    "bearfoottheory.com",
+    "themanual.com",
+    "issuu.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "rei.com (Hiking for Beginners) new at 2nd; bearfoottheory.com slipped to 6th; monkeysandmountains.com out"
+  },
+  {
+   "question": "solo hiking safety tips guide",
+   "top": [
+    "t3.com",
+    "tomsguide.com",
+    "marathonhandbook.com",
+    "themanual.com",
+    "aol.com",
+    "worldnomads.com",
+    "frommers.com",
+    "foxnews.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "tomsguide.com and aol.com new in the top 5; worldnomads.com and frommers.com slipped to 6th and 7th; travelnoire, yardbarker and scenichudson out of the top 8; foxnews.com new at 8th"
+  },
+  {
+   "question": "what to do if you get lost hiking",
+   "top": [
+    "fs.usda.gov",
+    "sunset.com (acceptance subdomain folded)",
+    "americanhiking.org",
+    "sectionhiker.com",
+    "foxnews.com",
+    "backpackerspantry.com",
+    "aol.com",
+    "explore.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "foxnews.com new at 5th; backpackerspantry.com slipped to 6th; fs.usda.gov now 1st; healthday.com and advnture.com out"
+  },
+  {
+   "question": "hiking emergency checklist",
+   "top": [
+    "mec.ca",
+    "rei.com (printable PDF and Ten Essentials)",
+    "des.umd.edu (PDF)",
+    "redcross.ca",
+    "outdoors.org",
+    "outdoorlife.com",
+    "npr.org",
+    "aol.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "mec.ca (now 1st) and des.umd.edu entered the top 5; outdoorlife.com slipped to 6th and aol.com to 8th; adk.org out; npr.org new"
+  },
+  {
+   "question": "best cheap trekking poles for beginners",
+   "top": [
+    "si.com",
+    "reviewed.com",
+    "backpacker.com",
+    "countryfile.com",
+    "cleverhiker.com",
+    "gearjunkie.com",
+    "outdoorlife.com",
+    "yahoo.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "what to wear hiking in fall",
+   "top": [
+    "tractorsupply.com",
+    "freshoffthegrid.com",
+    "yahoo.com",
+    "ems.com",
+    "themanual.com",
+    "bearfoottheory.com",
+    "ontarioparks.ca",
+    "americanhiking.org"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "yahoo.com up from 7th into 3rd; bearfoottheory.com slipped to 6th; squarespace blog and fitandwell.com out; ontarioparks.ca and americanhiking.org new"
+  },
+  {
+   "question": "hiking gear checklist for beginners on a budget",
+   "top": [
+    "outforia.com",
+    "cbssports.com",
+    "cnn.com",
+    "frugalfrolicker.com",
+    "inverse.com (old inputmag guide)",
+    "outsideonline.com",
+    "whereintheworldisnina.com",
+    "accuweather.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "cnn.com (Underscored) and inverse.com entered the top 5; luminaid.com and dev.to fell below 8th; tourradar.com out; outsideonline.com and whereintheworldisnina.com new"
+  },
+  {
+   "question": "best hiking guides to buy for national parks",
+   "top": [
+    "rei.com (guidebook category pages)",
+    "terragalleria.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "gift ideas for new hikers under $30",
+   "top": [
+    "outsideonline.com",
+    "gearjunkie.com",
+    "daytripper28.com",
+    "aol.com",
+    "sectionhiker.com",
+    "rei.com",
+    "moneysavingmom.com",
+    "fieldandstream.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "aol.com up into 4th; moneysavingmom.com slipped to 7th; rei.com and fieldandstream.com new; gohikevirginia.com and faroutguides.com out"
+  },
+  {
+   "question": "hiking journal printable",
+   "top": [
+    "payhip.com",
+    "favecrafts.com",
+    "abebooks.com",
+    "theseamanmom.com",
+    "etsy.com",
+    "penguinrandomhouse.com",
+    "simonandschuster.ca",
+    "zvab.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "how to plan your first hike",
+   "top": [
+    "koa.com",
+    "popsci.com",
+    "outsideonline.com",
+    "academy.com",
+    "aarp.org",
+    "alltrails.com",
+    "columbiasportswear.co.uk",
+    "mammut.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "aarp.org up into 5th; columbiasportswear.co.uk fell from 1st to 7th; mammut.com new; columbia.com out"
+  },
+  {
+   "question": "how to load a gpx file into alltrails",
+   "top": [
+    "support.alltrails.com",
+    "lib.rs",
+    "ultra-x.co",
+    "forums.garmin.com",
+    "alltrails.com",
+    "studycountry.com",
+    "training.caltopo.com",
+    "getoutside.ordnancesurvey.co.uk"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "alltrails.com (converter) up into 5th; support.hiiker.app out of the top 8; caltopo and ordnancesurvey new"
+  },
+  {
+   "question": "how to use gpx files in gaia gps",
+   "top": [
+    "help.gaiagps.com",
+    "gaiagpshelp.zendesk.com",
+    "indiahikes.com",
+    "blog.gaiagps.com",
+    "gaiagpsclient.readthedocs.io",
+    "trailsoffroad.com",
+    "squarespace blog",
+    "bikepacking.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "blog.gaiagps.com and gaiagpsclient.readthedocs.io entered the top 5; trailsoffroad.com and the squarespace blog slipped to 6th and 7th"
+  },
+  {
+   "question": "how to stop trekking poles from slipping",
+   "top": [
+    "outdoors.codidact.com",
+    "backpackinglight.com",
+    "sectionhiker.com",
+    "ryderwalker.com",
+    "rei.com",
+    "rokslide.com",
+    "backpacker.com",
+    "outdoors.org (oldprod subdomain folded)"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "rei.com (How to Use Trekking Poles) new at 5th; montemlife.gorgias.help out"
+  },
+  {
+   "question": "why is my hydration bladder leaking",
+   "top": [
+    "tetonsports gorgias help",
+    "huntingwaterfalls.com",
+    "ifixit.com",
+    "sectionhiker.com",
+    "bikeforums.net",
+    "backpackinglight.com",
+    "support.cascadedesigns.com",
+    "rei.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "why is my water filter straw hard to drink from",
+   "top": [
+    "help.lifestraw.com",
+    "help.clearlyfiltered.com",
+    "support.livelarq.com",
+    "outdoorlife.com",
+    "epic-water-filters gorgias help",
+    "ntro.it.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "does an emergency bivy keep you warm",
+   "top": [
+    "rei.com",
+    "mec.ca",
+    "arva-equipment.com",
+    "outdoorhub.com",
+    "nationalparkstraveler.org",
+    "sportsshoes.com",
+    "ems.com",
+    "backcountry.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "nationalparkstraveler.org up into 5th; kitterytradingpost.com and sportsmans.com out of the top 8; sportsshoes.com and backcountry.com new; still mostly SOL bivvy product pages"
+  },
+  {
+   "question": "why does my headlamp die in the cold",
+   "top": [
+    "olight.com (ca subdomain folded)",
+    "petzl.com",
+    "nitecore.com",
+    "backpackinglight.com",
+    "bikeforums.net",
+    "14ers.com",
+    "rokslide.com",
+    "candlepowerforums.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "nitecore.com (up from 7th) and bikeforums.net entered the top 5; alibaba.com dropped out; 14ers.com slipped to 6th; rokslide.com new"
+  },
+  {
+   "question": "do touchscreen gloves work for winter hiking",
+   "top": [
+    "scotsman.com",
+    "cnn.com",
+    "engadget.com",
+    "gearpatrol.com",
+    "yorkshirepost.co.uk (syndicated, plus yorkshireeveningpost.co.uk copy)",
+    "dickssportinggoods.com",
+    "thenorthface.com",
+    "yahoo.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "cnn.com (Underscored) new at 2nd; dickssportinggoods.com slipped to 6th; thenorthface.com new"
+  },
+  {
+   "question": "how to keep feet warm winter hiking",
+   "top": [
+    "rei.com",
+    "wta.org (adminonly subdomain folded)",
+    "womanandhome.com",
+    "advnture.com",
+    "outsideonline.com",
+    "gearjunkie.com",
+    "myopencountry.com",
+    "nols.edu"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "outsideonline.com up into 5th; the squarespace blog and outdoors.org dropped out of the top 8; gearjunkie.com and nols.edu new"
+  },
+  {
+   "question": "best merino hiking socks under $25",
+   "top": [
+    "gearjunkie.com",
+    "rei.com",
+    "cleverhiker.com",
+    "switchbacktravel.com",
+    "outdoorlife.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "outdoorlife.com new in the top 5; wellandgood.com dropped out"
+  },
+  {
+   "question": "best ice cleats for hiking boots",
+   "top": [
+    "outdoorlife.com",
+    "bestreviews.com",
+    "products.ktla.com (syndicated)",
+    "fieldandstream.com",
+    "cleverhiker.com",
+    "products.newsnationnow.com (syndicated)",
+    "heavy.com",
+    "gearjunkie.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "fieldandstream.com up into 4th; heavy.com slipped to 7th; modernsurvivalblog.com out; gearjunkie.com new"
+  },
+  {
+   "question": "warm balaclava for winter hiking",
+   "top": [
+    "rei.com",
+    "decathlon.co.uk",
+    "dickssportinggoods.com",
+    "thenorthface.com",
+    "sectionhiker.com",
+    "backcountry.com",
+    "findingdulcinea.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "thenorthface.com (what is a balaclava FAQ) up into 4th; backcountry.com slipped to 6th"
+  },
+  {
+   "question": "do wool insoles make winter boots too tight",
+   "top": [
+    "whowhatwear.com",
+    "zappos.com (customer reviews of shearling and merino insoles)",
+    "shop.airboss.com (boot brand fit guide)",
+    "desertcart.vn (reseller copy)",
+    "snuitide.pages.dev (spam copy)",
+    "chimneysheep.co.uk (wool insole product page)",
+    "journeymanhq.com",
+    "bootspy.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "snuitide.pages.dev (spam) up into 5th; chimneysheep.co.uk slipped to 6th; bootworld.com out; bootspy.com new. A shop.app wool insoles listing appears further down (16th), seller not shown, not confirmed as ours"
+  }
+ ],
+ "summary": "hikesupplyco.com appears in 0 of 29 questions and in none of the 4 indexing searches (tenth audit in a row). Only 6 of 29 questions kept the same top-5 domain set as Dec 1 (trip planner printable, cheap trekking poles, national park guidebooks, hiking journal printable, hydration bladder leaking, filter straw hard to drink); 23 changed, a big jump from 1 change on Dec 1. Most changes are a single swap at 4th-6th place, so part of this is likely churn in the search tool rather than real ranking moves; the same sites still lead. Notable moves: REI gained ground (new in the top 5 for beginner hiking guide pdf and trekking poles slipping, top-ranked for keep feet warm, emergency bivy and balaclava); CNN Underscored entered the top 5 for budget gear checklist and touchscreen gloves; aol.com/yahoo.com syndicated pages entered for Utah Mighty 5, solo safety, gift ideas and fall clothing; nps.gov entered for the Smokies trip planning pdf; mec.ca moved to 1st for hiking emergency checklist; outdoorlife.com entered for merino socks under $25 (wellandgood.com out); columbiasportswear.co.uk fell from 1st to 7th for how to plan your first hike; alibaba.com dropped out for headlamp in the cold (nitecore.com in); a spam copy (snuitide.pages.dev) moved into the top 5 for wool insoles. Pages that win: big-retailer expert-advice pages and PDFs (REI in the top 8 for 12 questions), established hiking blogs and magazines (sectionhiker, cleverhiker, outdoorlife, backpacker, gearjunkie), news shopping guides (CNN, aol, yahoo, fox), and brand help-centre answers for troubleshooting questions (LifeStraw, Gaia GPS, AllTrails, Petzl, Olight)."
+}
