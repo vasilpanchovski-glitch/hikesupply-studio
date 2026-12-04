@@ -1,0 +1,700 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../_kit/brand.css"><style>
+@media print{html,body{background:#fff}}
+.lab{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--forest);margin:11pt 0 3pt}
+.wl{border-bottom:0.8pt solid #CFC7B6;height:24pt}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:0 22pt}
+.f3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 18pt}
+.fl{display:flex;align-items:flex-end;gap:6pt;height:25pt;border-bottom:0.8pt solid #CFC7B6;font:600 7.8pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest);padding-bottom:3pt}
+.fl .u{margin-left:auto;font-weight:500;color:#8B8577;letter-spacing:.04em;text-transform:none;font-size:8.5pt}
+.fl .u b{display:inline-block;width:0.45in}
+.ph{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2pt solid var(--forest);padding-bottom:7pt;margin-bottom:10pt}
+.ph h2{margin:0;font-size:21pt}
+.ph .r{font:700 7.5pt/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--sage);text-align:right}
+.pg{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,1fr);gap:8pt 11pt;height:8.42in}
+.pk{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 10pt 8pt;display:grid;grid-template-columns:1fr 0.98in;gap:0 9pt}
+.pk .nm{display:flex;align-items:flex-start;gap:6pt}
+.pk .nm i{flex:none;width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;margin-top:2pt}
+.pk h3{margin:0;font-size:12.6pt;line-height:1.08}
+.pk .st{font:700 7pt/1 var(--sans);letter-spacing:.12em;color:var(--clay);margin:4pt 0 0 17pt}
+.pk .st .nr{display:inline-block;margin-left:5pt;padding:1.5pt 4pt;border:0.8pt solid var(--clay);border-radius:3pt;letter-spacing:.06em}
+.pk .tr{font-size:8.6pt;line-height:1.3;margin-top:6pt}
+.pk .tr b{display:block;color:var(--forest);font-size:9pt}
+.pk .tr span{display:block;color:#5F5F5A}
+.pk .en{font-size:7.9pt;line-height:1.28;color:#6B6B66;margin-top:4pt}
+.pk .vd{display:flex;align-items:flex-end;gap:5pt;font:700 6.8pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin-top:auto;padding-top:4pt}
+.pk .vd s{flex:1;border-bottom:0.8pt solid #BDB5A4;height:12pt;text-decoration:none}
+.pk .l{display:flex;flex-direction:column}
+.stamp{border:1.1pt dashed #B9B1A0;border-radius:6pt;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5pt;font:700 6.3pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#B0A898}
+.pk.blank{background:var(--soft);border-color:var(--soft);display:block}
+.az{columns:3;column-gap:16pt;font-size:9.8pt;margin-top:6pt}
+.az div{display:flex;align-items:center;gap:6pt;padding:5.6pt 0;border-bottom:0.6pt solid var(--line);break-inside:avoid}
+.az div i{flex:none;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff}
+.az div em{font-style:normal;margin-left:auto;font:700 7pt/1 var(--sans);letter-spacing:.08em;color:var(--sage)}
+.az div b{font-weight:500;font-size:7.5pt;color:var(--sage);width:13pt}
+.ca{columns:3;column-gap:16pt;font-size:9.2pt}
+.ca .prov{break-inside:avoid;margin-bottom:11pt}
+.ca h4{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin:0 0 3pt;padding-top:3pt}
+.ca div.r{display:flex;align-items:flex-start;gap:6pt;padding:4.6pt 0;border-bottom:0.6pt solid var(--line)}
+.ca div.r i{flex:none;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;margin-top:1pt}
+.ca div.r em{font-style:normal;font:700 6.6pt/1 var(--sans);letter-spacing:.06em;color:var(--sage);margin-left:auto;padding-top:2pt}
+.t10{display:grid;grid-template-columns:1fr 1fr;gap:9pt 12pt}
+.t10>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;display:grid;grid-template-columns:22pt 1fr;gap:0 6pt}
+.t10 .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.t10 h3{margin:0 0 4pt;font-size:13pt}
+.t10 p{margin:0;font-size:9.2pt;line-height:1.38}
+.t10 p.s{color:#6B6B66;font-size:8.8pt;margin-top:4pt}
+.steps2{display:grid;grid-template-columns:1fr 1fr;gap:10pt 16pt}
+.steps2>div{display:grid;grid-template-columns:28pt 1fr;gap:8pt;padding:9pt 0;border-bottom:0.6pt solid var(--line)}
+.steps2 .n{font:600 20pt/1 var(--serif);color:var(--clay)}
+.steps2 h3{margin:0 0 3pt;font-size:12.5pt}
+.steps2 p{margin:0;font-size:9.8pt;line-height:1.42}
+.pass{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.pass>div{background:#fff;border:1pt solid var(--line);border-radius:9pt;padding:11pt 13pt}
+.pass h3{margin:0 0 4pt;font-size:13pt}
+.pass p{margin:0 0 4pt;font-size:9.6pt;line-height:1.42}
+.pass .pr{font:600 13.5pt/1.15 var(--serif);color:var(--clay);margin:2pt 0 5pt}
+.log{border:1pt solid #CFC7B6;border-radius:9pt;background:#fff;padding:11pt 13pt;margin-bottom:12pt}
+.log .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:2pt}
+.log .top h3{margin:0;font-size:14pt}
+.opts{display:flex;flex-wrap:wrap;gap:4pt 11pt;font-size:8.8pt;margin-top:5pt}
+.opts span::before{content:"";display:inline-block;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-right:4pt;vertical-align:-1pt;background:#fff}
+.lg{display:grid;grid-template-columns:1fr 1.15in;gap:0 12pt}
+.lg .stamp{height:1.15in;margin-top:8pt}
+.goal{display:grid;grid-template-columns:22pt 1.7fr 1fr 1fr 0.8fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:30pt;padding-bottom:4pt;font-size:9pt}
+.goal.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.5pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.goal .n{font:600 14pt/1 var(--serif);color:var(--clay)}
+.seas{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt;margin-top:8pt}
+.seas>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;height:2.12in}
+.seas h3{margin:0 0 2pt;font-size:12.5pt}
+.seas p{margin:0;font-size:8.4pt;color:#6B6B66}
+.seas .wl{height:21pt}
+.cnt{display:grid;grid-template-columns:repeat(8,1fr);gap:5pt}
+.cnt div{height:0.44in;width:0.44in;justify-self:center;border:1pt solid #CFC7B6;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font:600 8.5pt/1 var(--serif);color:#A39C8D}
+.cnt div.ms{border:1.6pt solid var(--clay);color:var(--clay)}
+.sts{display:grid;grid-template-columns:repeat(8,1fr);gap:5pt}
+.sts div{border:1pt solid #CFC7B6;border-radius:5pt;background:#fff;text-align:center;padding:5pt 0;font:700 8.5pt/1 var(--sans);letter-spacing:.06em;color:var(--forest)}
+.tot{display:grid;grid-template-columns:repeat(4,1fr);gap:10pt;margin-top:8pt}
+.tot>div{background:var(--soft);border-radius:8pt;padding:10pt 12pt;height:0.85in;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.lnt{display:grid;grid-template-columns:1fr 1fr;gap:4pt 18pt}
+.lnt>div{display:grid;grid-template-columns:24pt 1fr;gap:8pt;padding:11pt 0;border-bottom:0.6pt solid var(--line)}
+.lnt .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.lnt h3{margin:0 0 4pt;font-size:13pt}
+.lnt p{margin:0;font-size:10.2pt;line-height:1.45}
+.free{border:1pt solid #CFC7B6;border-radius:10pt;background:#fff;position:relative;height:8.55in}
+.free span{position:absolute;left:12pt;top:10pt;font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#A39C8D}
+.back{background:var(--forest);color:var(--stone);display:flex;flex-direction:column;justify-content:space-between}
+.back h2{color:var(--stone);font-size:28pt}
+.back p{color:#D9DED6}
+.back .brand{font:700 9pt/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--sage)}
+.bk{display:grid;grid-template-columns:1fr 1fr;gap:14pt}
+.bk>div{border:1pt solid #5C6E5E;border-radius:10pt;padding:14pt 16pt}
+.bk h3{color:var(--stone);margin:0 0 6pt;font-size:15pt}
+.bk p{font-size:10pt;margin:0 0 8pt}
+.bk .u{font:600 8.6pt/1.4 var(--sans);color:#E9C9B6;}
+html.bw .page{background:#fff}
+html.bw{--forest:#222;--clay:#444;--sage:#666;--rust:#333;--soft:#fff}
+html.bw .cover,html.bw .back{background:#fff;color:#222;border:2pt solid #222}
+html.bw .cover h1,html.bw .back h2,html.bw .bk h3{color:#222}
+html.bw .cover .sub,html.bw .cover .meta,html.bw .cover .brand,html.bw .back p,html.bw .back .brand{color:#333 !important}
+html.bw .bk .u{color:#222}
+html.bw .bk>div{border-color:#999}
+html.bw .cover svg *{fill:none !important;stroke:#222 !important}
+html.bw .box,html.bw .tot>div,html.bw .pk.blank{background:#fff;border:0.8pt solid #999}
+html.bw .warn{background:#fff}
+html.bw .box.forest{color:#222}html.bw .box.forest h3{color:#222}
+.cover.photo{position:relative;overflow:hidden;background:#1F3A2E}
+.cover.photo .cphoto{position:absolute;inset:0;background:url(cover-photo.jpg) center top/cover no-repeat}
+.cover.photo .cshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,38,30,.55) 0%,rgba(20,38,30,0) 18%,rgba(20,38,30,0) 42%,rgba(20,38,30,.82) 70%,rgba(20,38,30,.96) 100%)}
+.cover.photo .brand{color:#F5F1EA;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.cover.photo .bwart{display:none}
+.cover.photo .sub{color:#E4E8E1}
+html.bw .cover.photo .cphoto,html.bw .cover.photo .cshade{display:none}
+html.bw .cover.photo .bwart{display:flex}
+html.bw .cover.photo .brand{text-shadow:none}
+</style><style>
+.meal{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt 8pt}
+.meal .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5pt solid var(--forest);padding-bottom:5pt}
+.meal .top h3{margin:0;font-size:13.5pt}
+.meal .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.mr{display:grid;grid-template-columns:0.72in 1fr 0.55in;gap:0 8pt;border-bottom:0.6pt solid var(--line)}
+.mr .k{font:700 7.3pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);padding-top:7pt}
+.mr .w{border-left:0.6pt dashed #CFC7B6;font:600 6.6pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#A39C8D;padding:7pt 0 0 6pt}
+.mr .t .wl{height:19pt;border-bottom:0.6pt solid #E4DED2}
+.mr .t .wl:last-child{border-bottom:0}
+.m2{display:grid;grid-template-columns:1fr 1fr;gap:12pt}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.idea>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.idea h3{margin:0 0 3pt;font-size:12.5pt}
+.idea .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:5pt}
+.idea ul{margin:0;padding-left:13pt;font-size:9.4pt;line-height:1.42}
+.idea p{margin:0;font-size:9.3pt;line-height:1.42}
+.combo{display:grid;grid-template-columns:1fr 1fr;gap:9pt 14pt}
+.combo>div{border-bottom:0.6pt solid var(--line);padding:6pt 0 8pt}
+.combo h3{margin:0 0 3pt;font-size:12pt}
+.combo p{margin:0;font-size:9.3pt;line-height:1.4}
+.combo .tg{font:700 6.8pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.hr{display:grid;grid-template-columns:0.7in 1fr 0.9in 0.45in;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:31pt;padding-bottom:4pt;font-size:9pt}
+.hr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.hr .n{font:600 12pt/1 var(--serif);color:var(--clay)}
+.hr i{width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;justify-self:center}
+.fw{display:grid;grid-template-columns:2.3in 1fr 0.75in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:23.5pt;padding-bottom:4pt;font-size:9pt}
+.fw.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.fw span{color:#A39C8D;font-size:8pt;text-align:right}
+.shop{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt 12pt}
+.shop>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:8pt 10pt 4pt}
+.shop h3{margin:0 0 2pt;font-size:11pt}
+.shop .r{display:flex;align-items:flex-end;gap:6pt;height:19pt;border-bottom:0.6pt solid #E4DED2}
+.shop .r i{flex:none;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-bottom:3pt}
+.shop .r:last-child{border-bottom:0}
+.grp{display:grid;grid-template-columns:1.25in 1.6in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:30pt;padding-bottom:4pt;font-size:9pt}
+.grp.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.at{display:grid;grid-template-columns:1.9in 0.85in 0.85in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:24pt;padding-bottom:4pt;font-size:9pt}
+.at.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.rng{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.rng>div{background:var(--soft);border-radius:8pt;padding:11pt 12pt}
+.rng .stat{font-size:21pt}
+.rng .u{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin:4pt 0 5pt}
+.rng p{margin:0;font-size:9.1pt;line-height:1.38}
+.tl{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:8pt 0 4pt;border-top:2pt solid var(--forest)}
+.tl>div{padding:7pt 6pt 0;border-left:0.6pt solid var(--line);font-size:8.6pt;line-height:1.3}
+.tl>div:first-child{border-left:0}
+.tl b{display:block;font:600 12pt/1 var(--serif);color:var(--clay);margin-bottom:3pt}
+.md .mr{grid-template-columns:0.55in 1fr 0.36in;gap:0 5pt}
+.md .mr .k{font-size:6.6pt;letter-spacing:.06em}
+.md .mr .w{font-size:5.6pt;letter-spacing:.02em;padding-left:4pt}
+.cmp{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.cmp>div{background:#fff;border:1pt solid var(--line);border-radius:9pt;padding:11pt 12pt}
+.cmp h3{margin:0 0 3pt;font-size:13pt}
+.cmp .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:6pt}
+.cmp p{font-size:9.2pt;line-height:1.4;margin:0 0 5pt}
+.mr .t .wl{border-bottom:0.6pt solid #CFC7B6 !important}
+html.bw .cmp>div,html.bw .meal,html.bw .idea>div,html.bw .shop>div{background:#fff}
+html.bw .rng>div{background:#fff;border:0.8pt solid #999}
+</style><style>
+.tk{display:grid;grid-template-columns:1fr;gap:0}
+.tk>div{display:grid;grid-template-columns:30pt 1fr 14pt;gap:8pt;align-items:center;padding:6pt 0;border-bottom:0.6pt solid var(--line)}
+.tk .n{font:600 19pt/1 var(--serif);color:var(--clay);text-align:center}
+.tk h3{margin:0;font-size:11.5pt}
+.tk p{margin:1pt 0 0;font-size:9.2pt;line-height:1.35}
+.tk i{width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;background:#fff}
+.ck3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4pt 16pt}
+.ck3 h3{margin:4pt 0 2pt;font-size:11.5pt}
+.ck3 ul.check{margin:0 0 6pt}
+.ck3 ul.check li{font-size:9pt;padding:2.6pt 0 2.6pt 17pt}
+.ck3 ul.check li::before{top:4pt;width:9pt;height:9pt}
+.ck2 ul.check li{font-size:9.6pt}
+.sea{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.sea>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.sea h3{margin:0 0 3pt;font-size:13pt}
+.sea .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.sea ul{margin:0;padding-left:13pt;font-size:9.2pt;line-height:1.4}
+.ms{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.ms>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;height:1.55in}
+.ms h3{margin:0 0 2pt;font-size:12pt}
+.ms .fl{height:20pt}
+.ms .wl{height:20pt}
+.hl{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt;margin-bottom:9pt}
+.hl .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.2pt solid var(--forest);padding-bottom:4pt}
+.hl .top h3{margin:0;font-size:12.5pt}
+.hl .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.hl .fl{height:21pt}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:8pt 16pt}
+.res>div{border-bottom:0.6pt solid var(--line);padding:6pt 0 8pt}
+.res h3{margin:0 0 2pt;font-size:12pt}
+.res p{margin:0;font-size:9.2pt;line-height:1.4}
+.res .u{font:600 8.4pt/1.3 var(--sans);color:var(--clay);margin-top:3pt}
+.sig{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.sig>div{border-top:2pt solid var(--forest);padding-top:6pt}
+.sig h3{margin:0 0 3pt;font-size:12pt}
+.sig ul{margin:0;padding-left:13pt;font-size:9.1pt;line-height:1.38}
+html.bw .sea>div,html.bw .ms>div,html.bw .hl{background:#fff}
+.page.fill{display:flex;flex-direction:column}
+.page.fill>*{flex:none}
+.page.fill>.notes{flex:1 1 0;min-height:0;margin-bottom:2pt;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 23pt,#CFC7B6 23pt,#CFC7B6 23.8pt)}
+.lead{font-size:13pt}
+.idea>div{padding:12pt 14pt}
+.idea h3{font-size:13.5pt}
+.idea p,.idea ul{font-size:10.2pt;line-height:1.48}
+ul.check li{font-size:10.2pt;padding:4.6pt 0 4.6pt 20pt}
+ul.check li::before{top:6pt}
+.ck3 ul.check li{font-size:9.8pt;padding:3.6pt 0 3.6pt 17pt}
+.ck3 h3{font-size:12.5pt;margin:8pt 0 3pt}
+.steps2 p{font-size:10.4pt}
+.combo p,.rng p,.cmp p,.res p{font-size:10pt;line-height:1.45}
+.sea ul,.sig ul{font-size:10pt;line-height:1.45}
+.sea>div{padding:12pt 14pt}
+ol.steps li{font-size:10.5pt}
+.tk p{font-size:9.8pt}
+.hl .fl{height:25pt}
+.ms>div{height:2.08in}
+.ms .wl{height:24pt}
+html.bw .page.fill>.notes{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 23pt,#999 23pt,#999 23.8pt)}
+</style><style>
+.cover.photo .cphoto{background-position:center 40%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.two>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.two h3{margin:0 0 4pt;font-size:13pt}
+.two p,.two ul{margin:0;font-size:10.2pt;line-height:1.48}
+.two ul{padding-left:14pt}
+.tag{display:inline-block;font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.fn{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt 10pt;height:4.42in;display:flex;flex-direction:column}
+.fn+.fn{margin-top:12pt}
+.fn .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.4pt solid var(--forest);padding-bottom:4pt}
+.fn .top h3{margin:0;font-size:13pt}
+.fn .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.fn .body{flex:1;display:grid;grid-template-columns:1fr 2.1in;gap:0 14pt;min-height:0}
+.fn .fl{height:22pt}
+.fn .wl{height:21pt}
+.fn .body>div:first-child{display:flex;flex-direction:column;min-height:0}
+.fn .nl{flex:1 1 0;min-height:0;margin-top:6pt;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 20pt,#CFC7B6 20pt,#CFC7B6 20.8pt)}
+html.bw .fn .nl{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 20pt,#999 20pt,#999 20.8pt)}
+.fn .ol{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin:7pt 0 0}
+.fn .opts{font-size:8.5pt;margin-top:4pt;gap:3pt 9pt}
+.fn .sk{display:flex;flex-direction:column;gap:8pt;padding-top:8pt}
+.fn .sk div{flex:1;border:1.1pt dashed #B9B1A0;border-radius:6pt;position:relative}
+.fn .sk div span{position:absolute;left:7pt;top:6pt;font:700 6.6pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#A39C8D}
+.ll{display:grid;grid-template-columns:1fr 1fr;gap:0 20pt}
+.lr{display:grid;grid-template-columns:20pt 1fr 0.62in 0.95in;gap:0 6pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:25.4pt;padding-bottom:3pt;font-size:9pt}
+.lr .n{font:600 10.5pt/1 var(--serif);color:var(--clay)}
+.lr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.lr i{display:block;border-left:0.6pt dashed #DCD5C7;height:14pt}
+.sr{display:grid;grid-template-columns:1.9fr 0.8in 1.3fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:24pt;padding-bottom:3pt;font-size:9pt}
+.sr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.mt{display:grid;grid-template-columns:0.55in repeat(5,0.6in) 1fr;gap:0 8pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:40pt;padding-bottom:4pt;font-size:9pt}
+.mt.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
+.mt b{font:600 11pt/1 var(--serif);color:var(--clay)}
+.mt i{display:block;height:24pt;border-left:0.6pt dashed #DCD5C7}
+.fs{display:grid;grid-template-columns:1.5fr 1.7fr 0.9in 1.2fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:44pt;padding-bottom:4pt;font-size:9pt}
+.fs.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.look{background:var(--soft);border-radius:8pt;padding:11pt 14pt;margin-bottom:6pt}
+.look h3{margin:0 0 4pt;font-size:12.5pt}
+.look ul{margin:0;padding-left:14pt;font-size:10pt;line-height:1.48;columns:2;column-gap:22pt}
+.look li{break-inside:avoid;margin-bottom:3pt}
+.sz{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;margin:6pt 0 4pt}
+.sz>div{background:#fff;border:1pt solid #CFC7B6;border-radius:7pt;padding:8pt 10pt}
+.sz b{display:block;font:600 12pt/1.1 var(--serif);color:var(--forest)}
+.sz span{font-size:9pt;color:#5F5F5A}
+.sk60{display:grid;grid-template-columns:1fr 2.1in;gap:14pt;align-items:stretch}
+.sk60 .bx{border:1.1pt dashed #B9B1A0;border-radius:6pt;background:#fff;position:relative;min-height:1.6in}
+.sk60 .bx span{position:absolute;left:7pt;top:6pt;font:700 6.6pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#A39C8D}
+.gl{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt}
+.gl>div{background:var(--soft);border-radius:8pt;padding:9pt 10pt;height:0.8in;font:700 7pt/1.25 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.firsts>div{display:grid;grid-template-columns:14pt 1fr 1.3in;gap:8pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;padding:8pt 0 4pt;font-size:10pt}
+.firsts i{width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;background:#fff;align-self:center}
+.firsts span.d{font:600 7pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--sage);text-align:right}
+.ruleset>div{display:grid;grid-template-columns:24pt 1fr;gap:8pt;padding:8pt 0;border-bottom:0.6pt solid var(--line)}
+.ruleset .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.ruleset h3{margin:0 0 3pt;font-size:12.5pt}
+.ruleset p{margin:0;font-size:10pt;line-height:1.45}
+html.bw .two>div,html.bw .fn,html.bw .sz>div,html.bw .sk60 .bx{background:#fff}
+html.bw .look,html.bw .gl>div{background:#fff;border:0.8pt solid #999}
+</style><style>
+.cover.photo .cphoto{background-position:center 30%}
+.rw{display:grid;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;padding-bottom:4pt;font-size:9pt}
+.rw.h{border-bottom:1.5pt solid var(--forest);height:auto !important;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--forest)}
+.rw .n{font:600 11pt/1 var(--serif);color:var(--clay)}
+.rw i{display:block;height:16pt;border-left:0.6pt dashed #DCD5C7}
+.fx{display:flex;align-items:flex-end;gap:6pt;height:26pt;border-bottom:0.8pt solid #CFC7B6;font:600 7.6pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest);padding-bottom:3pt}
+.fx .u{margin-left:auto;font-weight:500;color:#8B8577;letter-spacing:.03em;text-transform:none;font-size:8.5pt}
+.fx .u b{display:inline-block;width:0.5in}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 22pt}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 16pt}
+.card{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:10pt 13pt}
+.card h3{margin:0 0 4pt;font-size:13pt}
+.card p{margin:0 0 4pt;font-size:9.6pt;line-height:1.42}
+.ck{list-style:none;padding:0;margin:2pt 0 0;font-size:9.6pt}
+.ck li{display:grid;grid-template-columns:14pt 1fr;gap:5pt;padding:4.4pt 0;border-bottom:0.6pt solid var(--line);line-height:1.32}
+.ck li::before{content:"";width:9.5pt;height:9.5pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;margin-top:1pt}
+.ckh{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin:10pt 0 2pt}
+.ann{background:#fff;border:1.4pt solid var(--forest);border-radius:10pt;padding:12pt 16pt}
+.ann .tt{font:600 18pt/1.1 var(--serif);color:var(--forest);border-bottom:0.8pt solid #CFC7B6;height:34pt;display:flex;align-items:flex-end;padding-bottom:4pt;margin-bottom:2pt}
+.ann .tt span{font:700 7pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--sage);margin-left:auto}
+.diff{display:flex;flex-wrap:wrap;gap:4pt 12pt;font-size:9pt;margin:6pt 0 2pt}
+.diff span::before{content:"";display:inline-block;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-right:4pt;vertical-align:-1pt;background:#fff}
+.script{border-left:3pt solid var(--forest);padding:2pt 0 2pt 12pt;margin:0 0 9pt}
+.script h3{margin:0 0 2pt;font-size:12pt}
+.script p{margin:0;font-size:9.9pt;line-height:1.45}
+.script p.say{font-style:italic;color:#4A4A46}
+.cut{border:1.3pt dashed #9C9483;border-radius:10pt;padding:12pt 15pt;position:relative;background:#fff}
+.cut::before{content:"cut here";position:absolute;top:-6pt;right:16pt;background:var(--paper);padding:0 5pt;font:700 6.5pt/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#9C9483}
+.cut h3{margin:0 0 5pt;font-size:13.5pt}
+.cut ul{margin:0;padding-left:13pt;font-size:9.4pt;line-height:1.42}
+.cut li{margin-bottom:2pt}
+.mon{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:8pt 11pt;display:flex;flex-direction:column}
+.mon h3{margin:0;font-size:13pt;border-bottom:1.3pt solid var(--forest);padding-bottom:3pt}
+.mon .l{flex:1;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 21pt,#DCD5C7 21pt,#DCD5C7 21.8pt)}
+.mg{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:10pt 12pt;height:8.3in}
+.th{display:grid;grid-template-columns:1fr 1fr;gap:6pt 16pt}
+.th>div{display:grid;grid-template-columns:20pt 1fr;gap:6pt;padding:6.5pt 0;border-bottom:0.6pt solid var(--line)}
+.th .n{font:600 13pt/1 var(--serif);color:var(--clay)}
+.th h3{margin:0 0 2pt;font-size:11.2pt}
+.th p{margin:0;font-size:8.9pt;line-height:1.36;color:#4F4F4B}
+.em{display:grid;grid-template-columns:26pt 1fr;gap:8pt;padding:7pt 0;border-bottom:0.6pt solid var(--line)}
+.em .n{font:600 17pt/1 var(--serif);color:var(--clay)}
+.em h3{margin:0 0 2pt;font-size:12pt}
+.em p{margin:0;font-size:9.7pt;line-height:1.42}
+.tel{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;margin-top:6pt}
+.tel>div{background:var(--soft);border-radius:8pt;padding:8pt 10pt;height:0.62in;font:700 6.8pt/1.25 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.hc{display:grid;grid-template-columns:0.75in 1.6fr 0.55in 0.55in 0.6in 1.6fr;gap:0 8pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:27pt;padding-bottom:4pt;font-size:9pt}
+html.bw .card,html.bw .ann,html.bw .cut,html.bw .mon{background:#fff}
+html.bw .tel>div{background:#fff;border:0.8pt solid #999}
+html.bw .mon .l{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 21pt,#999 21pt,#999 21.8pt)}
+</style><style>
+.cover.photo .cphoto{background-position:center 8%}
+.cover.photo .cshade{background:linear-gradient(180deg,rgba(20,38,30,.55) 0%,rgba(20,38,30,0) 16%,rgba(20,38,30,0) 46%,rgba(20,38,30,.84) 72%,rgba(20,38,30,.97) 100%)}
+.wf{width:100%;border-collapse:collapse;font-size:8.9pt;margin:0}
+.wf td{padding:3.3pt 5pt;border-bottom:0.6pt solid var(--line);vertical-align:middle;line-height:1.22}
+.wf th{padding:4pt 5pt;font-size:6.9pt}
+.wf tr.rg td{border-bottom:1.3pt solid var(--forest);padding:8pt 5pt 3pt;font:700 7.4pt/1 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--clay)}
+.wf td.n{font:600 10.5pt/1 var(--serif);color:var(--clay);width:20pt}
+.wf td.k{width:14pt}.wf td.k i{display:block;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff}
+.wf td.nm b{display:block;font-weight:600;color:var(--forest);font-size:9.4pt}
+.wf td.nm span{color:#6B6B66;font-size:8pt}
+.wf td.st{width:30pt;font:700 7.6pt/1 var(--sans);letter-spacing:.06em;color:var(--sage)}
+.wf td.ht{width:86pt;white-space:nowrap;font-size:8.6pt}
+.wf td.dt{width:70pt}.wf td.dt s{display:block;border-bottom:0.8pt solid #BDB5A4;height:11pt;text-decoration:none}
+.badges{display:grid;grid-template-columns:repeat(4,1fr);gap:16pt 14pt;margin-top:10pt}
+.badges>div{text-align:center}
+.badges svg{width:1.45in;height:1.45in;display:block;margin:0 auto 5pt}
+.badges h3{margin:0;font-size:11.5pt}
+.badges p{margin:2pt 0 0;font:700 6.8pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.flow{display:flex;gap:0;margin-top:4pt;border:1pt solid #CFC7B6;border-radius:6pt;overflow:hidden;background:#fff}
+.flow span{flex:1;text-align:center;padding:6pt 0;font:700 7pt/1 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--forest);border-left:0.6pt solid #CFC7B6}
+.flow span:first-child{border-left:0}
+.flow span::before{content:"";display:block;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:50%;margin:0 auto 4pt;background:#fff}
+.stars{display:flex;gap:5pt;align-items:center}
+.stars svg{width:15pt;height:15pt}
+.pbox{border:1.1pt dashed #B9B1A0;border-radius:8pt;background:#fff;position:relative}
+.pbox span{position:absolute;left:10pt;top:8pt;font:700 7pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#A39C8D}
+.lgtop{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2pt solid var(--forest);padding-bottom:6pt;margin-bottom:4pt}
+.lgtop .nm{flex:1;font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--forest);height:40pt;display:flex;align-items:flex-start}
+.lgtop .no{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--sage);text-align:right}
+.lgtop .no b{display:block;font:600 26pt/1 var(--serif);color:var(--clay);letter-spacing:0;margin-top:4pt}
+.own{display:grid;grid-template-columns:20pt 2.1in 1.3in 0.75in 1fr;gap:0 9pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:44pt;padding-bottom:4pt;font-size:9pt}
+.own.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.own .n{font:600 12pt/1 var(--serif);color:var(--clay)}
+.c50{display:grid;grid-template-columns:repeat(10,1fr);gap:6pt;margin-top:6pt}
+.c50 div{height:0.46in;width:0.46in;justify-self:center;border:1pt solid #CFC7B6;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font:600 9pt/1 var(--serif);color:#A39C8D}
+.c50 div.ms{border:1.6pt solid var(--clay);color:var(--clay)}
+.rg8{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;margin-top:6pt}
+.rg8 div{border:1pt solid #CFC7B6;border-radius:6pt;background:#fff;padding:7pt 8pt;font:700 7pt/1.25 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest);display:flex;gap:6pt;align-items:center}
+.rg8 div i{flex:none;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt}
+.src{display:grid;grid-template-columns:1fr 1fr;gap:4pt 18pt;margin-top:8pt}
+.src>div{border-bottom:1pt solid #4A5C4C;padding:5pt 0 6pt}
+.src h3{color:var(--stone);margin:0 0 2pt;font-size:11.5pt}
+.src p{margin:0;font-size:8.8pt;line-height:1.36}
+.src .u{font:600 8.2pt/1.3 var(--sans);color:#E9C9B6;margin-top:2pt}
+html.bw .src>div{border-color:#999}html.bw .src h3{color:#222}html.bw .src .u{color:#222}
+html.bw .pbox,html.bw .flow,html.bw .rg8 div,html.bw .c50 div{background:#fff}
+</style></head><body><section class="page cover photo fill"><div class="cphoto"></div><div class="cshade"></div><div class="brand" style="position:relative">HikeSupply Co.</div>
+<div class="art bwart"><svg width="440" height="300" viewBox="0 0 440 300" fill="none" stroke="#2C3B2E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M10 290 L10 120 L120 40 L200 40 L200 150"/><path d="M430 290 L430 110 L330 50 L250 50 L250 150"/>
+<path d="M200 40 C205 120 205 200 210 260 M215 42 C218 120 220 200 222 262 M230 44 C232 120 234 200 236 262 M245 48 C246 120 246 200 248 260"/>
+<path d="M150 270 C180 255 200 262 225 256 S280 262 310 270"/><path d="M120 290 C170 280 200 286 225 282 S300 286 340 292" stroke-dasharray="2 9"/></svg></div>
+<div style="position:relative"><h1>Waterfall Chaser&rsquo;s Logbook</h1><p class="sub" style="max-width:6.2in">A bucket list of 50 waterfalls you reach on foot in the US and Canada, with a visit log for each trip, the water safety rules rangers repeat, and tips for catching the falls at their best.</p>
+<div class="meta" style="margin-top:22pt"><span>30 printable pages</span><span>Feet and metres</span><span>US and Canada</span></div></div></section><section class="page fill"><div class="kicker">Start here</div><h2>How to use this logbook</h2>
+<p class="lead">Some hikers collect summits. You collect falls. This book holds the list, the plan and the memories: tick a waterfall, log the day, colour in a region.</p>
+<div class="steps2">
+<div><div class="n">1</div><div><h3>Read the safety page first</h3><p>Water and wet rock cause most waterfall accidents. Page 3 sums up what park rangers keep repeating.</p></div></div>
+<div><div class="n">2</div><div><h3>Pick your falls</h3><p>The bucket list (pages 6 to 8) has 50 falls in eight regions. Page 4 tells you when the water runs best.</p></div></div>
+<div><div class="n">3</div><div><h3>Log each visit</h3><p>Use one log page (10 to 27) per trip: trail, distance, flow, who came, a sketch or a printed photo.</p></div></div>
+<div><div class="n">4</div><div><h3>Keep score</h3><p>Colour in a region badge (page 9) when you finish a region, add local falls on page 28 and count it all up on page 29.</p></div></div></div>
+<div class="box" style="margin-top:12pt"><h3 style="margin-top:0">How the 50 were chosen</h3><p style="margin:0">Each waterfall can be reached on foot, by a trail or a short walk from the parking area, and is on land open to the public. A few need a permit, a reservation or an entry fee (noted on the list). Heights are the approximate figures usually given by the park or land manager; where the falls has several drops or no single published figure, we say so. Trails, access and fees change, so check the official page before every trip.</p></div>
+<div class="box" style="margin-top:0"><h3 style="margin-top:0">Print tips</h3><p style="margin:0">Print on US Letter or A4 at 100% (or &ldquo;fit to page&rdquo;). The printer-friendly files use much less ink. Print extra log pages for as many trips as you like. A photo printed at 4 &times; 6 in (10 &times; 15 cm) fits the photo box.</p></div>
+<div class="g2" style="margin-top:6pt"><div class="fx">This logbook belongs to</div><div class="fx">Started on</div></div>
+<div class="lab" style="margin-top:12pt">The falls I want to see most, and why</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>2</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Safety</div><h2>Waterfall safety</h2></div><div class="r">What park rangers<br>keep repeating</div></div>
+<p style="font-size:10.3pt;margin:0 0 4pt">Every year people are hurt or killed at waterfalls, mostly after slipping on wet rock or entering the water above a drop. These rules come from the water safety advice of the National Park Service and the USDA Forest Service.</p>
+<div class="th"><div><div class="n">1</div><div><h3>Stay behind barriers and on the trail</h3><p>Railings and fences mark where the ground ends or the rock is unsafe. Edges at the top of falls can be undercut or slippery, and the view is not better a step further.</p></div></div><div><div class="n">2</div><div><h3>Treat wet rock as ice</h3><p>Rock near falls is wet from spray and often covered in moss or algae that is slick even when it looks dry. Most falls happen on rock near the water, not in it.</p></div></div><div><div class="n">3</div><div><h3>Never climb on a waterfall</h3><p>Do not climb the falls or the rocks beside them, and never walk or wade in the stream above the drop. One slip there can carry you over the edge.</p></div></div><div><div class="n">4</div><div><h3>Respect the current</h3><p>Fast water is stronger than it looks, and water near falls is often very cold, even in summer. Cold water can take your breath away and weaken you within minutes. Do not swim where it is not allowed.</p></div></div><div><div class="n">5</div><div><h3>Watch spring and storm flows</h3><p>Snowmelt and heavy rain raise the water fast. Do not cross a swollen stream; wait or turn back. In narrow canyons, a storm miles away can bring a flash flood, so check the forecast.</p></div></div><div><div class="n">6</div><div><h3>Keep kids and dogs close</h3><p>Hold small hands near the edge and keep dogs on a leash where allowed. Children and dogs move fast on slippery ground.</p></div></div><div><div class="n">7</div><div><h3>Winter means ice</h3><p>Spray freezes on trails, steps and railings. Wear traction devices (spikes) if the trail is icy, and stay away from ice formations, which can break.</p></div></div><div><div class="n">8</div><div><h3>Plan it like any hike</h3><p>Water, layers, a light, a map and a turnaround time. Tell someone where you are going. Many popular falls trails are steep on the way back up.</p></div></div></div>
+<div class="warn" style="margin-top:10pt"><b>No photo is worth it.</b> Follow every posted sign and closure at the falls you visit, and check the park&rsquo;s own safety page before you go. In an emergency, call 911 (US and Canada).</div>
+<div class="lab" style="margin-top:6pt">Safety notes for my next falls (posted rules, closures, ranger tips)</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>3</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Timing</div><h2>When the water runs best</h2></div><div class="r">Check flow before<br>you drive</div></div>
+<p class="lead">The same waterfall can be a roaring wall of water in May and a damp streak on the rock in September. Timing is half of waterfall chasing.</p>
+<div class="sea">
+<div><div class="who">Spring and early summer</div><h3>Snowmelt: the big show</h3><ul><li>Falls fed by mountain snow usually run strongest from late spring into early summer.</li><li>In Yosemite, many falls peak around May and June, and some, like Yosemite Falls, can be dry by late summer.</li><li>Trails can still hold snow or be closed. Spray makes them wet and slippery.</li></ul></div>
+<div><div class="who">Summer</div><h3>Warm trails, lower water</h3><ul><li>Rain-fed falls in the East and Midwest change with recent rain: go a day or two after a good rain.</li><li>In the Southwest, the summer monsoon (roughly July to September) brings storms and flash flood risk in canyons.</li></ul></div>
+<div><div class="who">Fall</div><h3>Low water, bright leaves</h3><ul><li>Many falls are at their lowest, but autumn colour makes for great photos in the Appalachians, the Northeast and the Great Lakes.</li><li>Shorter days: start early and carry a headlamp.</li></ul></div>
+<div><div class="who">Winter</div><h3>Frozen falls</h3><ul><li>Some falls freeze into ice columns, a sight of their own.</li><li>Expect icy trails, closed roads and short days. Bring spikes and warm layers, and stay off the ice.</li></ul></div></div>
+<div class="box" style="margin-top:10pt"><h3 style="margin-top:0">How to check current conditions</h3><p style="margin:0">Look at the park or forest&rsquo;s official website for trail conditions, closures and alerts. Many parks post current conditions or webcams. The US Geological Survey publishes real-time streamflow for many rivers at waterdata.usgs.gov, and the weather forecast for the trail (weather.gov, weather.gc.ca) tells you about recent rain and coming storms.</p></div>
+<div class="lab" style="margin-top:6pt">My notes on seasons and flow</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>4</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Photos</div><h2>Better waterfall photos with any phone</h2></div><div class="r">No special camera<br>needed</div></div>
+<div class="lnt"><div><div class="n">1</div><div><h3>Go early or late</h3><p>Soft morning or evening light is kinder than midday sun, and trails are quieter. Overcast days are great for falls: no harsh shadows.</p></div></div><div><div class="n">2</div><div><h3>Keep the lens dry</h3><p>Spray fogs the lens fast. Wipe it with a soft cloth before each shot and keep the phone in a pocket or zip bag between shots.</p></div></div><div><div class="n">3</div><div><h3>Show the scale</h3><p>A person on the trail, a bridge or a tree in the frame shows how big the falls really are, from a safe spot.</p></div></div><div><div class="n">4</div><div><h3>Try silky water</h3><p>Many phones have a long-exposure or &ldquo;live photo&rdquo; mode that turns moving water smooth. Rest the phone on a rock or rail to keep it still.</p></div></div><div><div class="n">5</div><div><h3>Look for the rainbow</h3><p>With the sun behind you, mist often makes a rainbow in the morning or afternoon. Note the time on your log page for next time.</p></div></div><div><div class="n">6</div><div><h3>Take the photo from the path</h3><p>Never step over a railing or onto wet rock for a better angle. A zoomed photo from the trail is a good photo.</p></div></div></div>
+<div class="box forest" style="margin-top:12pt"><h3>Drones</h3><p style="margin:0">Launching or flying a drone is not allowed in US national parks, and in Canada&rsquo;s national parks it needs special permission. State, provincial and local parks have their own rules: check before you fly anywhere.</p></div>
+<div class="lab" style="margin-top:8pt">Shots I want to get</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>5</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Bucket list</div><h2>50 waterfalls: the West Coast</h2></div><div class="r">Tick it, date it</div></div>
+<table class="wf"><tr><th></th><th>#</th><th>Waterfall and where</th><th>State</th><th>Height (approx.)</th><th>Date seen</th></tr><tr class="rg"><td colspan="6">Pacific Northwest</td></tr><tr><td class="k"><i></i></td><td class="n">1</td><td class="nm"><b>Multnomah Falls</b><span>Columbia River Gorge National Scenic Area</span></td><td class="st">OR</td><td class="ht">620 ft / 189 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">2</td><td class="nm"><b>South Falls</b><span>Silver Falls State Park</span></td><td class="st">OR</td><td class="ht">177 ft / 54 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">3</td><td class="nm"><b>Snoqualmie Falls</b><span>Snoqualmie Falls Park</span></td><td class="st">WA</td><td class="ht">268 ft / 82 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">4</td><td class="nm"><b>Palouse Falls</b><span>Palouse Falls State Park</span></td><td class="st">WA</td><td class="ht">198 ft / 60 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">5</td><td class="nm"><b>Marymere Falls</b><span>Olympic National Park</span></td><td class="st">WA</td><td class="ht">90 ft / 27 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">6</td><td class="nm"><b>Comet Falls</b><span>Mount Rainier National Park</span></td><td class="st">WA</td><td class="ht">320 ft / 98 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">7</td><td class="nm"><b>Shoshone Falls</b><span>Shoshone Falls Park, Twin Falls</span></td><td class="st">ID</td><td class="ht">212 ft / 65 m</td><td class="dt"><s></s></td></tr><tr class="rg"><td colspan="6">California</td></tr><tr><td class="k"><i></i></td><td class="n">8</td><td class="nm"><b>Yosemite Falls</b><span>Yosemite National Park</span></td><td class="st">CA</td><td class="ht">2,425 ft / 739 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">9</td><td class="nm"><b>Vernal Fall</b><span>Yosemite National Park</span></td><td class="st">CA</td><td class="ht">317 ft / 97 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">10</td><td class="nm"><b>Nevada Fall</b><span>Yosemite National Park</span></td><td class="st">CA</td><td class="ht">594 ft / 181 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">11</td><td class="nm"><b>Bridalveil Fall</b><span>Yosemite National Park</span></td><td class="st">CA</td><td class="ht">620 ft / 189 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">12</td><td class="nm"><b>Burney Falls</b><span>McArthur-Burney Falls Memorial State Park</span></td><td class="st">CA</td><td class="ht">129 ft / 39 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">13</td><td class="nm"><b>McWay Falls</b><span>Julia Pfeiffer Burns State Park</span></td><td class="st">CA</td><td class="ht">80 ft / 24 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">14</td><td class="nm"><b>Rainbow Falls</b><span>Devils Postpile National Monument</span></td><td class="st">CA</td><td class="ht">101 ft / 31 m</td><td class="dt"><s></s></td></tr></table>
+<p class="small" style="margin-top:8pt">Heights are approximate figures from the park or land manager and may be given for the main drop or for all tiers. &ldquo;Varies / see park&rdquo; means a series of cascades or no single figure. Permits, reservations, fees and trail access change: check the official page before you go. Havasu Falls lies on the Havasupai Reservation and can only be visited with a reservation from the Havasupai Tribe.</p>
+<div class="lab">Falls I want to add to my list</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>6</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Bucket list</div><h2>50 waterfalls: Rockies to Great Lakes</h2></div><div class="r">Tick it, date it</div></div>
+<table class="wf"><tr><th></th><th>#</th><th>Waterfall and where</th><th>State</th><th>Height (approx.)</th><th>Date seen</th></tr><tr class="rg"><td colspan="6">Rockies</td></tr><tr><td class="k"><i></i></td><td class="n">15</td><td class="nm"><b>Lower Falls of the Yellowstone</b><span>Yellowstone National Park</span></td><td class="st">WY</td><td class="ht">308 ft / 94 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">16</td><td class="nm"><b>Upper Falls of the Yellowstone</b><span>Yellowstone National Park</span></td><td class="st">WY</td><td class="ht">109 ft / 33 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">17</td><td class="nm"><b>Hidden Falls</b><span>Grand Teton National Park</span></td><td class="st">WY</td><td class="ht">100 ft / 30 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">18</td><td class="nm"><b>Alberta Falls</b><span>Rocky Mountain National Park</span></td><td class="st">CO</td><td class="ht">30 ft / 9 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">19</td><td class="nm"><b>Bridal Veil Falls</b><span>Telluride, Uncompahgre National Forest</span></td><td class="st">CO</td><td class="ht">365 ft / 111 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">20</td><td class="nm"><b>St. Mary Falls</b><span>Glacier National Park</span></td><td class="st">MT</td><td class="ht"><span style="color:#A39C8D">varies / see park</span></td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">21</td><td class="nm"><b>Running Eagle Falls</b><span>Glacier National Park</span></td><td class="st">MT</td><td class="ht"><span style="color:#A39C8D">varies / see park</span></td><td class="dt"><s></s></td></tr><tr class="rg"><td colspan="6">Southwest</td></tr><tr><td class="k"><i></i></td><td class="n">22</td><td class="nm"><b>Lower Calf Creek Falls</b><span>Grand Staircase-Escalante National Monument</span></td><td class="st">UT</td><td class="ht">126 ft / 38 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">23</td><td class="nm"><b>Emerald Pools</b><span>Zion National Park</span></td><td class="st">UT</td><td class="ht"><span style="color:#A39C8D">varies / see park</span></td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">24</td><td class="nm"><b>Havasu Falls</b><span>Havasupai Reservation (tribal permit)</span></td><td class="st">AZ</td><td class="ht"><span style="color:#A39C8D">varies / see park</span></td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">25</td><td class="nm"><b>Fossil Creek Waterfall</b><span>Coconino National Forest (permit in season)</span></td><td class="st">AZ</td><td class="ht"><span style="color:#A39C8D">varies / see park</span></td><td class="dt"><s></s></td></tr><tr class="rg"><td colspan="6">Midwest and Great Lakes</td></tr><tr><td class="k"><i></i></td><td class="n">26</td><td class="nm"><b>Upper Tahquamenon Falls</b><span>Tahquamenon Falls State Park</span></td><td class="st">MI</td><td class="ht">50 ft / 15 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">27</td><td class="nm"><b>Munising Falls</b><span>Pictured Rocks National Lakeshore</span></td><td class="st">MI</td><td class="ht">50 ft / 15 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">28</td><td class="nm"><b>Minnehaha Falls</b><span>Minnehaha Regional Park, Minneapolis</span></td><td class="st">MN</td><td class="ht">53 ft / 16 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">29</td><td class="nm"><b>High Falls of the Pigeon River</b><span>Grand Portage State Park</span></td><td class="st">MN</td><td class="ht">120 ft / 37 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">30</td><td class="nm"><b>Brandywine Falls</b><span>Cuyahoga Valley National Park</span></td><td class="st">OH</td><td class="ht">60 ft / 18 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">31</td><td class="nm"><b>Cedar Falls</b><span>Hocking Hills State Park</span></td><td class="st">OH</td><td class="ht"><span style="color:#A39C8D">varies / see park</span></td><td class="dt"><s></s></td></tr></table><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>7</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Bucket list</div><h2>50 waterfalls: East and Canada</h2></div><div class="r">Tick it, date it</div></div>
+<table class="wf"><tr><th></th><th>#</th><th>Waterfall and where</th><th>State</th><th>Height (approx.)</th><th>Date seen</th></tr><tr class="rg"><td colspan="6">Southeast and Appalachia</td></tr><tr><td class="k"><i></i></td><td class="n">32</td><td class="nm"><b>Laurel Falls</b><span>Great Smoky Mountains National Park</span></td><td class="st">TN</td><td class="ht">80 ft / 24 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">33</td><td class="nm"><b>Grotto Falls</b><span>Great Smoky Mountains National Park</span></td><td class="st">TN</td><td class="ht">25 ft / 8 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">34</td><td class="nm"><b>Rainbow Falls</b><span>Great Smoky Mountains National Park</span></td><td class="st">TN</td><td class="ht">80 ft / 24 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">35</td><td class="nm"><b>Ramsey Cascades</b><span>Great Smoky Mountains National Park</span></td><td class="st">TN</td><td class="ht">100 ft / 30 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">36</td><td class="nm"><b>Fall Creek Falls</b><span>Fall Creek Falls State Park</span></td><td class="st">TN</td><td class="ht">256 ft / 78 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">37</td><td class="nm"><b>Amicalola Falls</b><span>Amicalola Falls State Park</span></td><td class="st">GA</td><td class="ht">729 ft / 222 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">38</td><td class="nm"><b>Looking Glass Falls</b><span>Pisgah National Forest</span></td><td class="st">NC</td><td class="ht">60 ft / 18 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">39</td><td class="nm"><b>Cumberland Falls</b><span>Cumberland Falls State Resort Park</span></td><td class="st">KY</td><td class="ht">68 ft / 21 m</td><td class="dt"><s></s></td></tr><tr class="rg"><td colspan="6">Northeast</td></tr><tr><td class="k"><i></i></td><td class="n">40</td><td class="nm"><b>American Falls (Niagara)</b><span>Niagara Falls State Park</span></td><td class="st">NY</td><td class="ht"><span style="color:#A39C8D">varies / see park</span></td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">41</td><td class="nm"><b>Taughannock Falls</b><span>Taughannock Falls State Park</span></td><td class="st">NY</td><td class="ht">215 ft / 66 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">42</td><td class="nm"><b>Kaaterskill Falls</b><span>Catskill Park (both tiers)</span></td><td class="st">NY</td><td class="ht">260 ft / 79 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">43</td><td class="nm"><b>Ganoga Falls</b><span>Ricketts Glen State Park</span></td><td class="st">PA</td><td class="ht">94 ft / 29 m</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">44</td><td class="nm"><b>Arethusa Falls</b><span>White Mountain National Forest</span></td><td class="st">NH</td><td class="ht"><span style="color:#A39C8D">varies / see park</span></td><td class="dt"><s></s></td></tr><tr class="rg"><td colspan="6">Canada</td></tr><tr><td class="k"><i></i></td><td class="n">45</td><td class="nm"><b>Takakkaw Falls</b><span>Yoho National Park</span></td><td class="st">BC</td><td class="ht">373 m / 1,224 ft</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">46</td><td class="nm"><b>Helmcken Falls</b><span>Wells Gray Provincial Park</span></td><td class="st">BC</td><td class="ht">141 m / 463 ft</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">47</td><td class="nm"><b>Athabasca Falls</b><span>Jasper National Park</span></td><td class="st">AB</td><td class="ht">23 m / 75 ft</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">48</td><td class="nm"><b>Johnston Canyon Upper Falls</b><span>Banff National Park</span></td><td class="st">AB</td><td class="ht">30 m / 98 ft</td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">49</td><td class="nm"><b>Horseshoe Falls (Niagara)</b><span>Niagara Parks</span></td><td class="st">ON</td><td class="ht"><span style="color:#A39C8D">varies / see park</span></td><td class="dt"><s></s></td></tr><tr><td class="k"><i></i></td><td class="n">50</td><td class="nm"><b>Montmorency Falls</b><span>Parc de la Chute-Montmorency</span></td><td class="st">QC</td><td class="ht">83 m / 272 ft</td><td class="dt"><s></s></td></tr></table>
+<div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>8</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Regions</div><h2>Region badges</h2></div><div class="r">Colour one in when<br>a region is done</div></div>
+<p style="font-size:10.3pt;margin:0">Finished every falls in a region? Colour in its badge and write the date. Use any colours you like: blue for the water, green for the trees, your favourite for the sky.</p>
+<div class="badges"><div><svg viewBox="0 0 120 120" fill="none" stroke="#2C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="49" stroke-dasharray="2 5"/>
+<circle cx="86" cy="30" r="6"/>
+<path d="M22 44 C34 40 44 46 52 44 L52 92"/><path d="M98 46 C88 42 78 47 70 44 L70 92"/>
+<path d="M52 44 C56 38 66 38 70 44"/>
+<path d="M55 47 L55 84 M61 46 L61 86 M67 47 L67 84"/>
+<path d="M40 92 C48 86 54 88 61 86 S74 88 82 92"/><path d="M34 100 C46 96 54 98 61 97 S78 98 88 101"/>
+<path d="M50 84 C47 80 47 77 49 75 M72 84 C75 80 75 77 73 75"/>
+<path d="M32 42 L32 34 M27 36 L32 22 L37 36Z"/></svg><h3>Pacific Northwest</h3><p>7 falls &middot; done on ________</p></div><div><svg viewBox="0 0 120 120" fill="none" stroke="#2C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="49" stroke-dasharray="2 5"/>
+<circle cx="86" cy="30" r="6"/>
+<path d="M22 44 C34 40 44 46 52 44 L52 92"/><path d="M98 46 C88 42 78 47 70 44 L70 92"/>
+<path d="M52 44 C56 38 66 38 70 44"/>
+<path d="M55 47 L55 84 M61 46 L61 86 M67 47 L67 84"/>
+<path d="M40 92 C48 86 54 88 61 86 S74 88 82 92"/><path d="M34 100 C46 96 54 98 61 97 S78 98 88 101"/>
+<path d="M50 84 C47 80 47 77 49 75 M72 84 C75 80 75 77 73 75"/>
+<path d="M32 42 L32 34 M27 36 L32 22 L37 36Z"/></svg><h3>California</h3><p>7 falls &middot; done on ________</p></div><div><svg viewBox="0 0 120 120" fill="none" stroke="#2C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="49" stroke-dasharray="2 5"/>
+<circle cx="86" cy="30" r="6"/>
+<path d="M22 44 C34 40 44 46 52 44 L52 92"/><path d="M98 46 C88 42 78 47 70 44 L70 92"/>
+<path d="M52 44 C56 38 66 38 70 44"/>
+<path d="M55 47 L55 84 M61 46 L61 86 M67 47 L67 84"/>
+<path d="M40 92 C48 86 54 88 61 86 S74 88 82 92"/><path d="M34 100 C46 96 54 98 61 97 S78 98 88 101"/>
+<path d="M50 84 C47 80 47 77 49 75 M72 84 C75 80 75 77 73 75"/>
+<path d="M32 42 L32 34 M27 36 L32 22 L37 36Z"/></svg><h3>Rockies</h3><p>7 falls &middot; done on ________</p></div><div><svg viewBox="0 0 120 120" fill="none" stroke="#2C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="49" stroke-dasharray="2 5"/>
+<circle cx="86" cy="30" r="6"/>
+<path d="M22 44 C34 40 44 46 52 44 L52 92"/><path d="M98 46 C88 42 78 47 70 44 L70 92"/>
+<path d="M52 44 C56 38 66 38 70 44"/>
+<path d="M55 47 L55 84 M61 46 L61 86 M67 47 L67 84"/>
+<path d="M40 92 C48 86 54 88 61 86 S74 88 82 92"/><path d="M34 100 C46 96 54 98 61 97 S78 98 88 101"/>
+<path d="M50 84 C47 80 47 77 49 75 M72 84 C75 80 75 77 73 75"/>
+<path d="M32 42 L32 34 M27 36 L32 22 L37 36Z"/></svg><h3>Southwest</h3><p>4 falls &middot; done on ________</p></div><div><svg viewBox="0 0 120 120" fill="none" stroke="#2C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="49" stroke-dasharray="2 5"/>
+<circle cx="86" cy="30" r="6"/>
+<path d="M22 44 C34 40 44 46 52 44 L52 92"/><path d="M98 46 C88 42 78 47 70 44 L70 92"/>
+<path d="M52 44 C56 38 66 38 70 44"/>
+<path d="M55 47 L55 84 M61 46 L61 86 M67 47 L67 84"/>
+<path d="M40 92 C48 86 54 88 61 86 S74 88 82 92"/><path d="M34 100 C46 96 54 98 61 97 S78 98 88 101"/>
+<path d="M50 84 C47 80 47 77 49 75 M72 84 C75 80 75 77 73 75"/>
+<path d="M32 42 L32 34 M27 36 L32 22 L37 36Z"/></svg><h3>Midwest and Great Lakes</h3><p>6 falls &middot; done on ________</p></div><div><svg viewBox="0 0 120 120" fill="none" stroke="#2C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="49" stroke-dasharray="2 5"/>
+<circle cx="86" cy="30" r="6"/>
+<path d="M22 44 C34 40 44 46 52 44 L52 92"/><path d="M98 46 C88 42 78 47 70 44 L70 92"/>
+<path d="M52 44 C56 38 66 38 70 44"/>
+<path d="M55 47 L55 84 M61 46 L61 86 M67 47 L67 84"/>
+<path d="M40 92 C48 86 54 88 61 86 S74 88 82 92"/><path d="M34 100 C46 96 54 98 61 97 S78 98 88 101"/>
+<path d="M50 84 C47 80 47 77 49 75 M72 84 C75 80 75 77 73 75"/>
+<path d="M32 42 L32 34 M27 36 L32 22 L37 36Z"/></svg><h3>Southeast and Appalachia</h3><p>8 falls &middot; done on ________</p></div><div><svg viewBox="0 0 120 120" fill="none" stroke="#2C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="49" stroke-dasharray="2 5"/>
+<circle cx="86" cy="30" r="6"/>
+<path d="M22 44 C34 40 44 46 52 44 L52 92"/><path d="M98 46 C88 42 78 47 70 44 L70 92"/>
+<path d="M52 44 C56 38 66 38 70 44"/>
+<path d="M55 47 L55 84 M61 46 L61 86 M67 47 L67 84"/>
+<path d="M40 92 C48 86 54 88 61 86 S74 88 82 92"/><path d="M34 100 C46 96 54 98 61 97 S78 98 88 101"/>
+<path d="M50 84 C47 80 47 77 49 75 M72 84 C75 80 75 77 73 75"/>
+<path d="M32 42 L32 34 M27 36 L32 22 L37 36Z"/></svg><h3>Northeast</h3><p>5 falls &middot; done on ________</p></div><div><svg viewBox="0 0 120 120" fill="none" stroke="#2C3B2E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="49" stroke-dasharray="2 5"/>
+<circle cx="86" cy="30" r="6"/>
+<path d="M22 44 C34 40 44 46 52 44 L52 92"/><path d="M98 46 C88 42 78 47 70 44 L70 92"/>
+<path d="M52 44 C56 38 66 38 70 44"/>
+<path d="M55 47 L55 84 M61 46 L61 86 M67 47 L67 84"/>
+<path d="M40 92 C48 86 54 88 61 86 S74 88 82 92"/><path d="M34 100 C46 96 54 98 61 97 S78 98 88 101"/>
+<path d="M50 84 C47 80 47 77 49 75 M72 84 C75 80 75 77 73 75"/>
+<path d="M32 42 L32 34 M27 36 L32 22 L37 36Z"/></svg><h3>Canada</h3><p>6 falls &middot; done on ________</p></div></div>
+<div class="box" style="margin-top:14pt"><h3 style="margin-top:0">Make your own rules</h3><p style="margin:0">Some chasers count a region when they have seen most of its falls, or swap in local falls they love. It is your list: write your rule here and stick to it.</p></div>
+<div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>9</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>01</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>10</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>02</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>11</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>03</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>12</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>04</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>13</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>05</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>14</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>06</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>15</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>07</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>16</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>08</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>17</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>09</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>18</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>10</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>19</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>11</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>20</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>12</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>21</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>13</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>22</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>14</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>23</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>15</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>24</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>16</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>25</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>17</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>26</span></div></section><section class="page fill"><div class="lgtop"><div class="nm">Waterfall</div><div class="no">Visit<b>18</b></div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">List number (or own)</div>
+<div class="fx">Park or forest</div><div class="fx">State or province</div>
+<div class="fx">Trail</div><div class="fx">Start time / back at</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Elevation gain<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Weather</div><div class="fx">Who came</div></div>
+<div class="lab" style="margin-top:12pt">Flow today</div>
+<div class="flow"><span>Dry</span><span>Trickle</span><span>Steady</span><span>Strong</span><span>Roaring</span><span>Frozen</span></div>
+<div class="pbox" style="height:3.05in;margin-top:12pt"><span>Sketch or photo</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10pt"><div class="lab" style="margin:0">My rating</div><div class="stars"><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#2C3B2E" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div><div class="lab" style="margin:0">Would go back in</div><div style="font-size:9pt" class="opts"><span>Spring</span><span>Summer</span><span>Fall</span><span>Winter</span></div></div>
+<div class="lab" style="margin-top:10pt">Notes: the best view, the trail, what to do next time</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>27</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Local falls</div><h2>My own falls</h2></div><div class="r">The ones near home<br>count too</div></div>
+<p style="font-size:10.3pt;margin:0 0 6pt">Small falls close to home are often the ones you visit most. Add them here, and use a log page for the best trips.</p>
+<div class="own h"><span>#</span><span>Waterfall</span><span>Where</span><span>Date</span><span>Notes</span></div><div class="own"><span class="n">1</span><span></span><span></span><span></span><span></span></div><div class="own"><span class="n">2</span><span></span><span></span><span></span><span></span></div><div class="own"><span class="n">3</span><span></span><span></span><span></span><span></span></div><div class="own"><span class="n">4</span><span></span><span></span><span></span><span></span></div><div class="own"><span class="n">5</span><span></span><span></span><span></span><span></span></div><div class="own"><span class="n">6</span><span></span><span></span><span></span><span></span></div><div class="own"><span class="n">7</span><span></span><span></span><span></span><span></span></div><div class="own"><span class="n">8</span><span></span><span></span><span></span><span></span></div><div class="own"><span class="n">9</span><span></span><span></span><span></span><span></span></div><div class="own"><span class="n">10</span><span></span><span></span><span></span><span></span></div>
+<div class="lab" style="margin-top:12pt">Falls friends told me about</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>28</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Totals</div><h2>My waterfall count</h2></div><div class="r">Colour a circle<br>for each falls</div></div>
+<div class="lab">Bucket list falls seen</div><div class="c50"><div class="">1</div><div class="">2</div><div class="">3</div><div class="">4</div><div class="">5</div><div class="">6</div><div class="">7</div><div class="">8</div><div class="">9</div><div class="ms">10</div><div class="">11</div><div class="">12</div><div class="">13</div><div class="">14</div><div class="">15</div><div class="">16</div><div class="">17</div><div class="">18</div><div class="">19</div><div class="ms">20</div><div class="">21</div><div class="">22</div><div class="">23</div><div class="">24</div><div class="">25</div><div class="">26</div><div class="">27</div><div class="">28</div><div class="">29</div><div class="ms">30</div><div class="">31</div><div class="">32</div><div class="">33</div><div class="">34</div><div class="">35</div><div class="">36</div><div class="">37</div><div class="">38</div><div class="">39</div><div class="ms">40</div><div class="">41</div><div class="">42</div><div class="">43</div><div class="">44</div><div class="">45</div><div class="">46</div><div class="">47</div><div class="">48</div><div class="">49</div><div class="ms">50</div></div>
+<div class="lab" style="margin-top:14pt">Regions finished</div><div class="rg8"><div><i></i>Pacific Northwest</div><div><i></i>California</div><div><i></i>Rockies</div><div><i></i>Southwest</div><div><i></i>Midwest and Great Lakes</div><div><i></i>Southeast and Appalachia</div><div><i></i>Northeast</div><div><i></i>Canada</div></div>
+<div class="g2" style="margin-top:12pt"><div class="fx">First falls on the list</div><div class="fx">Date</div>
+<div class="fx">Latest falls</div><div class="fx">Date</div>
+<div class="fx">Tallest I have seen</div><div class="fx">Height<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Own falls added (page 28)</div><div class="fx">Total trail miles / km for falls</div>
+<div class="fx">Favourite falls</div><div class="fx">Why</div>
+<div class="fx">Best flow I ever saw</div><div class="fx">Best hiking buddy</div></div>
+<div class="lab" style="margin-top:12pt">Next on my list</div><div class="notes"></div><div class="folio"><span>Waterfall Chaser&rsquo;s Logbook</span><span>29</span></div></section><section class="page back fill"><div class="brand">HikeSupply Co.</div>
+<div><h2>Official sources</h2><p style="font-size:10pt;margin:6pt 0 0;max-width:6.6in">Check these before every trip for trail conditions, closures, permits and safety advice.</p>
+<div class="src">
+<div><h3>National Park Service</h3><p>Each park&rsquo;s page has conditions, alerts and water safety advice.</p><div class="u">nps.gov</div></div>
+<div><h3>USDA Forest Service</h3><p>National forests, including water safety and local ranger district contacts.</p><div class="u">fs.usda.gov</div></div>
+<div><h3>Parks Canada</h3><p>Trail reports, closures and safety for Canada&rsquo;s national parks.</p><div class="u">parks.canada.ca</div></div>
+<div><h3>State and provincial parks</h3><p>Each state or province runs its own parks, fees and rules.</p><div class="u">Your state or province&rsquo;s parks site</div></div>
+<div><h3>Streamflow</h3><p>Real-time river flow from the US Geological Survey.</p><div class="u">waterdata.usgs.gov</div></div>
+<div><h3>Weather</h3><p>Forecasts and alerts for the trail, not the nearest town.</p><div class="u">weather.gov &middot; weather.gc.ca</div></div></div></div>
+<div><div class="bk">
+<div><h3>Hiking Safety Guide</h3><p>The safety basics for every trail, from planning to bad weather.</p><div class="u">hikesupplyco.com</div></div>
+<div><h3>Park trip planning guides</h3><p>Yosemite, Yellowstone and Grand Teton, Glacier, Banff and Jasper, Acadia and more: many of these falls are in them.</p><div class="u">hikesupplyco.com</div></div></div>
+<p style="margin-top:14pt;font-size:10.5pt">Thank you for buying from a small hiking shop. Happy chasing, and stay behind the railing.</p></div>
+<div><p style="font-size:8.4pt;max-width:6.6in">This logbook gives general information for planning hikes to waterfalls. It is not a guarantee of access, trail condition or safety. Heights are approximate. Follow all posted signs and the rules of each park, check conditions with the land manager, and call 911 in an emergency. For personal use: print as many copies as you like. Cover photo: Marije Kouyzer / Pexels.</p>
+<p style="font-size:10pt;margin:0;font-weight:600;color:#F5F1EA">hikesupplyco.com</p></div></section></body></html>
