@@ -17,25 +17,26 @@
     "Black / Grey / L": "gid://shopify/ProductVariant/67576889016627"
    },
    "lastCheck": {
-    "date": "2026-11-30",
-    "time": "08:30Z",
+    "date": "2026-12-04",
+    "time": "16:55Z",
     "by": "importer",
     "stock": {
-     "Navy Blue / S": 492,
-     "Navy Blue / L": 22,
-     "Green / S": 481,
-     "Brown / S": 479,
+     "Navy Blue / S": 4,
+     "Navy Blue / L": 21,
+     "Green / S": 480,
+     "Brown / S": 478,
      "Green / L": 18,
-     "Black / Grey / S": 470,
-     "Brown / L": 468,
-     "Black / Grey / L": 14
+     "Black / Grey / S": 467,
+     "Brown / L": 464,
+     "Black / Grey / L": 11
     },
     "belowLow": [
+     "Navy Blue / S",
      "Navy Blue / L",
      "Green / L",
      "Black / Grey / L"
     ],
-    "note": "Run fired late (Mon 10:30 Skopje instead of Sun 17:02). DSers supplier stock copied to Shopify (DENY): large sizes Navy 22, Green 18, Black/Grey 14 (up from 10). Still no verified backup; Hunter request still open. Backup search skipped: AliExpress in Chrome is set to ship to Bulgaria, so US delivery cannot be checked."
+    "note": "First sync since Nov 30 (DSers new permissions were accepted by Vasil on Dec 4). Navy Blue S dropped from 492 to 4 at the supplier. Shopify set to supplier stock (DENY). Still no verified backup; backup search not done this run."
    },
    "backups": [],
    "candidates": [
