@@ -1,0 +1,120 @@
+{
+  "code": "pb20261204",
+  "note": "All photo pins (layout full). Manager's requests: Peak Bagger's Logbook twice, a turnaround-time tip (3, Pexels peaks under building clouds) and a gift pin for Hanukkah and Christmas as an instant download (4, Pexels). Market Watch's snowshoe idea: the new snowshoes or microspikes article (1, Pexels icy trail) and the Snowshoeing for Beginners guide on the store with renting and an easy first trail (2, Higgsfield soul_2). How to keep a hiking log article, never pinned (5, Higgsfield, logos on the sleeve and pack painted out). Merino socks for everyday cold: winter commute and evenings at home on real-look photos not pinned in over a week (6, 7), December deal in the text. Trail Dogs: padded dog harness on its own lifestyle photo (8). Etsy: Nature Journal (never pinned) and Utah Mighty 5 Trip Pack (last pinned Nov 17) (9, 10, Pexels). No order-by dates, no gear gift wording. 6 Higgsfield pictures (about 0.7 credit): two snowshoe tries looked like skis or had brand print, and the first log photo showed fake writing, so pin 1 uses a Pexels photo instead.",
+  "pins": [
+    {
+      "id": "pb20261204-1",
+      "layout": "full",
+      "image": "media/pins/src/pb20261204-1.jpg",
+      "title": "Ice or deep snow? Pick your traction.",
+      "sub": "Spikes for ice, snowshoes for powder.",
+      "board": "Hiking Tips & Checklists",
+      "pinTitle": "Snowshoes or microspikes? How to tell which you need for the trail you are hiking this winter",
+      "description": "Thin packed snow and ice call for microspikes. Deep, soft snow where your boots sink in calls for snowshoes. Our guide shows a simple trailhead test, when you might need both, and when it is safer to turn back.",
+      "link": "https://hikesupplyco.com/blogs/trail-journal/snowshoes-or-microspikes?utm_source=pinterest&utm_medium=social&utm_campaign=pb20261204-1",
+      "photo": "pexels-35729534"
+    },
+    {
+      "id": "pb20261204-2",
+      "layout": "full",
+      "image": "media/pins/src/pb20261204-2.jpg",
+      "title": "New to snowshoes? Start flat.",
+      "ai": true,
+      "board": "Hiking Tips & Checklists",
+      "pinTitle": "First snowshoe trip: how to rent snowshoes, what to ask at the shop and how to pick an easy trail",
+      "description": "For your first snowshoe outing, rent before you buy, ask the shop to size them by your total weight with your pack, and pick a short, flat, marked trail with a turnaround time. Our printable Snowshoeing for Beginners guide covers what to wear, how to walk uphill and down, and has a log for 10 outings. Instant PDF, $6.99.",
+      "link": "https://hikesupplyco.com/products/snowshoeing-for-beginners-guide-winter-trail-log?utm_source=pinterest&utm_medium=social&utm_campaign=pb20261204-2"
+    },
+    {
+      "id": "pb20261204-3",
+      "layout": "full",
+      "image": "media/pins/src/pb20261204-3.jpg",
+      "title": "Clouds building? Set a turnaround time.",
+      "sub": "And log every try, summit or not.",
+      "board": "Hiking Tips & Checklists",
+      "pinTitle": "Peak bagging tip: set a turnaround time and log every summit attempt, even the ones you turn back on",
+      "description": "Big peaks reward an early start and a firm turnaround time, because weather can build fast in the afternoon. Write the time down before you leave and turn back when you reach it. The Peak Bagger's Logbook has a log card for every Colorado 14er, NH 4,000-footer and Adirondack High Peak, with a box for summit or turned back. Printable PDF, $6.99.",
+      "link": "https://hikesupplyco.com/products/peak-baggers-logbook?utm_source=pinterest&utm_medium=social&utm_campaign=pb20261204-3",
+      "photo": "pexels-17719275"
+    },
+    {
+      "id": "pb20261204-4",
+      "layout": "full",
+      "image": "media/pins/src/pb20261204-4.jpg",
+      "title": "A gift for the friend who counts summits",
+      "sub": "Instant download, ready tonight.",
+      "board": "Hiking Tips & Checklists",
+      "pinTitle": "Gift for a peak bagger: printable summit logbook for Colorado 14ers, NH 48 and Adirondack 46",
+      "description": "An easy Hanukkah or Christmas gift for the hiker working through a peak list. The Peak Bagger's Logbook has a progress board and a log card for every Colorado 14er, New Hampshire 4,000-footer and Adirondack High Peak, plus a gift page and a finisher certificate. Instant PDF download, $6.99, print at home.",
+      "link": "https://hikesupplyco.com/products/peak-baggers-logbook?utm_source=pinterest&utm_medium=social&utm_campaign=pb20261204-4",
+      "photo": "pexels-34327268"
+    },
+    {
+      "id": "pb20261204-5",
+      "layout": "full",
+      "image": "media/pins/src/pb20261204-5.jpg",
+      "title": "Write it down before you forget",
+      "sub": "Date, trail, weather, one good moment.",
+      "ai": true,
+      "board": "Hiking Tips & Checklists",
+      "pinTitle": "How to keep a hiking log: what to write after every hike, and why it helps you plan the next one",
+      "description": "A few lines after each hike is enough: date, trail, miles, time, weather and one thing you want to remember. Over a season it shows how far you have come and helps you plan better hikes. Our guide shows what to write and how to keep it going.",
+      "link": "https://hikesupplyco.com/blogs/trail-journal/how-to-keep-a-hiking-log?utm_source=pinterest&utm_medium=social&utm_campaign=pb20261204-5"
+    },
+    {
+      "id": "pb20261204-6",
+      "layout": "full",
+      "image": "media/pins/src/pb20261204-6.jpg",
+      "title": "Cold bench, long wait, warm feet",
+      "ai": true,
+      "board": "Hiking Outfits for Men & Women",
+      "pinTitle": "Warm merino wool socks for winter commutes: cushioned crew socks for cold bus stops and snow",
+      "description": "Waiting at a cold bus stop or walking to work in snow? These cushioned crew socks are 80% merino wool with a soft terry inside, warm without getting sweaty. Four colors, two sizes. December deal: buy 2 pairs, get a third free. Free shipping to the US and Canada, 6-13 business days.",
+      "link": "https://hikesupplyco.com/products/merino-wool-hiking-socks?utm_source=pinterest&utm_medium=social&utm_campaign=pb20261204-6"
+    },
+    {
+      "id": "pb20261204-7",
+      "layout": "full",
+      "image": "media/pins/src/pb20261204-7.jpg",
+      "title": "Long winter evenings, warm feet",
+      "ai": true,
+      "board": "Hiking Outfits for Men & Women",
+      "pinTitle": "Merino wool socks for cozy winter evenings at home: warm cushioned crew socks for cold wood floors",
+      "description": "Cold wood floors and long winter evenings call for warm socks. Cushioned merino crew socks, 80% merino wool with a soft terry inside, for home, cabin weekends and everyday cold. December deal: buy 2 pairs, get a third free, until December 31.",
+      "link": "https://hikesupplyco.com/products/merino-wool-hiking-socks?utm_source=pinterest&utm_medium=social&utm_campaign=pb20261204-7"
+    },
+    {
+      "id": "pb20261204-8",
+      "layout": "full",
+      "image": "media/pins/src/pb20261204-8.jpg",
+      "title": "Padded harness for longer trail days",
+      "ai": true,
+      "board": "Hiking Gear Essentials",
+      "pinTitle": "Padded reflective dog harness for hiking: adjustable, with a grab handle and quick-release buckles",
+      "description": "A padded, adjustable dog harness for trail days and daily walks, with reflective strips, a grab handle on the back for steep spots and quick-release buckles. Sizes S to XL, many colors. From $29.99, free shipping, 6-13 business days.",
+      "link": "https://hikesupplyco.com/products/padded-reflective-dog-harness?utm_source=pinterest&utm_medium=social&utm_campaign=pb20261204-8"
+    },
+    {
+      "id": "pb20261204-9",
+      "layout": "full",
+      "image": "media/pins/src/pb20261204-9.jpg",
+      "title": "Remember every bird you saw this year",
+      "board": "Hiking Tips & Checklists",
+      "pinTitle": "Nature journal printable for hikers: birding life list, plant and tree notes, animal tracks log",
+      "description": "A calm gift for a hiker who stops for every bird. This printable nature journal has a life list for your first 100 birds, bird, wildflower and tree field notes, tracks pages and season pages. 32 pages, instant PDF, US Letter and A4.",
+      "link": "https://www.etsy.com/listing/4631502744?utm_source=pinterest&utm_medium=social&utm_campaign=pb20261204-9",
+      "photo": "pexels-19657354"
+    },
+    {
+      "id": "pb20261204-10",
+      "layout": "full",
+      "image": "media/pins/src/pb20261204-10.jpg",
+      "title": "Zion, Bryce and Arches, one trip",
+      "board": "Utah National Parks Road Trip",
+      "pinTitle": "Utah Mighty 5 road trip planner and 10 best day hikes: Zion, Bryce Canyon, Arches itinerary PDF",
+      "description": "Planning a Utah national parks road trip for next year? This trip pack has 3, 5 and 7-day itineraries, where to stay, park fees and seasons, plus GPX routes and a route guide for 10 classic day hikes like Delicate Arch and Navajo Loop. Instant download.",
+      "link": "https://www.etsy.com/listing/4607246847?utm_source=pinterest&utm_medium=social&utm_campaign=pb20261204-10",
+      "photo": "pexels-41314771"
+    }
+  ]
+}
