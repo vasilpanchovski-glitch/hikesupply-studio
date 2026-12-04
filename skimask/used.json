@@ -270,6 +270,25 @@
     "LAST ONE DOWN BUYS COCOA"
    ],
    "note": "Slot Dec 4. m03 never used as an opening before. Unused openings now: none (m04 eyes show, m07/m08 real eyes or faces); only re-use of m10/m11 (older than 7 days) is left. Material very low."
+  },
+  {
+   "id": "mv10",
+   "card": "mk14",
+   "shots": [
+    "k01",
+    "m10",
+    "m11",
+    "k03"
+   ],
+   "headlines": [
+    "IT NEVER COMES OFF",
+    "SNOW SHOVEL DAY",
+    "ICE FISHING DAY",
+    "FUNNY OLD MAN SKI MASK"
+   ],
+   "music": "socks/music/embers.mp3",
+   "voice": "af_heart",
+   "note": "Slot Dec 5. Opening k01 (last opened mv06, never posted). No fresh openings left: next posts must re-use openings older than 7 days. Material very low."
   }
  ]
 }

@@ -1,0 +1,13 @@
+{
+ "id": "mv10",
+ "dir": "skimask",
+ "music": "socks/music/embers.mp3",
+ "voice": "skimask/vo/mv10_vo.wav",
+ "cover_at": 1.2,
+ "segments": [
+  {"clip": "k01", "start": 5.0, "dur": 3.0, "title": "IT NEVER\nCOMES OFF", "fade": 0, "pos": "top"},
+  {"image": "m10", "dur": 2.5, "title": "SNOW SHOVEL\nDAY", "pos": "top", "focus_x": 0.35},
+  {"image": "m11", "dur": 2.5, "title": "ICE FISHING\nDAY", "pos": "top", "focus_x": 0.5, "zoom": 0.03},
+  {"clip": "k03", "start": 4.5, "dur": 5.2, "title": "FUNNY OLD MAN\nSKI MASK", "sub": "Nine faces, one size, from $17.99\n2 masks save 10% · 3+ save 15%\nLink in bio", "shade": 0.85}
+ ]
+}

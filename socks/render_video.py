@@ -86,7 +86,8 @@ def render(spec):
         p = os.path.join(tmp, f"p{i}.mp4")
         z = s.get("zoom", 0.05)
         dur = s["dur"]
-        vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30,"
+        fx, fy = s.get("focus_x", 0.5), s.get("focus_y", 0.5)  # where the first crop sits (0 = left/top, 1 = right/bottom)
+        vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy},fps=30,"
               f"scale=w='iw*(1+{z}*t/{dur})':h='ih*(1+{z}*t/{dur})':eval=frame,crop={W}:{H},setsar=1,format=yuv420p[v];"
               f"[v][1:v]overlay=0:0,format=yuv420p")
         fade = s.get("fade", 0.25)
