@@ -34,8 +34,9 @@
     "url": "https://www.pexels.com/photo/28998072/",
     "alt": "Misty forest path in autumn",
     "used": true,
-    "pinUsed": "pb20261119-8",
-    "pinUsedAt": "2026-11-19"
+    "pinUsed": "pb20261205-4",
+    "pinUsedAt": "2026-11-19",
+    "pinDate": "2026-12-05"
   },
   "32056479": {
     "photographer": "Dusan Stupar",
@@ -280,8 +281,9 @@
     "url": "https://www.pexels.com/photo/3389537/",
     "alt": "Snow-covered peaks above a forest under a cloudy sky",
     "used": true,
-    "pinUsed": "pb20261119-5",
-    "pinUsedAt": "2026-11-19"
+    "pinUsed": "pb20261205-10",
+    "pinUsedAt": "2026-11-19",
+    "pinDate": "2026-12-05"
   },
   "9657726": {
     "photographer": "Sean Kernerman",
@@ -457,7 +459,9 @@
     "url": "https://www.pexels.com/photo/2454682/",
     "alt": "Joshua Tree silhouette and granite boulders at sunset, Joshua Tree National Park",
     "used": true,
-    "topic": "Joshua Tree"
+    "topic": "Joshua Tree",
+    "pinUsed": "pb20261205-8",
+    "pinDate": "2026-12-05"
   },
   "15925740": {
     "photographer": "Jon Mangold",
@@ -642,7 +646,9 @@
     "url": "https://www.pexels.com/photo/17345019/",
     "alt": "Turquoise alpine lake with pines and mountains",
     "used": false,
-    "topic": "alpine lake"
+    "topic": "alpine lake",
+    "pinUsed": "pb20261205-9",
+    "pinDate": "2026-12-05"
   },
   "13230183": {
     "photographer": "Alfo Medeiros",
