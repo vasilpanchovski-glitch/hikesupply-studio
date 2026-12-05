@@ -1,0 +1,730 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../_kit/brand.css"><style>
+@media print{html,body{background:#fff}}
+.lab{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--forest);margin:11pt 0 3pt}
+.wl{border-bottom:0.8pt solid #CFC7B6;height:24pt}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:0 22pt}
+.f3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 18pt}
+.fl{display:flex;align-items:flex-end;gap:6pt;height:25pt;border-bottom:0.8pt solid #CFC7B6;font:600 7.8pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest);padding-bottom:3pt}
+.fl .u{margin-left:auto;font-weight:500;color:#8B8577;letter-spacing:.04em;text-transform:none;font-size:8.5pt}
+.fl .u b{display:inline-block;width:0.45in}
+.ph{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2pt solid var(--forest);padding-bottom:7pt;margin-bottom:10pt}
+.ph h2{margin:0;font-size:21pt}
+.ph .r{font:700 7.5pt/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--sage);text-align:right}
+.pg{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,1fr);gap:8pt 11pt;height:8.42in}
+.pk{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 10pt 8pt;display:grid;grid-template-columns:1fr 0.98in;gap:0 9pt}
+.pk .nm{display:flex;align-items:flex-start;gap:6pt}
+.pk .nm i{flex:none;width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;margin-top:2pt}
+.pk h3{margin:0;font-size:12.6pt;line-height:1.08}
+.pk .st{font:700 7pt/1 var(--sans);letter-spacing:.12em;color:var(--clay);margin:4pt 0 0 17pt}
+.pk .st .nr{display:inline-block;margin-left:5pt;padding:1.5pt 4pt;border:0.8pt solid var(--clay);border-radius:3pt;letter-spacing:.06em}
+.pk .tr{font-size:8.6pt;line-height:1.3;margin-top:6pt}
+.pk .tr b{display:block;color:var(--forest);font-size:9pt}
+.pk .tr span{display:block;color:#5F5F5A}
+.pk .en{font-size:7.9pt;line-height:1.28;color:#6B6B66;margin-top:4pt}
+.pk .vd{display:flex;align-items:flex-end;gap:5pt;font:700 6.8pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin-top:auto;padding-top:4pt}
+.pk .vd s{flex:1;border-bottom:0.8pt solid #BDB5A4;height:12pt;text-decoration:none}
+.pk .l{display:flex;flex-direction:column}
+.stamp{border:1.1pt dashed #B9B1A0;border-radius:6pt;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5pt;font:700 6.3pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#B0A898}
+.pk.blank{background:var(--soft);border-color:var(--soft);display:block}
+.az{columns:3;column-gap:16pt;font-size:9.8pt;margin-top:6pt}
+.az div{display:flex;align-items:center;gap:6pt;padding:5.6pt 0;border-bottom:0.6pt solid var(--line);break-inside:avoid}
+.az div i{flex:none;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff}
+.az div em{font-style:normal;margin-left:auto;font:700 7pt/1 var(--sans);letter-spacing:.08em;color:var(--sage)}
+.az div b{font-weight:500;font-size:7.5pt;color:var(--sage);width:13pt}
+.ca{columns:3;column-gap:16pt;font-size:9.2pt}
+.ca .prov{break-inside:avoid;margin-bottom:11pt}
+.ca h4{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin:0 0 3pt;padding-top:3pt}
+.ca div.r{display:flex;align-items:flex-start;gap:6pt;padding:4.6pt 0;border-bottom:0.6pt solid var(--line)}
+.ca div.r i{flex:none;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;margin-top:1pt}
+.ca div.r em{font-style:normal;font:700 6.6pt/1 var(--sans);letter-spacing:.06em;color:var(--sage);margin-left:auto;padding-top:2pt}
+.t10{display:grid;grid-template-columns:1fr 1fr;gap:9pt 12pt}
+.t10>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;display:grid;grid-template-columns:22pt 1fr;gap:0 6pt}
+.t10 .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.t10 h3{margin:0 0 4pt;font-size:13pt}
+.t10 p{margin:0;font-size:9.2pt;line-height:1.38}
+.t10 p.s{color:#6B6B66;font-size:8.8pt;margin-top:4pt}
+.steps2{display:grid;grid-template-columns:1fr 1fr;gap:10pt 16pt}
+.steps2>div{display:grid;grid-template-columns:28pt 1fr;gap:8pt;padding:9pt 0;border-bottom:0.6pt solid var(--line)}
+.steps2 .n{font:600 20pt/1 var(--serif);color:var(--clay)}
+.steps2 h3{margin:0 0 3pt;font-size:12.5pt}
+.steps2 p{margin:0;font-size:9.8pt;line-height:1.42}
+.pass{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.pass>div{background:#fff;border:1pt solid var(--line);border-radius:9pt;padding:11pt 13pt}
+.pass h3{margin:0 0 4pt;font-size:13pt}
+.pass p{margin:0 0 4pt;font-size:9.6pt;line-height:1.42}
+.pass .pr{font:600 13.5pt/1.15 var(--serif);color:var(--clay);margin:2pt 0 5pt}
+.log{border:1pt solid #CFC7B6;border-radius:9pt;background:#fff;padding:11pt 13pt;margin-bottom:12pt}
+.log .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:2pt}
+.log .top h3{margin:0;font-size:14pt}
+.opts{display:flex;flex-wrap:wrap;gap:4pt 11pt;font-size:8.8pt;margin-top:5pt}
+.opts span::before{content:"";display:inline-block;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-right:4pt;vertical-align:-1pt;background:#fff}
+.lg{display:grid;grid-template-columns:1fr 1.15in;gap:0 12pt}
+.lg .stamp{height:1.15in;margin-top:8pt}
+.goal{display:grid;grid-template-columns:22pt 1.7fr 1fr 1fr 0.8fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:30pt;padding-bottom:4pt;font-size:9pt}
+.goal.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.5pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.goal .n{font:600 14pt/1 var(--serif);color:var(--clay)}
+.seas{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt;margin-top:8pt}
+.seas>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;height:2.12in}
+.seas h3{margin:0 0 2pt;font-size:12.5pt}
+.seas p{margin:0;font-size:8.4pt;color:#6B6B66}
+.seas .wl{height:21pt}
+.cnt{display:grid;grid-template-columns:repeat(8,1fr);gap:5pt}
+.cnt div{height:0.44in;width:0.44in;justify-self:center;border:1pt solid #CFC7B6;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font:600 8.5pt/1 var(--serif);color:#A39C8D}
+.cnt div.ms{border:1.6pt solid var(--clay);color:var(--clay)}
+.sts{display:grid;grid-template-columns:repeat(8,1fr);gap:5pt}
+.sts div{border:1pt solid #CFC7B6;border-radius:5pt;background:#fff;text-align:center;padding:5pt 0;font:700 8.5pt/1 var(--sans);letter-spacing:.06em;color:var(--forest)}
+.tot{display:grid;grid-template-columns:repeat(4,1fr);gap:10pt;margin-top:8pt}
+.tot>div{background:var(--soft);border-radius:8pt;padding:10pt 12pt;height:0.85in;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.lnt{display:grid;grid-template-columns:1fr 1fr;gap:4pt 18pt}
+.lnt>div{display:grid;grid-template-columns:24pt 1fr;gap:8pt;padding:11pt 0;border-bottom:0.6pt solid var(--line)}
+.lnt .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.lnt h3{margin:0 0 4pt;font-size:13pt}
+.lnt p{margin:0;font-size:10.2pt;line-height:1.45}
+.free{border:1pt solid #CFC7B6;border-radius:10pt;background:#fff;position:relative;height:8.55in}
+.free span{position:absolute;left:12pt;top:10pt;font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#A39C8D}
+.back{background:var(--forest);color:var(--stone);display:flex;flex-direction:column;justify-content:space-between}
+.back h2{color:var(--stone);font-size:28pt}
+.back p{color:#D9DED6}
+.back .brand{font:700 9pt/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--sage)}
+.bk{display:grid;grid-template-columns:1fr 1fr;gap:14pt}
+.bk>div{border:1pt solid #5C6E5E;border-radius:10pt;padding:14pt 16pt}
+.bk h3{color:var(--stone);margin:0 0 6pt;font-size:15pt}
+.bk p{font-size:10pt;margin:0 0 8pt}
+.bk .u{font:600 8.6pt/1.4 var(--sans);color:#E9C9B6;}
+html.bw .page{background:#fff}
+html.bw{--forest:#222;--clay:#444;--sage:#666;--rust:#333;--soft:#fff}
+html.bw .cover,html.bw .back{background:#fff;color:#222;border:2pt solid #222}
+html.bw .cover h1,html.bw .back h2,html.bw .bk h3{color:#222}
+html.bw .cover .sub,html.bw .cover .meta,html.bw .cover .brand,html.bw .back p,html.bw .back .brand{color:#333 !important}
+html.bw .bk .u{color:#222}
+html.bw .bk>div{border-color:#999}
+html.bw .cover svg *{fill:none !important;stroke:#222 !important}
+html.bw .box,html.bw .tot>div,html.bw .pk.blank{background:#fff;border:0.8pt solid #999}
+html.bw .warn{background:#fff}
+html.bw .box.forest{color:#222}html.bw .box.forest h3{color:#222}
+.cover.photo{position:relative;overflow:hidden;background:#1F3A2E}
+.cover.photo .cphoto{position:absolute;inset:0;background:url(cover-photo.jpg) center top/cover no-repeat}
+.cover.photo .cshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,38,30,.55) 0%,rgba(20,38,30,0) 18%,rgba(20,38,30,0) 42%,rgba(20,38,30,.82) 70%,rgba(20,38,30,.96) 100%)}
+.cover.photo .brand{color:#F5F1EA;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.cover.photo .bwart{display:none}
+.cover.photo .sub{color:#E4E8E1}
+html.bw .cover.photo .cphoto,html.bw .cover.photo .cshade{display:none}
+html.bw .cover.photo .bwart{display:flex}
+html.bw .cover.photo .brand{text-shadow:none}
+</style><style>
+.meal{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt 8pt}
+.meal .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5pt solid var(--forest);padding-bottom:5pt}
+.meal .top h3{margin:0;font-size:13.5pt}
+.meal .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.mr{display:grid;grid-template-columns:0.72in 1fr 0.55in;gap:0 8pt;border-bottom:0.6pt solid var(--line)}
+.mr .k{font:700 7.3pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);padding-top:7pt}
+.mr .w{border-left:0.6pt dashed #CFC7B6;font:600 6.6pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#A39C8D;padding:7pt 0 0 6pt}
+.mr .t .wl{height:19pt;border-bottom:0.6pt solid #E4DED2}
+.mr .t .wl:last-child{border-bottom:0}
+.m2{display:grid;grid-template-columns:1fr 1fr;gap:12pt}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.idea>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.idea h3{margin:0 0 3pt;font-size:12.5pt}
+.idea .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:5pt}
+.idea ul{margin:0;padding-left:13pt;font-size:9.4pt;line-height:1.42}
+.idea p{margin:0;font-size:9.3pt;line-height:1.42}
+.combo{display:grid;grid-template-columns:1fr 1fr;gap:9pt 14pt}
+.combo>div{border-bottom:0.6pt solid var(--line);padding:6pt 0 8pt}
+.combo h3{margin:0 0 3pt;font-size:12pt}
+.combo p{margin:0;font-size:9.3pt;line-height:1.4}
+.combo .tg{font:700 6.8pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.hr{display:grid;grid-template-columns:0.7in 1fr 0.9in 0.45in;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:31pt;padding-bottom:4pt;font-size:9pt}
+.hr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.hr .n{font:600 12pt/1 var(--serif);color:var(--clay)}
+.hr i{width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;justify-self:center}
+.fw{display:grid;grid-template-columns:2.3in 1fr 0.75in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:23.5pt;padding-bottom:4pt;font-size:9pt}
+.fw.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.fw span{color:#A39C8D;font-size:8pt;text-align:right}
+.shop{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt 12pt}
+.shop>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:8pt 10pt 4pt}
+.shop h3{margin:0 0 2pt;font-size:11pt}
+.shop .r{display:flex;align-items:flex-end;gap:6pt;height:19pt;border-bottom:0.6pt solid #E4DED2}
+.shop .r i{flex:none;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-bottom:3pt}
+.shop .r:last-child{border-bottom:0}
+.grp{display:grid;grid-template-columns:1.25in 1.6in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:30pt;padding-bottom:4pt;font-size:9pt}
+.grp.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.at{display:grid;grid-template-columns:1.9in 0.85in 0.85in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:24pt;padding-bottom:4pt;font-size:9pt}
+.at.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.rng{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.rng>div{background:var(--soft);border-radius:8pt;padding:11pt 12pt}
+.rng .stat{font-size:21pt}
+.rng .u{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin:4pt 0 5pt}
+.rng p{margin:0;font-size:9.1pt;line-height:1.38}
+.tl{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:8pt 0 4pt;border-top:2pt solid var(--forest)}
+.tl>div{padding:7pt 6pt 0;border-left:0.6pt solid var(--line);font-size:8.6pt;line-height:1.3}
+.tl>div:first-child{border-left:0}
+.tl b{display:block;font:600 12pt/1 var(--serif);color:var(--clay);margin-bottom:3pt}
+.md .mr{grid-template-columns:0.55in 1fr 0.36in;gap:0 5pt}
+.md .mr .k{font-size:6.6pt;letter-spacing:.06em}
+.md .mr .w{font-size:5.6pt;letter-spacing:.02em;padding-left:4pt}
+.cmp{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.cmp>div{background:#fff;border:1pt solid var(--line);border-radius:9pt;padding:11pt 12pt}
+.cmp h3{margin:0 0 3pt;font-size:13pt}
+.cmp .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:6pt}
+.cmp p{font-size:9.2pt;line-height:1.4;margin:0 0 5pt}
+.mr .t .wl{border-bottom:0.6pt solid #CFC7B6 !important}
+html.bw .cmp>div,html.bw .meal,html.bw .idea>div,html.bw .shop>div{background:#fff}
+html.bw .rng>div{background:#fff;border:0.8pt solid #999}
+</style><style>
+.tk{display:grid;grid-template-columns:1fr;gap:0}
+.tk>div{display:grid;grid-template-columns:30pt 1fr 14pt;gap:8pt;align-items:center;padding:6pt 0;border-bottom:0.6pt solid var(--line)}
+.tk .n{font:600 19pt/1 var(--serif);color:var(--clay);text-align:center}
+.tk h3{margin:0;font-size:11.5pt}
+.tk p{margin:1pt 0 0;font-size:9.2pt;line-height:1.35}
+.tk i{width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;background:#fff}
+.ck3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4pt 16pt}
+.ck3 h3{margin:4pt 0 2pt;font-size:11.5pt}
+.ck3 ul.check{margin:0 0 6pt}
+.ck3 ul.check li{font-size:9pt;padding:2.6pt 0 2.6pt 17pt}
+.ck3 ul.check li::before{top:4pt;width:9pt;height:9pt}
+.ck2 ul.check li{font-size:9.6pt}
+.sea{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.sea>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.sea h3{margin:0 0 3pt;font-size:13pt}
+.sea .who{font:700 7pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.sea ul{margin:0;padding-left:13pt;font-size:9.2pt;line-height:1.4}
+.ms{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.ms>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:9pt 12pt;height:1.55in}
+.ms h3{margin:0 0 2pt;font-size:12pt}
+.ms .fl{height:20pt}
+.ms .wl{height:20pt}
+.hl{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt;margin-bottom:9pt}
+.hl .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.2pt solid var(--forest);padding-bottom:4pt}
+.hl .top h3{margin:0;font-size:12.5pt}
+.hl .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.hl .fl{height:21pt}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:8pt 16pt}
+.res>div{border-bottom:0.6pt solid var(--line);padding:6pt 0 8pt}
+.res h3{margin:0 0 2pt;font-size:12pt}
+.res p{margin:0;font-size:9.2pt;line-height:1.4}
+.res .u{font:600 8.4pt/1.3 var(--sans);color:var(--clay);margin-top:3pt}
+.sig{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.sig>div{border-top:2pt solid var(--forest);padding-top:6pt}
+.sig h3{margin:0 0 3pt;font-size:12pt}
+.sig ul{margin:0;padding-left:13pt;font-size:9.1pt;line-height:1.38}
+html.bw .sea>div,html.bw .ms>div,html.bw .hl{background:#fff}
+.page.fill{display:flex;flex-direction:column}
+.page.fill>*{flex:none}
+.page.fill>.notes{flex:1 1 0;min-height:0;margin-bottom:2pt;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 23pt,#CFC7B6 23pt,#CFC7B6 23.8pt)}
+.lead{font-size:13pt}
+.idea>div{padding:12pt 14pt}
+.idea h3{font-size:13.5pt}
+.idea p,.idea ul{font-size:10.2pt;line-height:1.48}
+ul.check li{font-size:10.2pt;padding:4.6pt 0 4.6pt 20pt}
+ul.check li::before{top:6pt}
+.ck3 ul.check li{font-size:9.8pt;padding:3.6pt 0 3.6pt 17pt}
+.ck3 h3{font-size:12.5pt;margin:8pt 0 3pt}
+.steps2 p{font-size:10.4pt}
+.combo p,.rng p,.cmp p,.res p{font-size:10pt;line-height:1.45}
+.sea ul,.sig ul{font-size:10pt;line-height:1.45}
+.sea>div{padding:12pt 14pt}
+ol.steps li{font-size:10.5pt}
+.tk p{font-size:9.8pt}
+.hl .fl{height:25pt}
+.ms>div{height:2.08in}
+.ms .wl{height:24pt}
+html.bw .page.fill>.notes{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 23pt,#999 23pt,#999 23.8pt)}
+</style><style>
+.cover.photo .cphoto{background-position:center 40%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.two>div{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:10pt 12pt}
+.two h3{margin:0 0 4pt;font-size:13pt}
+.two p,.two ul{margin:0;font-size:10.2pt;line-height:1.48}
+.two ul{padding-left:14pt}
+.tag{display:inline-block;font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.fn{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:9pt 12pt 10pt;height:4.42in;display:flex;flex-direction:column}
+.fn+.fn{margin-top:12pt}
+.fn .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.4pt solid var(--forest);padding-bottom:4pt}
+.fn .top h3{margin:0;font-size:13pt}
+.fn .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.fn .body{flex:1;display:grid;grid-template-columns:1fr 2.1in;gap:0 14pt;min-height:0}
+.fn .fl{height:22pt}
+.fn .wl{height:21pt}
+.fn .body>div:first-child{display:flex;flex-direction:column;min-height:0}
+.fn .nl{flex:1 1 0;min-height:0;margin-top:6pt;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 20pt,#CFC7B6 20pt,#CFC7B6 20.8pt)}
+html.bw .fn .nl{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 20pt,#999 20pt,#999 20.8pt)}
+.fn .ol{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin:7pt 0 0}
+.fn .opts{font-size:8.5pt;margin-top:4pt;gap:3pt 9pt}
+.fn .sk{display:flex;flex-direction:column;gap:8pt;padding-top:8pt}
+.fn .sk div{flex:1;border:1.1pt dashed #B9B1A0;border-radius:6pt;position:relative}
+.fn .sk div span{position:absolute;left:7pt;top:6pt;font:700 6.6pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#A39C8D}
+.ll{display:grid;grid-template-columns:1fr 1fr;gap:0 20pt}
+.lr{display:grid;grid-template-columns:20pt 1fr 0.62in 0.95in;gap:0 6pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:25.4pt;padding-bottom:3pt;font-size:9pt}
+.lr .n{font:600 10.5pt/1 var(--serif);color:var(--clay)}
+.lr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.lr i{display:block;border-left:0.6pt dashed #DCD5C7;height:14pt}
+.sr{display:grid;grid-template-columns:1.9fr 0.8in 1.3fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:24pt;padding-bottom:3pt;font-size:9pt}
+.sr.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.mt{display:grid;grid-template-columns:0.55in repeat(5,0.6in) 1fr;gap:0 8pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:40pt;padding-bottom:4pt;font-size:9pt}
+.mt.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
+.mt b{font:600 11pt/1 var(--serif);color:var(--clay)}
+.mt i{display:block;height:24pt;border-left:0.6pt dashed #DCD5C7}
+.fs{display:grid;grid-template-columns:1.5fr 1.7fr 0.9in 1.2fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:44pt;padding-bottom:4pt;font-size:9pt}
+.fs.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7.2pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.look{background:var(--soft);border-radius:8pt;padding:11pt 14pt;margin-bottom:6pt}
+.look h3{margin:0 0 4pt;font-size:12.5pt}
+.look ul{margin:0;padding-left:14pt;font-size:10pt;line-height:1.48;columns:2;column-gap:22pt}
+.look li{break-inside:avoid;margin-bottom:3pt}
+.sz{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;margin:6pt 0 4pt}
+.sz>div{background:#fff;border:1pt solid #CFC7B6;border-radius:7pt;padding:8pt 10pt}
+.sz b{display:block;font:600 12pt/1.1 var(--serif);color:var(--forest)}
+.sz span{font-size:9pt;color:#5F5F5A}
+.sk60{display:grid;grid-template-columns:1fr 2.1in;gap:14pt;align-items:stretch}
+.sk60 .bx{border:1.1pt dashed #B9B1A0;border-radius:6pt;background:#fff;position:relative;min-height:1.6in}
+.sk60 .bx span{position:absolute;left:7pt;top:6pt;font:700 6.6pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#A39C8D}
+.gl{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt}
+.gl>div{background:var(--soft);border-radius:8pt;padding:9pt 10pt;height:0.8in;font:700 7pt/1.25 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.firsts>div{display:grid;grid-template-columns:14pt 1fr 1.3in;gap:8pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;padding:8pt 0 4pt;font-size:10pt}
+.firsts i{width:11pt;height:11pt;border:1.3pt solid var(--forest);border-radius:2pt;background:#fff;align-self:center}
+.firsts span.d{font:600 7pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--sage);text-align:right}
+.ruleset>div{display:grid;grid-template-columns:24pt 1fr;gap:8pt;padding:8pt 0;border-bottom:0.6pt solid var(--line)}
+.ruleset .n{font:600 16pt/1 var(--serif);color:var(--clay)}
+.ruleset h3{margin:0 0 3pt;font-size:12.5pt}
+.ruleset p{margin:0;font-size:10pt;line-height:1.45}
+html.bw .two>div,html.bw .fn,html.bw .sz>div,html.bw .sk60 .bx{background:#fff}
+html.bw .look,html.bw .gl>div{background:#fff;border:0.8pt solid #999}
+</style><style>
+.cover.photo .cphoto{background-position:center 30%}
+.rw{display:grid;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;padding-bottom:4pt;font-size:9pt}
+.rw.h{border-bottom:1.5pt solid var(--forest);height:auto !important;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--forest)}
+.rw .n{font:600 11pt/1 var(--serif);color:var(--clay)}
+.rw i{display:block;height:16pt;border-left:0.6pt dashed #DCD5C7}
+.fx{display:flex;align-items:flex-end;gap:6pt;height:26pt;border-bottom:0.8pt solid #CFC7B6;font:600 7.6pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest);padding-bottom:3pt}
+.fx .u{margin-left:auto;font-weight:500;color:#8B8577;letter-spacing:.03em;text-transform:none;font-size:8.5pt}
+.fx .u b{display:inline-block;width:0.5in}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 22pt}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 16pt}
+.card{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:10pt 13pt}
+.card h3{margin:0 0 4pt;font-size:13pt}
+.card p{margin:0 0 4pt;font-size:9.6pt;line-height:1.42}
+.ck{list-style:none;padding:0;margin:2pt 0 0;font-size:9.6pt}
+.ck li{display:grid;grid-template-columns:14pt 1fr;gap:5pt;padding:4.4pt 0;border-bottom:0.6pt solid var(--line);line-height:1.32}
+.ck li::before{content:"";width:9.5pt;height:9.5pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff;margin-top:1pt}
+.ckh{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin:10pt 0 2pt}
+.ann{background:#fff;border:1.4pt solid var(--forest);border-radius:10pt;padding:12pt 16pt}
+.ann .tt{font:600 18pt/1.1 var(--serif);color:var(--forest);border-bottom:0.8pt solid #CFC7B6;height:34pt;display:flex;align-items:flex-end;padding-bottom:4pt;margin-bottom:2pt}
+.ann .tt span{font:700 7pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--sage);margin-left:auto}
+.diff{display:flex;flex-wrap:wrap;gap:4pt 12pt;font-size:9pt;margin:6pt 0 2pt}
+.diff span::before{content:"";display:inline-block;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:2pt;margin-right:4pt;vertical-align:-1pt;background:#fff}
+.script{border-left:3pt solid var(--forest);padding:2pt 0 2pt 12pt;margin:0 0 9pt}
+.script h3{margin:0 0 2pt;font-size:12pt}
+.script p{margin:0;font-size:9.9pt;line-height:1.45}
+.script p.say{font-style:italic;color:#4A4A46}
+.cut{border:1.3pt dashed #9C9483;border-radius:10pt;padding:12pt 15pt;position:relative;background:#fff}
+.cut::before{content:"cut here";position:absolute;top:-6pt;right:16pt;background:var(--paper);padding:0 5pt;font:700 6.5pt/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#9C9483}
+.cut h3{margin:0 0 5pt;font-size:13.5pt}
+.cut ul{margin:0;padding-left:13pt;font-size:9.4pt;line-height:1.42}
+.cut li{margin-bottom:2pt}
+.mon{background:#fff;border:1pt solid #CFC7B6;border-radius:8pt;padding:8pt 11pt;display:flex;flex-direction:column}
+.mon h3{margin:0;font-size:13pt;border-bottom:1.3pt solid var(--forest);padding-bottom:3pt}
+.mon .l{flex:1;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 21pt,#DCD5C7 21pt,#DCD5C7 21.8pt)}
+.mg{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:10pt 12pt;height:8.3in}
+.th{display:grid;grid-template-columns:1fr 1fr;gap:6pt 16pt}
+.th>div{display:grid;grid-template-columns:20pt 1fr;gap:6pt;padding:6.5pt 0;border-bottom:0.6pt solid var(--line)}
+.th .n{font:600 13pt/1 var(--serif);color:var(--clay)}
+.th h3{margin:0 0 2pt;font-size:11.2pt}
+.th p{margin:0;font-size:8.9pt;line-height:1.36;color:#4F4F4B}
+.em{display:grid;grid-template-columns:26pt 1fr;gap:8pt;padding:7pt 0;border-bottom:0.6pt solid var(--line)}
+.em .n{font:600 17pt/1 var(--serif);color:var(--clay)}
+.em h3{margin:0 0 2pt;font-size:12pt}
+.em p{margin:0;font-size:9.7pt;line-height:1.42}
+.tel{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;margin-top:6pt}
+.tel>div{background:var(--soft);border-radius:8pt;padding:8pt 10pt;height:0.62in;font:700 6.8pt/1.25 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.hc{display:grid;grid-template-columns:0.75in 1.6fr 0.55in 0.55in 0.6in 1.6fr;gap:0 8pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:27pt;padding-bottom:4pt;font-size:9pt}
+html.bw .card,html.bw .ann,html.bw .cut,html.bw .mon{background:#fff}
+html.bw .tel>div{background:#fff;border:0.8pt solid #999}
+html.bw .mon .l{background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 21pt,#999 21pt,#999 21.8pt)}
+</style><style>
+.cover.photo .cphoto{background-position:center 8%}
+.cover.photo .cshade{background:linear-gradient(180deg,rgba(20,38,30,.55) 0%,rgba(20,38,30,0) 16%,rgba(20,38,30,0) 46%,rgba(20,38,30,.84) 72%,rgba(20,38,30,.97) 100%)}
+.wf{width:100%;border-collapse:collapse;font-size:8.9pt;margin:0}
+.wf td{padding:3.3pt 5pt;border-bottom:0.6pt solid var(--line);vertical-align:middle;line-height:1.22}
+.wf th{padding:4pt 5pt;font-size:6.9pt}
+.wf tr.rg td{border-bottom:1.3pt solid var(--forest);padding:8pt 5pt 3pt;font:700 7.4pt/1 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--clay)}
+.wf td.n{font:600 10.5pt/1 var(--serif);color:var(--clay);width:20pt}
+.wf td.k{width:14pt}.wf td.k i{display:block;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff}
+.wf td.nm b{display:block;font-weight:600;color:var(--forest);font-size:9.4pt}
+.wf td.nm span{color:#6B6B66;font-size:8pt}
+.wf td.st{width:30pt;font:700 7.6pt/1 var(--sans);letter-spacing:.06em;color:var(--sage)}
+.wf td.ht{width:86pt;white-space:nowrap;font-size:8.6pt}
+.wf td.dt{width:70pt}.wf td.dt s{display:block;border-bottom:0.8pt solid #BDB5A4;height:11pt;text-decoration:none}
+.badges{display:grid;grid-template-columns:repeat(4,1fr);gap:16pt 14pt;margin-top:10pt}
+.badges>div{text-align:center}
+.badges svg{width:1.45in;height:1.45in;display:block;margin:0 auto 5pt}
+.badges h3{margin:0;font-size:11.5pt}
+.badges p{margin:2pt 0 0;font:700 6.8pt/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sage)}
+.flow{display:flex;gap:0;margin-top:4pt;border:1pt solid #CFC7B6;border-radius:6pt;overflow:hidden;background:#fff}
+.flow span{flex:1;text-align:center;padding:6pt 0;font:700 7pt/1 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--forest);border-left:0.6pt solid #CFC7B6}
+.flow span:first-child{border-left:0}
+.flow span::before{content:"";display:block;width:9pt;height:9pt;border:1.1pt solid var(--forest);border-radius:50%;margin:0 auto 4pt;background:#fff}
+.stars{display:flex;gap:5pt;align-items:center}
+.stars svg{width:15pt;height:15pt}
+.pbox{border:1.1pt dashed #B9B1A0;border-radius:8pt;background:#fff;position:relative}
+.pbox span{position:absolute;left:10pt;top:8pt;font:700 7pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#A39C8D}
+.lgtop{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2pt solid var(--forest);padding-bottom:6pt;margin-bottom:4pt}
+.lgtop .nm{flex:1;font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--forest);height:40pt;display:flex;align-items:flex-start}
+.lgtop .no{font:700 7.5pt/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--sage);text-align:right}
+.lgtop .no b{display:block;font:600 26pt/1 var(--serif);color:var(--clay);letter-spacing:0;margin-top:4pt}
+.own{display:grid;grid-template-columns:20pt 2.1in 1.3in 0.75in 1fr;gap:0 9pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:44pt;padding-bottom:4pt;font-size:9pt}
+.own.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.own .n{font:600 12pt/1 var(--serif);color:var(--clay)}
+.c50{display:grid;grid-template-columns:repeat(10,1fr);gap:6pt;margin-top:6pt}
+.c50 div{height:0.46in;width:0.46in;justify-self:center;border:1pt solid #CFC7B6;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font:600 9pt/1 var(--serif);color:#A39C8D}
+.c50 div.ms{border:1.6pt solid var(--clay);color:var(--clay)}
+.rg8{display:grid;grid-template-columns:repeat(4,1fr);gap:8pt;margin-top:6pt}
+.rg8 div{border:1pt solid #CFC7B6;border-radius:6pt;background:#fff;padding:7pt 8pt;font:700 7pt/1.25 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--forest);display:flex;gap:6pt;align-items:center}
+.rg8 div i{flex:none;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt}
+.src{display:grid;grid-template-columns:1fr 1fr;gap:4pt 18pt;margin-top:8pt}
+.src>div{border-bottom:1pt solid #4A5C4C;padding:5pt 0 6pt}
+.src h3{color:var(--stone);margin:0 0 2pt;font-size:11.5pt}
+.src p{margin:0;font-size:8.8pt;line-height:1.36}
+.src .u{font:600 8.2pt/1.3 var(--sans);color:#E9C9B6;margin-top:2pt}
+html.bw .src>div{border-color:#999}html.bw .src h3{color:#222}html.bw .src .u{color:#222}
+html.bw .pbox,html.bw .flow,html.bw .rg8 div,html.bw .c50 div{background:#fff}
+</style><style>
+.cover.photo .cphoto{background-position:center 100%}
+.cover.photo .cshade{background:linear-gradient(180deg,rgba(20,38,30,.5) 0%,rgba(20,38,30,0) 14%,rgba(20,38,30,0) 58%,rgba(20,38,30,.8) 75%,rgba(20,38,30,.96) 100%)}
+.lv{width:100%;table-layout:fixed;border-collapse:collapse;font-size:9.4pt;margin:2pt 0 0}
+.lv th{padding:5pt 5pt;font-size:6.9pt;vertical-align:bottom}
+.lv td{padding:5.6pt 5pt;border-bottom:0.6pt solid var(--line);vertical-align:middle;line-height:1.25}
+.lv td.w{font:600 14pt/1 var(--serif);color:var(--clay);width:26pt;text-align:center}
+.lv td.f{font-weight:600;color:var(--forest)}
+.lv td.f span{display:block;font:500 8pt/1.25 var(--sans);color:#6B6B66}
+.lv td.u{white-space:nowrap}
+.lv td.u span{display:block;color:#6B6B66;font-size:8.2pt}
+.lv td.k{width:16pt}.lv td.k i{display:block;width:10pt;height:10pt;border:1.2pt solid var(--forest);border-radius:2pt;background:#fff}
+.lv tr.ez td{background:#F1ECE2}
+.lv tr.ts td{background:#F6E7DF}
+.lv tr.gw td{background:var(--forest);color:var(--stone)}
+.lv tr.gw td.f,.lv tr.gw td.w{color:var(--stone)}.lv tr.gw td span,.lv tr.gw td.f span{color:#CFD6CC}
+.lvh{display:flex;gap:10pt;margin:0 0 6pt}
+.lvh>div{flex:1;background:var(--soft);border-radius:8pt;padding:8pt 11pt;font-size:9.3pt;line-height:1.38}
+.lvh b{display:block;font:700 7pt/1.2 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:var(--clay);margin-bottom:3pt}
+.key{display:flex;gap:14pt;font:600 7.6pt/1 var(--sans);letter-spacing:.06em;color:#5F5F5A;margin:6pt 0 0}
+.key span::before{content:"";display:inline-block;width:10pt;height:10pt;border-radius:2pt;margin-right:5pt;vertical-align:-2pt}
+.key .a::before{background:#F1ECE2}.key .b::before{background:#F6E7DF}.key .c::before{background:var(--forest)}
+.dt4{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.dt4>div{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:11pt 13pt}
+.dt4 .tg{font:700 7pt/1 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.dt4 h3{margin:0 0 4pt;font-size:13.5pt}
+.dt4 p{margin:0;font-size:9.9pt;line-height:1.45}
+.wkg{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:4pt;margin:2pt -4pt 0;font-size:8.6pt}
+.wkg th{border:0;padding:2pt 4pt;text-align:center;font-size:7pt}
+.wkg th:first-child{text-align:left}
+.wkg td{border:1pt solid #CFC7B6;border-radius:6pt;background:#fff;text-align:center;padding:7pt 3pt;line-height:1.25;height:34pt;vertical-align:middle}
+.wkg td.lvl{border:0;background:none;text-align:left;font:600 15pt/1 var(--serif);color:var(--clay)}
+.wkg td.lvl span{display:block;font:700 6.6pt/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--sage);margin-top:3pt}
+.wkg td.on{background:var(--forest);color:var(--stone);border-color:var(--forest);font-weight:600}
+.wkg td.mid{background:var(--soft);border-color:var(--soft)}
+.wkg td.r{color:#A39C8D}
+.tst{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt}
+.tst>div{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:10pt 12pt;display:flex;flex-direction:column}
+.tst .n{font:600 20pt/1 var(--serif);color:var(--clay)}
+.tst h3{margin:4pt 0 4pt;font-size:12.5pt}
+.tst p{margin:0 0 6pt;font-size:9.3pt;line-height:1.4}
+.tst .fx{margin-top:auto}
+.pick{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt;margin-top:8pt}
+.pick>div{border-top:3pt solid var(--forest);background:var(--soft);border-radius:0 0 8pt 8pt;padding:9pt 12pt}
+.pick .L{font:600 24pt/1 var(--serif);color:var(--clay)}
+.pick h3{margin:2pt 0 4pt;font-size:12pt}
+.pick p{margin:0;font-size:9.3pt;line-height:1.4}
+.pick .rd{margin-top:6pt;padding-top:5pt;border-top:0.6pt solid #CFC7B6;font-size:8.7pt;line-height:1.35;color:#4F4F4B}
+.pick .rd b{display:block;font:700 6.8pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin-bottom:2pt}
+.sx{background:#fff;border:1pt solid var(--line);border-radius:9pt;padding:9pt 12pt;display:grid;grid-template-columns:1.12in 1fr;gap:12pt;margin-bottom:8pt}
+.sx svg{width:1.12in;height:1.12in;background:var(--soft);border-radius:8pt}
+.sx h3{margin:0 0 3pt;font-size:13.5pt}
+.sx p{margin:0;font-size:9.6pt;line-height:1.4}
+.sx .reps{font:600 8.8pt/1 var(--sans);color:var(--clay);float:right;margin-top:3pt}
+.sx .ez{display:grid;grid-template-columns:1fr 1fr;gap:8pt;margin-top:5pt}
+.sx .ez div{font-size:8.9pt;line-height:1.35;border-top:0.6pt solid var(--line);padding-top:4pt}
+.sx .ez b{display:block;font:700 6.8pt/1.2 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:var(--sage);margin-bottom:2pt}
+.eq{display:grid;grid-template-columns:1fr 1fr;gap:10pt 14pt}
+.eq>div{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:10pt 13pt}
+.eq .tg{font:700 7pt/1 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:var(--clay);margin-bottom:4pt}
+.eq h3{margin:0 0 4pt;font-size:13pt}
+.eq p{margin:0 0 5pt;font-size:9.6pt;line-height:1.42}
+.eq .m{font:600 11.5pt/1.3 var(--serif);color:var(--forest);background:var(--soft);border-radius:6pt;padding:6pt 9pt;margin:4pt 0 5pt}
+.lad{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:8pt 0 4pt;align-items:end}
+.lad>div{display:flex;flex-direction:column;align-items:center}
+.lad .bar{height:80pt;width:62%;display:flex;align-items:flex-end;border-bottom:1pt solid #CFC7B6}
+.lad i{display:block;width:100%;background:var(--sage);border-radius:4pt 4pt 0 0}
+.lad>div:last-child i{background:var(--clay)}
+.lad b{font:600 11pt/1.2 var(--serif);color:var(--forest);margin-top:4pt}
+.lad span{font:700 6.6pt/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--sage);text-align:center}
+.tw{display:grid;grid-template-columns:1fr 1fr;gap:14pt}
+.tw>div{background:#fff;border:1pt solid #CFC7B6;border-radius:9pt;padding:10pt 13pt;display:flex;flex-direction:column}
+.tw .top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5pt solid var(--forest);padding-bottom:4pt;margin-bottom:2pt}
+.tw .top h3{margin:0;font-size:14pt}
+.tw .top span{font:700 7pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay)}
+.tw .ck li{font-size:9.3pt;padding:3.6pt 0}
+.cnt3{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin:6pt 0 4pt;border-top:2pt solid var(--forest)}
+.cnt3>div{padding:7pt 7pt 0;border-left:0.6pt solid var(--line);font-size:9pt;line-height:1.35}
+.cnt3>div:first-child{border-left:0}
+.cnt3 b{display:block;font:700 7pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--clay);margin-bottom:3pt}
+.cp{display:grid;grid-template-columns:1.7in 0.95in 0.95in 1fr;gap:0 10pt;align-items:end;border-bottom:0.8pt solid #CFC7B6;height:25pt;padding-bottom:3pt;font-size:9pt}
+.cp.h{border-bottom:1.5pt solid var(--forest);height:auto;padding-bottom:5pt;font:700 7pt/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+.cp .p{color:#A39C8D;font-size:8.4pt}
+.tk2{margin-bottom:12pt}
+.tk2 .wh{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2pt solid var(--forest);padding-bottom:4pt}
+.tk2 .wh b{font:600 17pt/1 var(--serif);color:var(--forest)}
+.tk2 .wh span{font:600 7.6pt/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#8B8577}
+.tk2 .pl{display:grid;grid-template-columns:1fr 1fr;gap:0 18pt}
+.tk2 .fx{height:24pt}
+.tr7{width:100%;border-collapse:collapse;margin:3pt 0 0;font-size:8.6pt}
+.tr7 th{padding:4pt 4pt;font-size:6.6pt;letter-spacing:.07em}
+.tr7 td{height:25pt;vertical-align:middle;border-bottom:0.6pt solid #CFC7B6;border-right:0.6pt solid var(--line);padding:0 4pt}
+.tr7 td:last-child{border-right:0}
+.tr7 td.d{font:700 7.2pt/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);width:0.42in}
+.tk2 .ft{display:flex;align-items:center;gap:12pt;margin-top:6pt}
+.tk2 .ft .lab{margin:0}
+.tk2 .opts{margin:0}
+.sum{display:grid;grid-template-columns:1fr 1fr;gap:0 22pt}
+html.bw .lv tr.ez td,html.bw .lv tr.ts td{background:#fff}
+html.bw .lv tr.gw td{background:#fff;color:#222;border-top:1.4pt solid #222;border-bottom:1.4pt solid #222}
+html.bw .lv tr.gw td span{color:#444}
+html.bw .lvh>div,html.bw .pick>div{background:#fff;border:0.8pt solid #999}
+html.bw .key .a::before,html.bw .key .b::before{background:#fff;border:0.8pt solid #999}
+html.bw .wkg td.on{background:#fff;color:#222;border:1.6pt solid #222}
+html.bw .wkg td.mid{background:#fff;border-color:#999}
+html.bw .dt4>div,html.bw .tst>div,html.bw .sx,html.bw .eq>div,html.bw .tw>div{background:#fff}
+html.bw .sx svg,html.bw .eq .m{background:#fff}
+html.bw .lad i{background:#999}
+</style></head><body><section class="page cover photo fill"><div class="cphoto"></div><div class="cshade"></div><div class="brand" style="position:relative">HikeSupply Co.</div>
+<div class="art bwart"><svg width="440" height="280" viewBox="0 0 440 280" fill="none" stroke="#2C3B2E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M10 270 L130 120 L185 175 L270 50 L430 270"/><path d="M245 86 L270 50 L292 82 L280 78 L270 90 L258 80Z"/>
+<path d="M40 268 C90 250 120 236 150 214 C178 192 200 196 222 160 C238 132 252 110 266 64" stroke-dasharray="2 9"/>
+<path d="M266 64 V30 L292 38 L266 46"/><circle cx="380" cy="60" r="18"/></svg></div>
+<div style="position:relative"><h1>Big Hike Training Plan</h1><p class="sub" style="max-width:6.3in">Twelve weeks from where you are now to your summit day: three starting levels, a plan for flat towns, strength at home, pack weight steps, two test hikes and a summit day plan.</p>
+<div class="meta" style="margin-top:22pt"><span>26 printable pages</span><span>3 starting levels</span><span>Miles and kilometres</span></div></div></section><section class="page fill"><div class="kicker">Start here</div><h2>Twelve weeks to one big day</h2>
+<p class="lead">You picked a hike that scares you a little: a Colorado 14er, a long canyon day, your first 15 miles. This plan gets your legs, lungs and pack ready for it, one week at a time.</p>
+<div class="steps2">
+<div><div class="n">1</div><div><h3>Name your goal</h3><p>Write the hike, its distance, climb and date on page 3. A clear goal is what you train for.</p></div></div>
+<div><div class="n">2</div><div><h3>Find your level</h3><p>Three easy self-tests on page 4 tell you whether to start on plan A, B or C.</p></div></div>
+<div><div class="n">3</div><div><h3>Follow your weeks</h3><p>Your level page (6, 7 or 8) gives the long hike, climbing and pack weight for each week. No hills where you live? Page 9.</p></div></div>
+<div><div class="n">4</div><div><h3>Log it and test it</h3><p>Track every session on pages 18 to 23. Two test hikes (page 15) show you what to fix before the real day.</p></div></div></div>
+<div class="cols" style="margin-top:12pt">
+<div class="box" style="margin:0"><h3 style="margin-top:0">When to start</h3><p style="margin:0">Count back 12 weeks from your hike date and start that Monday. Fewer weeks left? Pick a smaller goal this year, or start at the week of your level that matches what you can already do comfortably. Never skip ahead to catch up.</p></div>
+<div class="box" style="margin:0"><h3 style="margin-top:0">Print tips</h3><p style="margin:0">Print on US Letter or A4 at 100% (or &ldquo;fit to page&rdquo;). The printer-friendly files use much less ink. Print extra tracker pages if you repeat weeks.</p></div></div>
+<div class="warn"><b>Check with your doctor first,</b> especially if you have a heart, lung, joint or blood pressure condition, are pregnant, have not been active for a while, or your goal is at high altitude. The free PAR-Q+ questionnaire (eparmedx.com) is a quick way to check whether you should ask before starting. Stop and get help if you feel chest pain, faintness or unusual shortness of breath.</div>
+<div class="g2" style="margin-top:2pt"><div class="fx">This plan belongs to</div><div class="fx">Week 1 starts on</div></div>
+<div class="lab" style="margin-top:12pt">Why this hike matters to me</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>2</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Your goal</div><h2>Pick your goal hike</h2></div><div class="r">Know the numbers<br>you are training for</div></div>
+<div class="ann"><div class="tt">My goal hike<span>Fill in from the official trail page</span></div>
+<div class="g2"><div class="fx">Trail and route</div><div class="fx">Park or area</div>
+<div class="fx">Date (and backup date)</div><div class="fx">Route type: loop / out and back</div>
+<div class="fx">Distance round trip<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Total climb (gain)<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Highest point<span class=u><b></b>ft / <b></b>m</span></div><div class="fx">Permit, parking or timed entry</div>
+<div class="fx">Hardest part of the route</div><div class="fx">Who is coming</div></div></div>
+<h3>How long will it take?</h3>
+<p style="font-size:10pt;margin:0 0 4pt">A common rule of thumb (Naismith&rsquo;s rule) gives a moving time for fit hikers: <b>1 hour for every 3 miles (5 km), plus 1 hour for every 2,000 ft (600 m) of climbing.</b> Add your breaks, and add more if you are slower, carry a heavy pack, or hike above about 8,000 ft (2,500 m), where most people slow down.</p>
+<div class="g3"><div class="fx">Miles &divide; 3 (or km &divide; 5)<span class=u><b></b>h</span></div><div class="fx">Feet &divide; 2,000 (or m &divide; 600)<span class=u><b></b>h</span></div><div class="fx">Breaks and extra<span class=u><b></b>h</span></div></div>
+<div class="g2" style="margin-top:2pt"><div class="fx">My estimate, car to car<span class=u><b></b>h</span></div><div class="fx">Daylight on that date: sunrise / sunset</div></div>
+<div class="box forest" style="margin-top:12pt"><h3>Your long hike at week 10 is your yardstick</h3><p style="margin:0">By week 10 your test hike should cover roughly two thirds to three quarters of your goal&rsquo;s distance and climb. If your goal is much bigger than the &ldquo;ready for&rdquo; line on your level page, choose a smaller goal this season or add two extra weeks (repeat weeks 9 and 10).</p></div>
+<div class="lab" style="margin-top:6pt">Notes from the trail page, rangers and trip reports</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>3</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Where you are now</div><h2>Three self-tests</h2></div><div class="r">Do them in week 0,<br>on three different days</div></div>
+<p style="font-size:10pt;margin:0 0 8pt">Go at a pace where you can still talk in short sentences. These are not races; they only show where to start. Stop any test if you feel pain, dizziness or chest discomfort.</p>
+<div class="tst">
+<div><div class="n">1</div><h3>The 1-hour walk</h3><p>Walk briskly for 60 minutes on paths or easy trail, in the shoes you will hike in.</p><div class="opts" style="margin:0 0 6pt"><span>Easy</span><span>Hard work</span><span>Could not finish</span></div><div class="fx">Distance<span class=u><b></b>mi / <b></b>km</span></div></div>
+<div><div class="n">2</div><h3>The stair test</h3><p>Climb stairs or a steady hill for 10 minutes without stopping; walk down slowly. One floor is about 10 ft (3 m).</p><div class="opts" style="margin:0 0 6pt"><span>Steady</span><span>Needed stops</span><span>Could not finish</span></div><div class="fx">Climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<div><div class="n">3</div><h3>The loaded walk</h3><p>Walk 30 minutes with a daypack of about 10 lb (4.5 kg), with some hills or stairs if you have them.</p><div class="opts" style="margin:0 0 6pt"><span>Felt fine</span><span>Sore after</span><span>Too heavy</span></div><div class="fx">How my back and feet felt</div></div></div>
+<div class="pick">
+<div><div class="L">A</div><h3>Building up</h3><p>Any test was hard work or not finished, or you have not hiked more than an hour or two in recent months.</p><div class="rd"><b>Week 1 long hike</b>1 hour, about 2.5 mi (4 km)</div></div>
+<div><div class="L">B</div><h3>Regular hiker</h3><p>All three felt fine, and in the last two months you have done a 2 to 3 hour hike with some climbing.</p><div class="rd"><b>Week 1 long hike</b>2 hours, about 4 mi (6.5 km), 800 ft (240 m)</div></div>
+<div><div class="L">C</div><h3>Strong hiker</h3><p>All three were easy, and you already hike 3 hours or more with 1,500 ft (450 m) of climbing most months.</p><div class="rd"><b>Week 1 long hike</b>3 hours, about 6 mi (10 km), 1,500 ft (450 m)</div></div></div>
+<div class="box" style="margin-top:10pt"><h3 style="margin-top:0">Between two levels?</h3><p style="margin:0">Start on the easier one. Moving up a level after the week 6 test hike is easy; recovering from doing too much too soon is not.</p></div>
+<div class="g2"><div class="fx">My level</div><div class="fx">Date of the tests</div></div>
+<div class="lab" style="margin-top:12pt">What the tests told me (weak spots, sore spots, shoes, pack)</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>4</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">How it works</div><h2>Four kinds of training days</h2></div><div class="r">Move days around,<br>keep the order</div></div>
+<div class="dt4">
+<div><div class="tg">Once a week</div><h3>The long hike</h3><p>The heart of the plan. It grows a little most weeks, on real trail where you can, with the pack weight on your level page. Hold a pace you could keep all day.</p></div>
+<div><div class="tg">Once a week</div><h3>Hill or stair day</h3><p>Steady climbing for the minutes on your level page: a hill, stairs or an incline treadmill. Walk down slowly; going down trains your legs for the descent.</p></div>
+<div><div class="tg">Twice a week</div><h3>Strength at home</h3><p>Eight moves on pages 10 and 11, about 25 to 35 minutes. Strong legs, hips and middle climb better and keep your knees happier on the way down.</p></div>
+<div><div class="tg">As listed</div><h3>Easy days and rest</h3><p>Easy walks keep you moving without adding strain. Rest days are where you actually get fitter. Keep at least one full rest day a week.</p></div></div>
+<h3 style="margin-top:12pt">A typical week</h3>
+<table class="wkg"><colgroup><col style="width:0.62in"><col><col><col><col><col><col><col></colgroup><tr><th>Level</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr><tr><td class="lvl">A<span>4 days</span></td><td class="r">Rest</td><td class="mid">Strength</td><td class="mid">Hill or stairs</td><td class="mid">Strength</td><td class="r">Rest</td><td class="on">Long hike</td><td class="">Easy walk or rest</td></tr><tr><td class="lvl">B<span>5 days</span></td><td class="r">Rest</td><td class="mid">Strength</td><td class="mid">Hill or stairs</td><td class="">Easy walk 40 min</td><td class="mid">Strength</td><td class="on">Long hike</td><td class="r">Rest</td></tr><tr><td class="lvl">C<span>5 to 6 days</span></td><td class="r">Rest</td><td class="mid">Strength</td><td class="mid">Hill or stairs</td><td class="">Easy walk 45 to 60 min</td><td class="mid">Strength</td><td class="on">Long hike</td><td class="">Easy walk or rest</td></tr></table>
+<div class="cols" style="margin-top:8pt">
+<div><h3 style="margin-top:2pt">Easier weeks</h3><p style="font-size:10pt">Weeks 4 and 8 are shorter on purpose so your body can catch up. Keep them easy even if you feel great.</p></div>
+<div><h3 style="margin-top:2pt">Listen to your body</h3><p style="font-size:10pt">Normal muscle soreness fades in a day or two. Sharp pain, joint pain, swelling or a limp means stop and rest; see a doctor or physical therapist if it does not clearly improve within a few days.</p></div></div>
+<div class="box" style="margin-top:2pt"><h3 style="margin-top:0">Missed days?</h3><p style="margin:0">Missed one session: just carry on. Missed a week or were ill: repeat the last week you finished before moving on. Never double up to catch up.</p></div><div class="folio"><span>Big Hike Training Plan</span><span>5</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Plan A</div><h2>Level A: Building up</h2></div><div class="r">Your 12 weeks,<br>week by week</div></div>
+<div class="lvh"><div><b>Start here if</b>1 hour walks are still work, or you have not hiked much lately.</div><div><b>Ready for</b>Goal hikes up to about 9 to 10 mi (15 km) with 2,500 to 3,000 ft (750 to 900 m) of climbing.</div></div>
+<table class="lv"><colgroup><col style="width:0.42in"><col style="width:1.55in"><col style="width:1.3in"><col style="width:0.95in"><col style="width:1.05in"><col><col style="width:0.3in"></colgroup><tr><th>Wk</th><th>Focus</th><th>Long hike</th><th>Climb on<br>long hike</th><th>Hill or<br>stair day</th><th>Pack<br>weight</th><th></th></tr><tr class=""><td class="w">1</td><td class="f">Start<span>Learn the moves</span></td><td class="u">1 h<span>2.5 mi / 4 km</span></td><td class="u">300 ft<span>90 m</span></td><td>10 min</td><td class="u">5 lb<span>2.3 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">2</td><td class="f">Build</td><td class="u">1 h 15<span>3 mi / 4.8 km</span></td><td class="u">400 ft<span>120 m</span></td><td>12 min</td><td class="u">5 lb<span>2.3 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">3</td><td class="f">Build<span>Add a little pack weight</span></td><td class="u">1 h 30<span>3.5 mi / 5.6 km</span></td><td class="u">600 ft<span>180 m</span></td><td>15 min</td><td class="u">8 lb<span>3.6 kg</span></td><td class="k"><i></i></td></tr><tr class="ez"><td class="w">4</td><td class="f">Easier<span>Recover and absorb</span></td><td class="u">1 h<span>3 mi / 4.8 km</span></td><td class="u">400 ft<span>120 m</span></td><td>10 min</td><td class="u">8 lb<span>3.6 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">5</td><td class="f">Build</td><td class="u">1 h 45<span>4 mi / 6.4 km</span></td><td class="u">800 ft<span>240 m</span></td><td>18 min</td><td class="u">10 lb<span>4.5 kg</span></td><td class="k"><i></i></td></tr><tr class="ts"><td class="w">6</td><td class="f">Test hike 1<span>Page 15</span></td><td class="u">2 h 30<span>5 mi / 8 km</span></td><td class="u">1,200 ft<span>370 m</span></td><td>12 min easy</td><td class="u">10 lb<span>4.5 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">7</td><td class="f">Build</td><td class="u">2 h 30<span>5.5 mi / 8.8 km</span></td><td class="u">1,300 ft<span>400 m</span></td><td>20 min</td><td class="u">12 lb<span>5.4 kg</span></td><td class="k"><i></i></td></tr><tr class="ez"><td class="w">8</td><td class="f">Easier<span>Recover and absorb</span></td><td class="u">1 h 45<span>4 mi / 6.4 km</span></td><td class="u">900 ft<span>270 m</span></td><td>15 min</td><td class="u">12 lb<span>5.4 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">9</td><td class="f">Peak<span>Biggest training week</span></td><td class="u">3 h<span>6.5 mi / 10 km</span></td><td class="u">1,700 ft<span>520 m</span></td><td>25 min</td><td class="u">14 lb<span>6.4 kg</span></td><td class="k"><i></i></td></tr><tr class="ts"><td class="w">10</td><td class="f">Test hike 2<span>Full dress rehearsal</span></td><td class="u">4 h<span>8 mi / 13 km</span></td><td class="u">2,200 ft<span>670 m</span></td><td>12 min easy</td><td class="u">Big-day pack<span>everything you will carry</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">11</td><td class="f">Last long<span>Shorter, still steady</span></td><td class="u">3 h<span>6 mi / 10 km</span></td><td class="u">1,500 ft<span>460 m</span></td><td>20 min</td><td class="u">Big-day pack<span>everything you will carry</span></td><td class="k"><i></i></td></tr><tr class="gw"><td class="w">12</td><td class="f">Taper and go<span>Page 16</span></td><td colspan="4">Short easy sessions early in the week, rest, then <b>your goal hike</b>.</td><td class="k"><i></i></td></tr></table>
+<div class="key"><span class="a">Easier week</span><span class="b">Test hike</span><span class="c">Goal week</span></div>
+<p class="small" style="margin-top:6pt">Times are a guide for the whole hike, breaks included. Distance and climb matter more than the clock: if your trail is slower, keep the distance and climb and let the time run longer. Strength days follow page 11. If a week felt too hard, repeat it before moving on.</p>
+<div class="lab" style="margin-top:4pt">My changes to this plan</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>6</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Plan B</div><h2>Level B: Regular hiker</h2></div><div class="r">Your 12 weeks,<br>week by week</div></div>
+<div class="lvh"><div><b>Start here if</b>You already do 2 to 3 hour hikes with some climbing.</div><div><b>Ready for</b>Goal hikes of about 12 to 14 mi (19 to 23 km) or 3,500 to 4,500 ft (1,050 to 1,350 m) of climbing, like many standard Colorado 14er routes.</div></div>
+<table class="lv"><colgroup><col style="width:0.42in"><col style="width:1.55in"><col style="width:1.3in"><col style="width:0.95in"><col style="width:1.05in"><col><col style="width:0.3in"></colgroup><tr><th>Wk</th><th>Focus</th><th>Long hike</th><th>Climb on<br>long hike</th><th>Hill or<br>stair day</th><th>Pack<br>weight</th><th></th></tr><tr class=""><td class="w">1</td><td class="f">Start<span>Learn the moves</span></td><td class="u">2 h<span>4 mi / 6.4 km</span></td><td class="u">800 ft<span>240 m</span></td><td>15 min</td><td class="u">8 lb<span>3.6 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">2</td><td class="f">Build</td><td class="u">2 h 15<span>4.5 mi / 7.2 km</span></td><td class="u">1,000 ft<span>300 m</span></td><td>18 min</td><td class="u">10 lb<span>4.5 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">3</td><td class="f">Build</td><td class="u">2 h 30<span>5 mi / 8 km</span></td><td class="u">1,200 ft<span>370 m</span></td><td>20 min</td><td class="u">12 lb<span>5.4 kg</span></td><td class="k"><i></i></td></tr><tr class="ez"><td class="w">4</td><td class="f">Easier<span>Recover and absorb</span></td><td class="u">1 h 45<span>4 mi / 6.4 km</span></td><td class="u">800 ft<span>240 m</span></td><td>15 min</td><td class="u">12 lb<span>5.4 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">5</td><td class="f">Build</td><td class="u">3 h<span>6.5 mi / 10 km</span></td><td class="u">1,600 ft<span>490 m</span></td><td>25 min</td><td class="u">14 lb<span>6.4 kg</span></td><td class="k"><i></i></td></tr><tr class="ts"><td class="w">6</td><td class="f">Test hike 1<span>Page 15</span></td><td class="u">4 h<span>8 mi / 13 km</span></td><td class="u">2,200 ft<span>670 m</span></td><td>15 min easy</td><td class="u">14 lb<span>6.4 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">7</td><td class="f">Build</td><td class="u">3 h 30<span>7.5 mi / 12 km</span></td><td class="u">2,200 ft<span>670 m</span></td><td>30 min</td><td class="u">16 lb<span>7.3 kg</span></td><td class="k"><i></i></td></tr><tr class="ez"><td class="w">8</td><td class="f">Easier<span>Recover and absorb</span></td><td class="u">2 h 30<span>5 mi / 8 km</span></td><td class="u">1,300 ft<span>400 m</span></td><td>20 min</td><td class="u">16 lb<span>7.3 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">9</td><td class="f">Peak<span>Biggest training week</span></td><td class="u">4 h 30<span>9.5 mi / 15 km</span></td><td class="u">3,000 ft<span>910 m</span></td><td>35 min</td><td class="u">18 lb<span>8.2 kg</span></td><td class="k"><i></i></td></tr><tr class="ts"><td class="w">10</td><td class="f">Test hike 2<span>Full dress rehearsal</span></td><td class="u">6 h<span>11 mi / 18 km</span></td><td class="u">3,500 ft<span>1,070 m</span></td><td>15 min easy</td><td class="u">Big-day pack<span>everything you will carry</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">11</td><td class="f">Last long<span>Shorter, still steady</span></td><td class="u">4 h<span>8 mi / 13 km</span></td><td class="u">2,200 ft<span>670 m</span></td><td>25 min</td><td class="u">Big-day pack<span>everything you will carry</span></td><td class="k"><i></i></td></tr><tr class="gw"><td class="w">12</td><td class="f">Taper and go<span>Page 16</span></td><td colspan="4">Short easy sessions early in the week, rest, then <b>your goal hike</b>.</td><td class="k"><i></i></td></tr></table>
+<div class="key"><span class="a">Easier week</span><span class="b">Test hike</span><span class="c">Goal week</span></div>
+<p class="small" style="margin-top:6pt">Times are a guide for the whole hike, breaks included. Distance and climb matter more than the clock: if your trail is slower, keep the distance and climb and let the time run longer. Strength days follow page 11. If a week felt too hard, repeat it before moving on.</p>
+<div class="lab" style="margin-top:4pt">My changes to this plan</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>7</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Plan C</div><h2>Level C: Strong hiker</h2></div><div class="r">Your 12 weeks,<br>week by week</div></div>
+<div class="lvh"><div><b>Start here if</b>You already hike 3 hours or more with real climbing most months.</div><div><b>Ready for</b>Goal hikes of 15 to 20 mi (24 to 32 km) or 5,000 ft (1,500 m) and more of climbing: long canyon days and big summits.</div></div>
+<table class="lv"><colgroup><col style="width:0.42in"><col style="width:1.55in"><col style="width:1.3in"><col style="width:0.95in"><col style="width:1.05in"><col><col style="width:0.3in"></colgroup><tr><th>Wk</th><th>Focus</th><th>Long hike</th><th>Climb on<br>long hike</th><th>Hill or<br>stair day</th><th>Pack<br>weight</th><th></th></tr><tr class=""><td class="w">1</td><td class="f">Start<span>Learn the moves</span></td><td class="u">3 h<span>6 mi / 10 km</span></td><td class="u">1,500 ft<span>460 m</span></td><td>25 min</td><td class="u">12 lb<span>5.4 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">2</td><td class="f">Build</td><td class="u">3 h 30<span>7 mi / 11 km</span></td><td class="u">1,800 ft<span>550 m</span></td><td>30 min</td><td class="u">14 lb<span>6.4 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">3</td><td class="f">Build</td><td class="u">4 h<span>8 mi / 13 km</span></td><td class="u">2,200 ft<span>670 m</span></td><td>35 min</td><td class="u">16 lb<span>7.3 kg</span></td><td class="k"><i></i></td></tr><tr class="ez"><td class="w">4</td><td class="f">Easier<span>Recover and absorb</span></td><td class="u">3 h<span>6 mi / 10 km</span></td><td class="u">1,500 ft<span>460 m</span></td><td>25 min</td><td class="u">16 lb<span>7.3 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">5</td><td class="f">Build</td><td class="u">4 h 30<span>9.5 mi / 15 km</span></td><td class="u">2,800 ft<span>850 m</span></td><td>40 min</td><td class="u">18 lb<span>8.2 kg</span></td><td class="k"><i></i></td></tr><tr class="ts"><td class="w">6</td><td class="f">Test hike 1<span>Page 15</span></td><td class="u">6 h<span>12 mi / 19 km</span></td><td class="u">3,500 ft<span>1,070 m</span></td><td>20 min easy</td><td class="u">18 lb<span>8.2 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">7</td><td class="f">Build</td><td class="u">5 h<span>11 mi / 18 km</span></td><td class="u">3,500 ft<span>1,070 m</span></td><td>45 min</td><td class="u">20 lb<span>9.1 kg</span></td><td class="k"><i></i></td></tr><tr class="ez"><td class="w">8</td><td class="f">Easier<span>Recover and absorb</span></td><td class="u">3 h 30<span>7 mi / 11 km</span></td><td class="u">2,000 ft<span>610 m</span></td><td>30 min</td><td class="u">20 lb<span>9.1 kg</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">9</td><td class="f">Peak<span>Biggest training week</span></td><td class="u">6 h<span>13 mi / 21 km</span></td><td class="u">4,200 ft<span>1,280 m</span></td><td>45 min</td><td class="u">20 lb<span>9.1 kg</span></td><td class="k"><i></i></td></tr><tr class="ts"><td class="w">10</td><td class="f">Test hike 2<span>Full dress rehearsal</span></td><td class="u">7 to 8 h<span>15 mi / 24 km</span></td><td class="u">5,000 ft<span>1,520 m</span></td><td>20 min easy</td><td class="u">Big-day pack<span>everything you will carry</span></td><td class="k"><i></i></td></tr><tr class=""><td class="w">11</td><td class="f">Last long<span>Shorter, still steady</span></td><td class="u">4 h 30<span>9 mi / 14 km</span></td><td class="u">2,800 ft<span>850 m</span></td><td>30 min</td><td class="u">Big-day pack<span>everything you will carry</span></td><td class="k"><i></i></td></tr><tr class="gw"><td class="w">12</td><td class="f">Taper and go<span>Page 16</span></td><td colspan="4">Short easy sessions early in the week, rest, then <b>your goal hike</b>.</td><td class="k"><i></i></td></tr></table>
+<div class="key"><span class="a">Easier week</span><span class="b">Test hike</span><span class="c">Goal week</span></div>
+<p class="small" style="margin-top:6pt">Times are a guide for the whole hike, breaks included. Distance and climb matter more than the clock: if your trail is slower, keep the distance and climb and let the time run longer. Strength days follow page 11. If a week felt too hard, repeat it before moving on.</p>
+<div class="lab" style="margin-top:4pt">My changes to this plan</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>8</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Flat town?</div><h2>No hills nearby</h2></div><div class="r">Same climb,<br>different places</div></div>
+<p style="font-size:10.2pt;margin:0 0 8pt">You can train for a mountain from a flat town. What matters is the total climb, so turn the &ldquo;climb&rdquo; on your level page into stairs, incline or repeats with these simple sums.</p>
+<div class="eq">
+<div><div class="tg">Stairs</div><h3>Floors to feet</h3><p>One floor of a building is roughly 10 ft (3 m) of climb. Office stairs, a parking garage or stadium steps all work; ask before you use private ones.</p><div class="m">1,000 ft (300 m) &asymp; 100 floors</div><p class="small" style="margin:0">Walk down slowly, or take the elevator down on hard days to spare your knees early in the plan.</p></div>
+<div><div class="tg">Treadmill</div><h3>Incline to climb</h3><p>Climb = distance &times; incline. Walk at a pace you can talk at and hold the rails only lightly, if at all.</p><div class="m">1 mi at 10% &asymp; 528 ft (161 m)<br>1 mi at 15% &asymp; 792 ft (241 m)<br>1 km at 10% &asymp; 100 m</div><p class="small" style="margin:0">Most treadmills cannot go downhill, so add stairs down once a week.</p></div>
+<div><div class="tg">Hill repeats</div><h3>One small hill, many times</h3><p>A short steep hill, a levee, a bridge or a landfill park: walk up steadily, walk down slowly, repeat. Map apps and hiking apps show the height.</p><div class="m">75 ft hill &times; 10 repeats = 750 ft (230 m)</div></div>
+<div><div class="tg">Step-ups</div><h3>A step at home</h3><p>A sturdy step or bench with your pack on. Change the leading leg every minute. Good for bad-weather days.</p><div class="m">12 in (30 cm) step &times; 100 step-ups = 100 ft (30 m)</div></div></div>
+<h3 style="margin-top:12pt">My flat-town climb calculator</h3>
+<div class="g2"><div class="fx">My hill, stairs or ramp</div><div class="fx">Height of one climb<span class=u><b></b>ft / <b></b>m</span></div>
+<div class="fx">Climb this week (level page)<span class=u><b></b>ft / <b></b>m</span></div><div class="fx">Repeats needed (climb &divide; height)</div></div>
+<div class="box forest" style="margin-top:12pt"><h3>Still get on real trail</h3><p style="margin:0">Uneven ground, rocks and roots train your ankles in ways stairs cannot. Try to do the two test hikes (weeks 6 and 10) on real trail with real climbing, even if it means a drive.</p></div>
+<div class="lab" style="margin-top:4pt">My training spots: stairs, hills, trails within an hour</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>9</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Strength at home</div><h2>Eight moves for big climbs, part 1</h2></div><div class="r">Twice a week,<br>25 to 35 minutes</div></div>
+<p style="font-size:10pt;margin:0 0 8pt">Warm up first with 5 minutes of easy walking or marching. Do all eight moves in a row, then rest 1 to 2 minutes: that is one round. Page 11 says how many rounds each week. Move slowly and with control.</p>
+<div class="sx"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M6 92 H94" stroke="#A39C8D" stroke-width="1.6"/><rect x="52" y="74" width="40" height="18" rx="2" fill="#DCD5C7" stroke="#A39C8D" stroke-width="1.6"/><path d="M44 50 L42 70 L36 91" stroke="#8A9A7E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 21 L50 34 L54 46" stroke="#8A9A7E" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 21 L44 50" stroke="#2C3B2E" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 50 L60 56 L64 74" stroke="#2C3B2E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 21 L38 34 L36 48" stroke="#2C3B2E" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="12" r="6.2" fill="#2C3B2E"/></svg><div><span class="reps">8 to 12 each leg</span><h3>Step-ups</h3><p>A sturdy step or stair, about 8 to 16 in (20 to 40 cm) high. Whole foot on the step, press through the heel and stand tall, then step down slowly. Finish one leg, then switch.</p><div class="ez"><div><b>Easier</b>A lower step; hold a rail.</div><div><b>Harder</b>A higher step, or wear your loaded pack.</div></div></div></div>
+<div class="sx"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M6 92 H94" stroke="#A39C8D" stroke-width="1.6"/><rect x="18" y="70" width="40" height="22" rx="2" fill="#DCD5C7" stroke="#A39C8D" stroke-width="1.6"/><path d="M82 62 V84 M78 79 L82 84 L86 79" stroke="#B85C38" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M43 46 L56 58 L66 82" stroke="#8A9A7E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 18 L48 31 L56 40" stroke="#8A9A7E" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 18 L43 46" stroke="#2C3B2E" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M43 46 L46 58 L42 70" stroke="#2C3B2E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M42 18 L36 31 L30 42" stroke="#2C3B2E" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="42" cy="9" r="6.2" fill="#2C3B2E"/></svg><div><span class="reps">6 to 10 each leg</span><h3>Slow step-downs</h3><p>Stand on the step on one leg. Bend that knee and lower the other heel slowly toward the floor for a count of three, then stand back up. Trains the brakes you use on every descent.</p><div class="ez"><div><b>Easier</b>A low step, and only part of the way.</div><div><b>Harder</b>A higher step, or hold a light weight.</div></div></div></div>
+<div class="sx"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M6 92 H94" stroke="#A39C8D" stroke-width="1.6"/><path d="M48 56 L64 84 L80 91" stroke="#8A9A7E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 27 L52 42 L50 56" stroke="#8A9A7E" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 27 L48 56" stroke="#2C3B2E" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 56 L32 66 L30 91" stroke="#2C3B2E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 27 L41 42 L44 56" stroke="#2C3B2E" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="18" r="6.2" fill="#2C3B2E"/></svg><div><span class="reps">8 to 12 each leg</span><h3>Split squats</h3><p>One foot forward, one back, both feet staying put. Bend both knees until the back knee is a few inches above the floor, then push up. Keep the front knee in line with your toes.</p><div class="ez"><div><b>Easier</b>Hold a chair; go only part way down.</div><div><b>Harder</b>Back foot on a low step, or wear your pack.</div></div></div></div>
+<div class="sx"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M6 92 H94" stroke="#A39C8D" stroke-width="1.6"/><path d="M8 40 V92 M8 64 H30 V92" stroke="#A39C8D" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 60 L60 64 L61 91" stroke="#8A9A7E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 36 L64 42 L78 41" stroke="#8A9A7E" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 36 L34 60" stroke="#2C3B2E" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 60 L58 62 L58 91" stroke="#2C3B2E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 36 L66 40 L80 38" stroke="#2C3B2E" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="54" cy="28" r="6.2" fill="#2C3B2E"/></svg><div><span class="reps">10 to 15</span><h3>Squat to chair</h3><p>Feet hip-width apart in front of a sturdy chair. Push your hips back and bend your knees until you touch the seat lightly, then stand. Chest up, knees over toes.</p><div class="ez"><div><b>Easier</b>A cushion on the seat; help with your hands.</div><div><b>Harder</b>Lower for a slow count of three, or hold a water jug.</div></div></div></div>
+<div class="box forest" style="margin-top:4pt"><h3>Cool down after every session</h3><p style="margin:0">Walk easily for a few minutes, then stretch your calves, the front and back of your thighs and your hips gently, about 20 to 30 seconds each side. No bouncing, no pain.</p></div><div class="folio"><span>Big Hike Training Plan</span><span>10</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Strength at home</div><h2>Eight moves for big climbs, part 2</h2></div><div class="r">Form beats speed</div></div>
+<div class="sx"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M6 92 H94" stroke="#A39C8D" stroke-width="1.6"/><path d="M78 34 V92 M78 62 H92 V92" stroke="#A39C8D" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M51 86 L56 91 M54 86 L59 91" stroke="#2C3B2E" stroke-width="3.4" stroke-linecap="round"/><path d="M30 82 V62 M26 67 L30 62 L34 67" stroke="#B85C38" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 50 L52 70 L54 86" stroke="#8A9A7E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 20 L62 36 L74 40" stroke="#8A9A7E" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 20 L50 50" stroke="#2C3B2E" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 50 L49 70 L51 86" stroke="#2C3B2E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 20 L60 34 L74 38" stroke="#2C3B2E" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="11" r="6.2" fill="#2C3B2E"/></svg><div><span class="reps">12 to 20</span><h3>Calf raises</h3><p>Hold a counter. Rise onto the balls of your feet as high as you can, pause, then lower slowly. Strong calves help on long climbs and keep ankles steady.</p><div class="ez"><div><b>Easier</b>Smaller lifts, both hands on the counter.</div><div><b>Harder</b>One leg at a time, or heels dropping off a stair edge.</div></div></div></div>
+<div class="sx"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M6 92 H94" stroke="#A39C8D" stroke-width="1.6"/><path d="M52 86 V58 M48 63 L52 58 L56 63" stroke="#B85C38" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 70 L72 66 L80 90" stroke="#8A9A7E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 86 L52 70" stroke="#2C3B2E" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 70 L70 64 L76 90" stroke="#2C3B2E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 86 L30 90 L42 90" stroke="#2C3B2E" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="84" r="6.2" fill="#2C3B2E"/></svg><div><span class="reps">10 to 15</span><h3>Glute bridge</h3><p>On your back, knees bent, feet flat. Squeeze your seat and lift your hips until shoulders, hips and knees are in a line. Hold two seconds, lower slowly.</p><div class="ez"><div><b>Easier</b>A smaller lift; rest between reps.</div><div><b>Harder</b>Hold five seconds, or lift on one leg.</div></div></div></div>
+<div class="sx"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M6 90 H94" stroke="#A39C8D" stroke-width="1.6"/><path d="M56 71 L72 79 L90 88" stroke="#8A9A7E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 63 L56 71" stroke="#2C3B2E" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M56 71 L72 78 L90 86" stroke="#2C3B2E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 63 L24 88 L36 88" stroke="#2C3B2E" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="58" r="6.2" fill="#2C3B2E"/></svg><div><span class="reps">20 to 45 sec</span><h3>Forearm plank</h3><p>Elbows under shoulders, legs straight, a straight line from head to heels. Breathe normally. A strong middle carries a pack better.</p><div class="ez"><div><b>Easier</b>Knees down, or hands on a counter.</div><div><b>Harder</b>Hold longer, or lift one foot at a time.</div></div></div></div>
+<div class="sx"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M6 92 H94" stroke="#A39C8D" stroke-width="1.6"/><rect x="38" y="55" width="15" height="17" rx="3" fill="#DCD5C7" stroke="#A39C8D" stroke-width="1.8"/><path d="M42 55 Q45.5 50 49 55" stroke="#A39C8D" stroke-width="1.8" fill="none"/><path d="M50 53 L46 72 L38 90" stroke="#8A9A7E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 23 L57 38 L62 50" stroke="#8A9A7E" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 23 L50 53" stroke="#2C3B2E" stroke-width="4.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 53 L56 71 L62 90" stroke="#2C3B2E" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 23 L47 38 L46 55" stroke="#2C3B2E" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="14" r="6.2" fill="#2C3B2E"/></svg><div><span class="reps">30 to 60 sec each side</span><h3>Suitcase carry</h3><p>Hold a heavy bag, jug or kettlebell in one hand and walk tall without leaning. Switch hands. Trains your middle and grip for a loaded pack.</p><div class="ez"><div><b>Easier</b>A lighter bag, shorter walks.</div><div><b>Harder</b>A heavier bag, or walk up and down stairs.</div></div></div></div>
+<table style="margin:4pt 0 0"><tr><th>Weeks</th><th>Rounds</th><th>How</th></tr><tr><td><b>1 to 3</b></td><td>2 rounds</td><td>10 reps, learn the form</td></tr><tr><td><b>4</b></td><td>1 to 2 rounds</td><td>easy, form only</td></tr><tr><td><b>5 to 7</b></td><td>2 to 3 rounds</td><td>12 reps</td></tr><tr><td><b>8</b></td><td>2 rounds</td><td>easy</td></tr><tr><td><b>9 to 11</b></td><td>3 rounds</td><td>12 reps, harder versions that feel good</td></tr><tr><td><b>12</b></td><td>1 round</td><td>light, early in the week only</td></tr></table>
+<p class="small" style="margin:4pt 0 0">If a move hurts a joint, use the easier version or skip it that day. Pain that keeps coming back: ask a doctor or physical therapist.</p><div class="folio"><span>Big Hike Training Plan</span><span>11</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Pack weight</div><h2>Add weight in small steps</h2></div><div class="r">Start light,<br>end at the real thing</div></div>
+<p class="lead">Your legs, hips and shoulders need time to get used to a pack. Add about 2 to 3 lb (1 kg) at a time, only when the last weight felt easy, and stop at what your big day really needs.</p>
+<div class="lad"><div><div class="bar"><i style="height:21.0pt"></i></div><b>5 lb</b><span>2.3 kg<br>Start</span></div><div><div class="bar"><i style="height:33.6pt"></i></div><b>8 lb</b><span>3.6 kg<br>Step 2</span></div><div><div class="bar"><i style="height:42.0pt"></i></div><b>10 lb</b><span>4.5 kg<br>Step 3</span></div><div><div class="bar"><i style="height:50.400000000000006pt"></i></div><b>12 lb</b><span>5.4 kg<br>Step 4</span></div><div><div class="bar"><i style="height:58.800000000000004pt"></i></div><b>14 lb</b><span>6.4 kg<br>Step 5</span></div><div><div class="bar"><i style="height:75.60000000000001pt"></i></div><b>18 lb</b><span>8.2 kg<br>Big day</span></div></div>
+<p class="small" style="margin:0 0 6pt;text-align:center">An example ladder only. Your level page gives your own steps; never train heavier than your big-day pack.</p>
+<div class="cols">
+<div><h3>Easy ways to add weight</h3><ul class="ck"><li>Water bottles: 1 litre weighs about 2.2 lb (1 kg), and you can pour it out at the top to spare your knees on the way down</li><li>Bags of rice or sand in a stuff sack, high and close to your back</li><li>The real gear you will carry on the day, as soon as you have it</li></ul></div>
+<div><h3>Fit it right</h3><ul class="ck"><li>Hip belt on your hip bones, carrying most of the weight</li><li>Shoulder straps snug, not digging in</li><li>Heavy items close to your back, between your shoulder blades</li><li>Hot spots on hips or shoulders: adjust now, not on the big day</li></ul></div></div>
+<h3>Weigh my big-day pack</h3>
+<p style="font-size:9.8pt;margin:0 0 2pt">Stand on a bathroom scale with and without the full pack, food and water in it. The difference is your pack weight.</p>
+<div class="g3"><div class="fx">Me + pack<span class=u><b></b>lb / <b></b>kg</span></div><div class="fx">Me<span class=u><b></b>lb / <b></b>kg</span></div><div class="fx">Pack<span class=u><b></b>lb / <b></b>kg</span></div></div>
+<div class="lab" style="margin-top:12pt">Heavy things I could leave or swap</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>12</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Altitude</div><h2>Altitude basics for high goals</h2></div><div class="r">Above about<br>8,000 ft / 2,500 m</div></div>
+<p style="font-size:10.2pt;margin:0 0 6pt">Many big goals, like Colorado&rsquo;s 14ers, top out where the air holds much less oxygen. Altitude illness can affect anyone above about 8,000 ft (2,500 m), and being fit does not protect you. This page sums up the advice of the CDC; read their page and ask your doctor if your goal is high.</p>
+<div class="sig">
+<div><h3>Mild: acute mountain sickness</h3><p style="margin:0 0 3pt;font-size:9.6pt">A headache plus one or more of:</p><ul><li>Tiredness or weakness</li><li>Nausea or poor appetite</li><li>Dizziness</li><li>Poor sleep</li></ul></div>
+<div><h3>What to do</h3><ul><li>Slow down and rest; drink and eat</li><li>Do not go higher until it is gone</li><li>If it gets worse, go down</li><li>Going down even 1,000 ft (300 m) or more often helps</li></ul></div>
+<div><h3>Danger signs: go down now</h3><ul><li>Confusion, odd behaviour</li><li>Stumbling, loss of balance</li><li>Breathless even at rest, cough, chest tightness</li><li>Very drowsy or hard to wake</li></ul></div></div>
+<div class="warn" style="margin-top:12pt"><b>Danger signs are an emergency.</b> Get the person down right away with someone staying beside them, and call 911 (US and Canada) or the park. Never let them go down alone.</div>
+<div class="cols" style="margin-top:4pt">
+<div><h3>Before the hike</h3><ul class="ck"><li>Coming from low elevation? A night or two at a moderate elevation first can help your body start to adjust</li><li>Had altitude illness before? Ask your doctor about it before the trip</li><li>Skip alcohol the first couple of days up high</li></ul></div>
+<div><h3>On the day</h3><ul class="ck"><li>Go slower than at home; a steady pace beats rests every few minutes</li><li>Drink and snack regularly, even if you are not hungry</li><li>Sun and wind are stronger: sunscreen, sunglasses, a warm layer</li><li>Your turnaround time still applies (page 17)</li></ul></div></div>
+<div class="lab" style="margin-top:6pt">My notes: where I will sleep the nights before, how high the goal goes</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>13</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Fuel</div><h2>Food and water on long days</h2></div><div class="r">Practise on every<br>long hike</div></div>
+<p class="lead">Long training hikes are where you find out what your body likes. On the big day, eat and drink only things you have tried.</p>
+<div class="two">
+<div><div class="tag">Water</div><h3>Drink little and often</h3><p>A common starting point is about half a litre (17 oz) per hour in mild weather, and more in heat, wind and at altitude. On each long hike note how much you drank and whether you finished thirsty, then adjust. Know where you can refill, and carry a way to treat water.</p></div>
+<div><div class="tag">Food</div><h3>A small snack every hour</h3><p>On hikes longer than about 90 minutes, eat a little every 45 to 60 minutes rather than one big lunch. Mix easy carbs (dried fruit, bars, crackers, sandwiches) with something salty. Cold, heat and altitude can kill your appetite, so pack foods you enjoy.</p></div>
+<div><div class="tag">Balance</div><h3>Water and salt together</h3><p>Drinking lots of plain water while eating little can also be dangerous on long, hot days. Rangers at the Grand Canyon advise eating salty snacks along with your water. On hot hikes, an electrolyte drink mix you have tested helps.</p></div>
+<div><div class="tag">Big day</div><h3>No surprises</h3><p>Same breakfast as on your test hikes, at the same time before starting. Pack a little more food than you think you need. Keep a snack in a hip-belt pocket so you do not have to stop to dig.</p></div></div>
+<div class="g2" style="margin-top:10pt"><div class="fx">Breakfast that works</div><div class="fx">Water per hour<span class=u><b></b>oz / <b></b>L</span></div>
+<div class="fx">Snacks that work</div><div class="fx">Water at the start<span class=u><b></b>oz / <b></b>L</span></div>
+<div class="fx">Snacks that did not work</div><div class="fx">Where I can refill on the route</div></div>
+<div class="lab" style="margin-top:12pt">Food and water notes from my long hikes</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>14</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Test hikes</div><h2>Two test hikes</h2></div><div class="r">Week 6 and week 10</div></div>
+<p style="font-size:10.2pt;margin:0 0 8pt">Each test hike is a long hike with a job: find what to fix while there is still time. Do it on real trail, with as much climbing as you can find.</p>
+<div class="tw">
+<div><div class="top"><h3>Test hike 1</h3><span>Week 6</span></div><ul class="ck"><li>Same shoes and socks as the big day</li><li>Pack at the weight on your level page</li><li>Note your pace on climbs and descents</li><li>Eat and drink on your schedule</li><li>Any hot spots on feet, hips, shoulders?</li><li>How did your legs feel the next day?</li></ul>
+<div style="margin-top:6pt"><div class="fx">Date and trail</div><div class="fx">Distance<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<div class="lab">What I will change</div><div class="wl"></div><div class="wl"></div><div class="wl"></div>
+<div class="lab">Move level?</div><div class="opts" style="margin:0"><span>Stay</span><span>Step up a level</span><span>Repeat a week</span></div></div>
+<div><div class="top"><h3>Test hike 2</h3><span>Week 10</span></div><ul class="ck"><li>Everything you will carry, packed as on the day</li><li>Start at the same time of day as your goal hike</li><li>Practise your turnaround time rule</li><li>Your full big-day food and water</li><li>Layers on and off at the right time</li><li>Poles, headlamp, map: use each once</li></ul>
+<div style="margin-top:6pt"><div class="fx">Date and trail</div><div class="fx">Distance<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<div class="lab">What I will change</div><div class="wl"></div><div class="wl"></div><div class="wl"></div>
+<div class="lab">Ready for the goal?</div><div class="opts" style="margin:0"><span>Yes</span><span>Smaller goal</span><span>Two more weeks</span></div></div></div>
+<div class="box" style="margin-top:12pt"><h3 style="margin-top:0">How to read the result</h3><p style="margin:0">If you finished tired but steady and felt fine the next day, you are on track. If you struggled on the climbs, add hill-day minutes. If your legs fell apart on the way down, add slow step-downs and stairs down. If the next day was hard, keep the next week easier.</p></div>
+<div class="lab" style="margin-top:4pt">More notes from the test hikes</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>15</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Week 12</div><h2>Taper week and the night before</h2></div><div class="r">Rest is training too</div></div>
+<p class="lead">You cannot get much fitter in the last week, but you can get tired. The taper keeps your legs moving while they recover, so you start your big day fresh.</p>
+<div class="cnt3">
+<div><b>6 to 7 days before</b>Your last real session: hill or stair day at about half the usual minutes.</div>
+<div><b>4 to 5 days before</b>Last strength session: one light round. Nothing new.</div>
+<div><b>2 to 3 days before</b>Easy walks of 20 to 30 minutes. Check the forecast every day.</div>
+<div><b>1 day before</b>Rest or a short stroll. Travel, pack, eat well, sleep early.</div>
+<div><b>Goal day</b>Early start, your pace, your turnaround time.</div></div>
+<div class="cols" style="margin-top:10pt">
+<div><h3>The night before</h3><ul class="ck"><li>Pack using the shakedown list on page 24</li><li>Water filled, snacks in the hip-belt pocket</li><li>Clothes, breakfast and car keys laid out</li><li>Phone, headlamp and power bank charged</li><li>Offline map downloaded, route checked</li><li>Trip plan sent to your contact (page 17)</li><li>Alarm set with time to eat before you go</li></ul></div>
+<div><h3>Check one last time</h3><ul class="ck"><li>Forecast for the summit or high point, not the town</li><li>Trail alerts and closures on the official page</li><li>Permit, parking or timed-entry reservation</li><li>Sunrise and sunset</li><li>Road and trailhead conditions</li><li>How you feel: if you are ill, choose another day</li></ul></div></div>
+<div class="g2" style="margin-top:6pt"><div class="fx">Alarm</div><div class="fx">Leave home / camp at</div></div>
+<div class="lab" style="margin-top:12pt">Nerves and notes</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>16</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Summit day</div><h2>Summit day plan</h2></div><div class="r">Leave a copy<br>with someone</div></div>
+<div class="g2"><div class="fx">Goal hike</div><div class="fx">Date</div><div class="fx">Start time</div><div class="fx">Turnaround time<span class=u><b></b></span></div></div>
+<div class="box forest" style="margin-top:10pt"><h3>The turnaround rule</h3><p style="margin:0">Set your turnaround time before you start, from your pace on the test hikes and the daylight. When it comes, you turn back wherever you are, summit or not. The mountain will be there next time. In the Rockies in summer, thunderstorms often build by early afternoon: plan to be off summits and open ridges early, and turn back sooner if clouds tower up or you hear thunder.</p></div>
+<h3>Checkpoints</h3>
+<div class="cp h"><span>Checkpoint</span><span>Planned time</span><span>Actual</span><span>Notes</span></div><div class="cp"><span class="p">Trailhead</span><span></span><span></span><span></span></div><div class="cp"><span class="p"></span><span></span><span></span><span></span></div><div class="cp"><span class="p"></span><span></span><span></span><span></span></div><div class="cp"><span class="p">Summit or turn point</span><span></span><span></span><span></span></div><div class="cp"><span class="p"></span><span></span><span></span><span></span></div><div class="cp"><span class="p">Back at the car</span><span></span><span></span><span></span></div>
+<h3 style="margin-top:12pt">Trip plan for my contact</h3>
+<div class="g2"><div class="fx">Hikers and phone numbers</div><div class="fx">Car and licence plate</div>
+<div class="fx">Trailhead and route</div><div class="fx">Back at the car by</div></div>
+<p style="font-size:9.8pt;margin:8pt 0 0">If you have not heard from me by ____________ (time), call 911 or the park at ______________________ and give them this page.</p>
+<p class="small" style="margin:6pt 0 0">Phone signal is patchy in the mountains. Do not count on calling for help; consider a satellite messenger for remote goals.</p>
+<div class="lab" style="margin-top:8pt">Weather check: forecast for the high point, wind, storms</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>17</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Tracker</div><h2>Weeks 1 and 2</h2></div><div class="r">Planned vs done</div></div><div class="tk2"><div class="wh"><b>Week 1</b><span>Dates ______________________</span></div>
+<div class="pl"><div class="fx">Planned long hike<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Planned climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<table class="tr7"><tr><th>Day</th><th style="width:2.05in">What I did</th><th>Time</th><th>mi / km</th><th>Climb ft / m</th><th>Pack lb / kg</th><th>Effort 1&ndash;10</th></tr><tr><td class="d">Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<div class="ft"><div class="lab">My legs this week</div><div class="opts"><span>Fresh</span><span>Tired</span><span>Sore</span><span>Something hurts</span></div></div>
+<div class="fx" style="height:23pt">Notes</div></div><div class="tk2"><div class="wh"><b>Week 2</b><span>Dates ______________________</span></div>
+<div class="pl"><div class="fx">Planned long hike<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Planned climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<table class="tr7"><tr><th>Day</th><th style="width:2.05in">What I did</th><th>Time</th><th>mi / km</th><th>Climb ft / m</th><th>Pack lb / kg</th><th>Effort 1&ndash;10</th></tr><tr><td class="d">Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<div class="ft"><div class="lab">My legs this week</div><div class="opts"><span>Fresh</span><span>Tired</span><span>Sore</span><span>Something hurts</span></div></div>
+<div class="fx" style="height:23pt">Notes</div></div><div class="folio"><span>Big Hike Training Plan</span><span>18</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Tracker</div><h2>Weeks 3 and 4</h2></div><div class="r">Planned vs done</div></div><div class="tk2"><div class="wh"><b>Week 3</b><span>Dates ______________________</span></div>
+<div class="pl"><div class="fx">Planned long hike<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Planned climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<table class="tr7"><tr><th>Day</th><th style="width:2.05in">What I did</th><th>Time</th><th>mi / km</th><th>Climb ft / m</th><th>Pack lb / kg</th><th>Effort 1&ndash;10</th></tr><tr><td class="d">Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<div class="ft"><div class="lab">My legs this week</div><div class="opts"><span>Fresh</span><span>Tired</span><span>Sore</span><span>Something hurts</span></div></div>
+<div class="fx" style="height:23pt">Notes</div></div><div class="tk2"><div class="wh"><b>Week 4</b><span>Dates ______________________</span></div>
+<div class="pl"><div class="fx">Planned long hike<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Planned climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<table class="tr7"><tr><th>Day</th><th style="width:2.05in">What I did</th><th>Time</th><th>mi / km</th><th>Climb ft / m</th><th>Pack lb / kg</th><th>Effort 1&ndash;10</th></tr><tr><td class="d">Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<div class="ft"><div class="lab">My legs this week</div><div class="opts"><span>Fresh</span><span>Tired</span><span>Sore</span><span>Something hurts</span></div></div>
+<div class="fx" style="height:23pt">Notes</div></div><div class="folio"><span>Big Hike Training Plan</span><span>19</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Tracker</div><h2>Weeks 5 and 6</h2></div><div class="r">Planned vs done</div></div><div class="tk2"><div class="wh"><b>Week 5</b><span>Dates ______________________</span></div>
+<div class="pl"><div class="fx">Planned long hike<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Planned climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<table class="tr7"><tr><th>Day</th><th style="width:2.05in">What I did</th><th>Time</th><th>mi / km</th><th>Climb ft / m</th><th>Pack lb / kg</th><th>Effort 1&ndash;10</th></tr><tr><td class="d">Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<div class="ft"><div class="lab">My legs this week</div><div class="opts"><span>Fresh</span><span>Tired</span><span>Sore</span><span>Something hurts</span></div></div>
+<div class="fx" style="height:23pt">Notes</div></div><div class="tk2"><div class="wh"><b>Week 6</b><span>Dates ______________________</span></div>
+<div class="pl"><div class="fx">Planned long hike<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Planned climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<table class="tr7"><tr><th>Day</th><th style="width:2.05in">What I did</th><th>Time</th><th>mi / km</th><th>Climb ft / m</th><th>Pack lb / kg</th><th>Effort 1&ndash;10</th></tr><tr><td class="d">Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<div class="ft"><div class="lab">My legs this week</div><div class="opts"><span>Fresh</span><span>Tired</span><span>Sore</span><span>Something hurts</span></div></div>
+<div class="fx" style="height:23pt">Notes</div></div><div class="folio"><span>Big Hike Training Plan</span><span>20</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Tracker</div><h2>Weeks 7 and 8</h2></div><div class="r">Planned vs done</div></div><div class="tk2"><div class="wh"><b>Week 7</b><span>Dates ______________________</span></div>
+<div class="pl"><div class="fx">Planned long hike<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Planned climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<table class="tr7"><tr><th>Day</th><th style="width:2.05in">What I did</th><th>Time</th><th>mi / km</th><th>Climb ft / m</th><th>Pack lb / kg</th><th>Effort 1&ndash;10</th></tr><tr><td class="d">Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<div class="ft"><div class="lab">My legs this week</div><div class="opts"><span>Fresh</span><span>Tired</span><span>Sore</span><span>Something hurts</span></div></div>
+<div class="fx" style="height:23pt">Notes</div></div><div class="tk2"><div class="wh"><b>Week 8</b><span>Dates ______________________</span></div>
+<div class="pl"><div class="fx">Planned long hike<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Planned climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<table class="tr7"><tr><th>Day</th><th style="width:2.05in">What I did</th><th>Time</th><th>mi / km</th><th>Climb ft / m</th><th>Pack lb / kg</th><th>Effort 1&ndash;10</th></tr><tr><td class="d">Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<div class="ft"><div class="lab">My legs this week</div><div class="opts"><span>Fresh</span><span>Tired</span><span>Sore</span><span>Something hurts</span></div></div>
+<div class="fx" style="height:23pt">Notes</div></div><div class="folio"><span>Big Hike Training Plan</span><span>21</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Tracker</div><h2>Weeks 9 and 10</h2></div><div class="r">Planned vs done</div></div><div class="tk2"><div class="wh"><b>Week 9</b><span>Dates ______________________</span></div>
+<div class="pl"><div class="fx">Planned long hike<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Planned climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<table class="tr7"><tr><th>Day</th><th style="width:2.05in">What I did</th><th>Time</th><th>mi / km</th><th>Climb ft / m</th><th>Pack lb / kg</th><th>Effort 1&ndash;10</th></tr><tr><td class="d">Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<div class="ft"><div class="lab">My legs this week</div><div class="opts"><span>Fresh</span><span>Tired</span><span>Sore</span><span>Something hurts</span></div></div>
+<div class="fx" style="height:23pt">Notes</div></div><div class="tk2"><div class="wh"><b>Week 10</b><span>Dates ______________________</span></div>
+<div class="pl"><div class="fx">Planned long hike<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Planned climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<table class="tr7"><tr><th>Day</th><th style="width:2.05in">What I did</th><th>Time</th><th>mi / km</th><th>Climb ft / m</th><th>Pack lb / kg</th><th>Effort 1&ndash;10</th></tr><tr><td class="d">Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<div class="ft"><div class="lab">My legs this week</div><div class="opts"><span>Fresh</span><span>Tired</span><span>Sore</span><span>Something hurts</span></div></div>
+<div class="fx" style="height:23pt">Notes</div></div><div class="folio"><span>Big Hike Training Plan</span><span>22</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Tracker</div><h2>Weeks 11 and 12</h2></div><div class="r">Planned vs done</div></div><div class="tk2"><div class="wh"><b>Week 11</b><span>Dates ______________________</span></div>
+<div class="pl"><div class="fx">Planned long hike<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Planned climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<table class="tr7"><tr><th>Day</th><th style="width:2.05in">What I did</th><th>Time</th><th>mi / km</th><th>Climb ft / m</th><th>Pack lb / kg</th><th>Effort 1&ndash;10</th></tr><tr><td class="d">Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<div class="ft"><div class="lab">My legs this week</div><div class="opts"><span>Fresh</span><span>Tired</span><span>Sore</span><span>Something hurts</span></div></div>
+<div class="fx" style="height:23pt">Notes</div></div><div class="tk2"><div class="wh"><b>Week 12</b><span>Dates ______________________</span></div>
+<div class="pl"><div class="fx">Planned long hike<span class=u><b></b>mi / <b></b>km</span></div><div class="fx">Planned climb<span class=u><b></b>ft / <b></b>m</span></div></div>
+<table class="tr7"><tr><th>Day</th><th style="width:2.05in">What I did</th><th>Time</th><th>mi / km</th><th>Climb ft / m</th><th>Pack lb / kg</th><th>Effort 1&ndash;10</th></tr><tr><td class="d">Mon</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Tue</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Wed</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Thu</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Fri</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sat</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="d">Sun</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<div class="ft"><div class="lab">My legs this week</div><div class="opts"><span>Fresh</span><span>Tired</span><span>Sore</span><span>Something hurts</span></div></div>
+<div class="fx" style="height:23pt">Notes</div></div><div class="folio"><span>Big Hike Training Plan</span><span>23</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">Big day</div><h2>Gear shakedown checklist</h2></div><div class="r">Tick it the night before</div></div>
+<div class="cols">
+<div><h3 style="margin-top:0">The Ten Essentials (NPS)</h3><ul class="ck"><li>Navigation: map, compass or GPS, offline map</li><li>Headlamp and spare batteries</li><li>Sun: hat, sunglasses, sunscreen, lip balm</li><li>First aid kit with blister care</li><li>Knife or multi-tool</li><li>Fire: lighter or matches</li><li>Emergency shelter: space blanket or bivy</li><li>Extra food</li><li>Extra water or a way to treat it</li><li>Extra clothes: warm layer and rain jacket</li></ul></div>
+<div><h3 style="margin-top:0">For the big day</h3><ul class="ck"><li>Broken-in shoes or boots, tested on the test hikes</li><li>Hiking socks plus a spare pair</li><li>Warm hat and gloves, even in summer up high</li><li>Trekking poles</li><li>Traction devices if snow or ice is possible</li><li>Phone, power bank, ID, car keys</li><li>Permit, parking or timed-entry proof</li><li>Whistle</li><li>Toilet paper and a bag to pack it out</li><li>Trash bag: pack out everything</li></ul></div></div>
+<div class="box" style="margin-top:10pt"><h3 style="margin-top:0">Shake it down on test hike 2</h3><p style="margin:0">Carry everything on this list on your week 10 test hike. Whatever you never touched and is not a safety item can stay home. Whatever you missed goes on the list below.</p></div>
+<div class="lab" style="margin-top:6pt">My own additions</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>24</span></div></section><section class="page fill"><div class="ph"><div><div class="kicker" style="margin-bottom:5pt">After</div><h2>After the big day</h2></div><div class="r">Then pick the next one</div></div>
+<div class="g2"><div class="fx">Date</div><div class="fx">Made it to</div>
+<div class="fx">Time car to car<span class=u><b></b>h</span></div><div class="fx">Distance and climb</div>
+<div class="fx">Who was there</div><div class="fx">Weather</div></div>
+<div class="lab" style="margin-top:12pt">The best moment</div><div class="wl"></div><div class="wl"></div>
+<div class="lab">The hardest part, and how I got through it</div><div class="wl"></div><div class="wl"></div>
+<div class="lab">What the training got right, and what I would change</div><div class="wl"></div><div class="wl"></div>
+<div class="cols" style="margin-top:12pt">
+<div class="box" style="margin:0"><h3 style="margin-top:0">The next few days</h3><p style="margin:0">Easy walks and gentle stretching help sore legs. Eat well, sleep, and give any blisters or aches time to heal before your next hard day.</p></div>
+<div class="box" style="margin:0"><h3 style="margin-top:0">Keep what you built</h3><p style="margin:0">One long hike and one or two strength sessions a week keep most of your fitness. Start the next 12 weeks from week 5 of your level, or move up a level.</p></div></div>
+<div class="g2" style="margin-top:8pt"><div class="fx">Next goal hike</div><div class="fx">Date</div></div>
+<div class="lab" style="margin-top:12pt">Why that one</div><div class="notes"></div><div class="folio"><span>Big Hike Training Plan</span><span>25</span></div></section><section class="page back fill"><div class="brand">HikeSupply Co.</div>
+<div><h2>Sources</h2><p style="font-size:10pt;margin:6pt 0 0;max-width:6.6in">Read these for the full advice, and check official pages before every big hike.</p>
+<div class="src">
+<div><h3>Altitude illness</h3><p>CDC Yellow Book: High elevation travel and altitude illness.</p><div class="u">cdc.gov/yellow-book</div></div>
+<div><h3>Physical Activity Guidelines</h3><p>How much activity adults need, including muscle-strengthening days.</p><div class="u">odphp.health.gov</div></div>
+<div><h3>Before you start</h3><p>The free PAR-Q+ questionnaire for anyone starting more exercise.</p><div class="u">eparmedx.com</div></div>
+<div><h3>The Ten Essentials and hike smart</h3><p>National Park Service safety advice, water and food on long hikes.</p><div class="u">nps.gov</div></div>
+<div><h3>Parks Canada</h3><p>Trail reports, closures and safety for Canada&rsquo;s national parks.</p><div class="u">parks.canada.ca</div></div>
+<div><h3>Weather</h3><p>Point forecasts for the high point of your route, and warnings.</p><div class="u">weather.gov &middot; weather.gc.ca</div></div></div></div>
+<div><div class="bk">
+<div><h3>Trail Ready</h3><p>Our 8-week plan for first hikes. Not there yet? Start with it, then come back to this one.</p><div class="u">hikesupplyco.com</div></div>
+<div><h3>Peak Bagger&rsquo;s Logbook</h3><p>Colorado 14ers, New Hampshire 4,000-footers and Adirondack High Peaks, with a log for each summit.</p><div class="u">hikesupplyco.com</div></div></div>
+<p style="margin-top:14pt;font-size:10.5pt">Thank you for buying from a small hiking shop. Train steady, start early, and enjoy the view from the top.</p></div>
+<div><p style="font-size:8.4pt;max-width:6.6in">This plan is general fitness and hiking information for healthy adults. It is not medical advice and does not replace advice from your doctor or a qualified trainer. Check with a doctor before starting, stop if you feel pain or unwell, and follow park rules and posted signs. Mountains, trails and weather change: check conditions with the land manager. In an emergency call 911. For personal use: print as many copies as you like. Cover photo: Ben Mack / Pexels.</p>
+<p style="font-size:10pt;margin:0;font-weight:600;color:#F5F1EA">hikesupplyco.com</p></div></section></body></html>
