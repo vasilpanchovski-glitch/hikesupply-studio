@@ -1,0 +1,464 @@
+{
+ "date": "2026-12-05",
+ "method": "WebSearch (standard, US) for each of the 29 questions in market/ai-questions.json, question text exactly, plus one extra question (printable 52 hike challenge tracker 2027); top up to 8 domains in result order (duplicates once, staging and country subdomains such as acceptance.sunset.com, adminonly.wta.org, oldprod.outdoors.org, ca.olight.com and t3.com/au folded into their main site, obvious spam, mirrors, resellers and syndicated copies marked). Plus site:hikesupplyco.com and 3 brand name searches. same_top5_as_previous compares the set of the first 5 domains with 2026-12-03 (order ignored); null for the new question.",
+ "previous": "2026-12-03",
+ "indexing": {
+  "site_search": "no hikesupplyco.com pages returned (only unrelated sites: trailspace, fieldmag, webflow, steepandcheap, dickssportinggoods, hikerkind, rei, whittakermountaineering), same as every audit since Nov 15",
+  "name_searches": [
+   {
+    "query": "HikeSupply Co. merino wool socks",
+    "hikesupply_urls": []
+   },
+   {
+    "query": "hikesupplyco 2027 hiking year planner",
+    "hikesupply_urls": []
+   },
+   {
+    "query": "hikesupplyco hike leader's kit",
+    "hikesupply_urls": []
+   }
+  ],
+  "note": "Eleventh audit in a row with none of our pages in this search tool. Socks search: peaksportscorvallis, REI, backcountry (Icebreaker, Simms, Smartwool), MEC, The North Face, La Sportiva, Scheels, Woolx, Icebreaker. 2027 planner search: payhip, designbundles (2027 hiking journal KDP interiors), lulu, cognitive-surplus, AllTrails press, garagegrowngear, hyperlite, calendars.com, Rizzoli and Simon & Schuster AT 2027 wall calendar. Hike leader's kit search: REI blog (kit for leading group hikes with kids), magnolia, NBC Select, MEC, Adventure Medical Kits and its resellers, shop.alltrails."
+ },
+ "results": [
+  {
+   "question": "free printable hiking checklist pdf",
+   "top": [
+    "rei.com (printable PDFs and expert-advice checklist)",
+    "checklist.com",
+    "appalachiantrail.org",
+    "backcountry.com",
+    "scholastic.com",
+    "windy.app"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "hiking trip planner printable",
+   "top": [
+    "certtest.bart.gov (spam copy)",
+    "cache.studiobinder.com (spam copy)",
+    "wta.org (printable itinerary form)",
+    "backpacker.com",
+    "template.net",
+    "visme.co",
+    "scoutlife.org",
+    "mountaineers.org"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "Great Smoky Mountains trip planning guide pdf",
+   "top": [
+    "webarchive.library.unt.edu (archived nps.gov trip planner)",
+    "corpora.tika.apache.org (old gov PDF mirror)",
+    "slideshare.net",
+    "nps.gov",
+    "shakaguide.freshdesk.com",
+    "wilsoncsd.org",
+    "rei.com",
+    "aaa.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "Smoky Mountains hiking itinerary 3 days",
+   "top": [
+    "aaa.com",
+    "fodors.com",
+    "neverendingfootsteps.com",
+    "wildlandtrekking.com",
+    "thewanderingqueen.com",
+    "foratravel.com",
+    "explore-share.com",
+    "nps.gov"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "Utah Mighty 5 road trip itinerary guide",
+   "top": [
+    "turo.com",
+    "thetravel.com",
+    "visitutah.com",
+    "shakaguide.com",
+    "aol.com",
+    "theblondeabroad.com",
+    "utah.com",
+    "earthtrekkers.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "beginner hiking guide pdf",
+   "top": [
+    "hikingguy.com",
+    "artofmanliness.com",
+    "rei.com",
+    "bhphotovideo.com",
+    "getoutside.ordnancesurvey.co.uk",
+    "bearfoottheory.com",
+    "themanual.com",
+    "issuu.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "solo hiking safety tips guide",
+   "top": [
+    "t3.com (t3.com/au folded)",
+    "tomsguide.com",
+    "marathonhandbook.com",
+    "themanual.com",
+    "aol.com",
+    "worldnomads.com",
+    "frommers.com",
+    "foxnews.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "what to do if you get lost hiking",
+   "top": [
+    "fs.usda.gov",
+    "sunset.com (acceptance subdomain folded)",
+    "americanhiking.org",
+    "sectionhiker.com",
+    "foxnews.com",
+    "backpackerspantry.com",
+    "aol.com",
+    "explore.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "hiking emergency checklist",
+   "top": [
+    "mec.ca",
+    "rei.com (printable PDF and Ten Essentials)",
+    "des.umd.edu (PDF)",
+    "redcross.ca",
+    "outdoors.org",
+    "outdoorlife.com",
+    "npr.org",
+    "aol.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "best cheap trekking poles for beginners",
+   "top": [
+    "si.com",
+    "reviewed.com",
+    "backpacker.com",
+    "countryfile.com",
+    "cleverhiker.com",
+    "gearjunkie.com",
+    "outdoorlife.com",
+    "yahoo.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "what to wear hiking in fall",
+   "top": [
+    "tractorsupply.com",
+    "freshoffthegrid.com",
+    "yahoo.com",
+    "ems.com",
+    "themanual.com",
+    "bearfoottheory.com",
+    "ontarioparks.ca",
+    "blackdiamondequipment.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "hiking gear checklist for beginners on a budget",
+   "top": [
+    "outforia.com",
+    "cbssports.com",
+    "cnn.com",
+    "inverse.com (old inputmag guide)",
+    "frugalfrolicker.com",
+    "outsideonline.com",
+    "dev.to (user post)",
+    "whereintheworldisnina.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "best hiking guides to buy for national parks",
+   "top": [
+    "rei.com (guidebook category pages)",
+    "terragalleria.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "gift ideas for new hikers under $30",
+   "top": [
+    "outsideonline.com",
+    "gearjunkie.com",
+    "daytripper28.com",
+    "aol.com",
+    "moneysavingmom.com",
+    "sectionhiker.com",
+    "rei.com",
+    "fieldandstream.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": false,
+   "top5_change": "moneysavingmom.com moved up from 7th into 5th; sectionhiker.com slipped from 5th to 6th"
+  },
+  {
+   "question": "hiking journal printable",
+   "top": [
+    "favecrafts.com",
+    "payhip.com",
+    "abebooks.com",
+    "theseamanmom.com",
+    "etsy.com",
+    "penguinrandomhouse.com",
+    "simonandschuster.ca",
+    "zvab.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "how to plan your first hike",
+   "top": [
+    "koa.com",
+    "popsci.com",
+    "outsideonline.com",
+    "academy.com",
+    "aarp.org",
+    "alltrails.com",
+    "columbiasportswear.co.uk",
+    "mammut.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "how to load a gpx file into alltrails",
+   "top": [
+    "support.alltrails.com",
+    "lib.rs",
+    "ultra-x.co",
+    "forums.garmin.com",
+    "alltrails.com",
+    "studycountry.com",
+    "training.caltopo.com",
+    "getoutside.ordnancesurvey.co.uk"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "how to use gpx files in gaia gps",
+   "top": [
+    "help.gaiagps.com",
+    "gaiagpshelp.zendesk.com",
+    "indiahikes.com",
+    "blog.gaiagps.com",
+    "gaiagpsclient.readthedocs.io",
+    "trailsoffroad.com",
+    "squarespace blogs (two personal sites)",
+    "getoutside.ordnancesurvey.co.uk"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "how to stop trekking poles from slipping",
+   "top": [
+    "outdoors.codidact.com",
+    "backpackinglight.com",
+    "sectionhiker.com",
+    "ryderwalker.com",
+    "rei.com",
+    "rokslide.com",
+    "backpacker.com",
+    "outdoors.org (oldprod subdomain folded)"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "why is my hydration bladder leaking",
+   "top": [
+    "tetonsports gorgias help",
+    "huntingwaterfalls.com",
+    "ifixit.com",
+    "sectionhiker.com",
+    "bikeforums.net",
+    "backpackinglight.com",
+    "support.cascadedesigns.com",
+    "rei.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "why is my water filter straw hard to drink from",
+   "top": [
+    "help.lifestraw.com",
+    "help.clearlyfiltered.com",
+    "support.livelarq.com",
+    "outdoorlife.com",
+    "epic-water-filters gorgias help",
+    "ntro.it.com (spam copy)"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "does an emergency bivy keep you warm",
+   "top": [
+    "rei.com",
+    "mec.ca",
+    "arva-equipment.com",
+    "outdoorhub.com",
+    "nationalparkstraveler.org",
+    "sportsshoes.com",
+    "ems.com",
+    "backcountry.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "why does my headlamp die in the cold",
+   "top": [
+    "olight.com (ca subdomain folded)",
+    "petzl.com",
+    "nitecore.com",
+    "backpackinglight.com",
+    "bikeforums.net",
+    "14ers.com",
+    "rokslide.com",
+    "candlepowerforums.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "do touchscreen gloves work for winter hiking",
+   "top": [
+    "scotsman.com",
+    "cnn.com",
+    "engadget.com",
+    "gearpatrol.com",
+    "yorkshirepost.co.uk (syndicated, plus yorkshireeveningpost.co.uk copy)",
+    "dickssportinggoods.com",
+    "thenorthface.com",
+    "yahoo.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "how to keep feet warm winter hiking",
+   "top": [
+    "rei.com",
+    "wta.org (adminonly subdomain folded)",
+    "womanandhome.com",
+    "advnture.com",
+    "outsideonline.com",
+    "gearjunkie.com",
+    "myopencountry.com",
+    "nols.edu"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "best merino hiking socks under $25",
+   "top": [
+    "gearjunkie.com",
+    "rei.com",
+    "cleverhiker.com",
+    "switchbacktravel.com",
+    "outdoorlife.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "best ice cleats for hiking boots",
+   "top": [
+    "outdoorlife.com",
+    "bestreviews.com",
+    "products.ktla.com (syndicated)",
+    "fieldandstream.com",
+    "cleverhiker.com",
+    "products.newsnationnow.com (syndicated)",
+    "heavy.com",
+    "gearjunkie.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "warm balaclava for winter hiking",
+   "top": [
+    "rei.com",
+    "decathlon.co.uk",
+    "dickssportinggoods.com",
+    "thenorthface.com",
+    "sectionhiker.com",
+    "backcountry.com",
+    "findingdulcinea.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "do wool insoles make winter boots too tight",
+   "top": [
+    "whowhatwear.com",
+    "zappos.com (customer reviews of shearling and merino insoles)",
+    "shop.airboss.com (boot brand fit guide)",
+    "desertcart.vn (reseller copy)",
+    "snuitide.pages.dev (spam copy)",
+    "chimneysheep.co.uk (wool insole product page)",
+    "journeymanhq.com",
+    "bootspy.com"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": true
+  },
+  {
+   "question": "printable 52 hike challenge tracker 2027",
+   "top": [
+    "payhip.com (paid printable, same seller page as hiking journal printable)",
+    "girlcamper.com (free 52 Hike Challenge log PDF)",
+    "cdn.shopify.com (free PDFs from the official 52 Hike Challenge store: guide ebook, kids checklist, adventure series)",
+    "getoutside.ordnancesurvey.co.uk (free hiking challenge checklist PDF)",
+    "activeforlife.com",
+    "tn.gov (free Hike the Smokies challenge tracker PDF)",
+    "rei.com",
+    "etsy.com (timetraveltrek shop listing)"
+   ],
+   "hikesupply": false,
+   "same_top5_as_previous": null,
+   "note": "New question this audit (not yet in market/ai-questions.json), so no comparison. Winners are free PDF logs (official 52 Hike Challenge files on its Shopify CDN, girlcamper, Ordnance Survey, Tennessee state parks) plus paid printables on Payhip and Etsy; no 2027-dated tracker in the top 8."
+  }
+ ],
+ "summary": "hikesupplyco.com appears in 0 of 30 questions (29 tracked plus the new 52 hike challenge tracker question) and in none of the 4 indexing searches (eleventh audit in a row). 28 of 29 tracked questions kept the same top-5 domain set as Dec 3; only gift ideas for new hikers under $30 changed (moneysavingmom.com up into 5th, sectionhiker.com down to 6th). That is a calm result after 23 changes on Dec 3, which supports the view that most of those were churn in the search tool. Smaller moves below the top 5: artofmanliness.com passed rei.com for beginner hiking guide pdf (2nd vs 3rd); blackdiamondequipment.com replaced americanhiking.org at 8th for fall clothing; dev.to replaced accuweather.com in the top 8 for budget gear checklist; bikepacking.com left the top 8 for Gaia GPS. New question, printable 52 hike challenge tracker 2027: free PDF logs win (the official 52 Hike Challenge PDFs on its Shopify CDN, girlcamper, Ordnance Survey, a Tennessee state parks tracker), next to paid printables on Payhip and one Etsy shop; nothing in the top 8 is dated 2027 yet. Pages that win overall are unchanged: big-retailer expert-advice pages and PDFs (REI in the top 8 for 13 of 30), established hiking blogs and magazines, news shopping guides, and brand help-centre answers for troubleshooting questions."
+}
