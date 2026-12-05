@@ -17,8 +17,8 @@
     "Black / Grey / L": "gid://shopify/ProductVariant/67576889016627"
    },
    "lastCheck": {
-    "date": "2026-12-04",
-    "time": "16:55Z",
+    "date": "2026-12-05",
+    "time": "16:20Z",
     "by": "importer",
     "stock": {
      "Navy Blue / S": 4,
@@ -36,7 +36,7 @@
      "Green / L",
      "Black / Grey / L"
     ],
-    "note": "First sync since Nov 30 (DSers new permissions were accepted by Vasil on Dec 4). Navy Blue S dropped from 492 to 4 at the supplier. Shopify set to supplier stock (DENY). Still no verified backup; backup search not done this run."
+    "note": "Same numbers as Dec 4; Shopify already matched (DENY). Checked the 3 open backup candidates: all fail. Still no verified backup."
    },
    "backups": [],
    "candidates": [
@@ -98,25 +98,31 @@
     {
      "url": "https://www.aliexpress.com/item/1005006022995606.html",
      "store": "",
-     "checked": "2026-11-29",
+     "checked": "2026-12-05",
      "by": "hunter",
-     "result": "to check",
-     "note": "Found by search: '80% Merino Wool Socks Men Hiking Boot Socks Winter Wool Thicker Thermal ... Crew Socks'. Not opened (cloud blocked). Importer: check knit look against the buyer photos, large size stock, cost vs the $1 rule, delivery."
+     "result": "fail",
+     "note": "Found by search: '80% Merino Wool Socks Men Hiking Boot Socks Winter Wool Thicker Thermal ... Crew Socks'. Not opened (cloud blocked). Importer: check knit look against the buyer photos, large size stock, cost vs the $1 rule, delivery. | Importer Dec 5: 7 sold, only 3-pair packs (about $28 a pack), only Euro 39-42 (our small), mountain-motif knit. Fail."
     },
     {
      "url": "https://www.aliexpress.com/item/32790013238.html",
      "store": "",
-     "checked": "2026-11-29",
+     "checked": "2026-12-05",
      "by": "hunter",
-     "result": "to check",
-     "note": "Found by search: 'Full Cushioning Terry Super Thick Warm Merino Wool Crew Men Socks Big Size EUR42-46', shown at US $8.74 (29% off). Large size only; probably over the $1 rule, check look and price first."
+     "result": "fail",
+     "note": "Found by search: 'Full Cushioning Terry Super Thick Warm Merino Wool Crew Men Socks Big Size EUR42-46', shown at US $8.74 (29% off). Large size only; probably over the $1 rule, check look and price first. | Importer Dec 5: listing no longer exists (404)."
     },
     {
      "url": "https://www.aliexpress.us/item/3256810054296332.html",
      "store": "not visible from the cloud",
-     "checked": "2026-12-03",
-     "result": "to check",
-     "note": "Hunter Dec 3: WRELS merino wool hiking socks, 1/2/3 pairs, from search only. Use only if it is the SAME sock (speckled knit, darker heel and toe, three instep stripes, terry inside) with a 40-45 / L size, real stock, cost at most $1 more per pair. Read reviews for 'holes', 'shrink', 'thin'."
+     "checked": "2026-12-05",
+     "result": "fail",
+     "note": "Hunter Dec 3: WRELS merino wool hiking socks, 1/2/3 pairs, from search only. Use only if it is the SAME sock (speckled knit, darker heel and toe, three instep stripes, terry inside) with a 40-45 / L size, real stock, cost at most $1 more per pair. Read reviews for 'holes', 'shrink', 'thin'. | Importer Dec 5: different sock. WRELS logo printed on the leg, knee-high, polyester/cashmere, 74 sold. Fail."
+    },
+    {
+     "url": "search: 80% merino wool socks hiking, sorted by orders",
+     "checked": "2026-12-05",
+     "result": "fail",
+     "note": "Top results had 5-92 sold and a plain grey or mountain-motif knit, not our speckled sock. No backup found."
     }
    ],
    "supplier": {
