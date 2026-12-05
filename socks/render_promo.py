@@ -183,8 +183,11 @@ def _render(spec, band):
     if spec.get("sub"):
         d.text((x0, sy), spec["sub"], font=fsub, fill="white")
     u = sy + 54
-    d.text((x0, u), "WWW.", font=fu, fill="white")
-    x = x0 + d.textlength("WWW.", font=fu)
+    # keep the address inside the right margin when the deal sits on the right (2026-12-05)
+    aw = d.textlength("WWW.", font=fu) + d.textlength("HIKESUPPLYCO", font=fu_b) + d.textlength(".COM", font=fu)
+    ax = min(x0, W - M - aw) if dright else x0
+    d.text((ax, u), "WWW.", font=fu, fill="white")
+    x = ax + d.textlength("WWW.", font=fu)
     d.text((x, u - 5), "HIKESUPPLYCO", font=fu_b, fill="white")
     x += d.textlength("HIKESUPPLYCO", font=fu_b)
     d.text((x, u), ".COM", font=fu, fill="white")
