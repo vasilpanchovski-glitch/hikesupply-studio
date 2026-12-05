@@ -1,107 +1,7 @@
 {
  "note": "Complaints from public 1-3 star reviews and public comments. Paraphrased in our words, no reviewer names. Reddit and Amazon could not be read from the cloud (blocked), so they are not in here yet. Counts are only what we found, not market totals. Rival-only pass 2026-10-17: Etsy shop and listing pages show only top reviews (all 5 stars seen), Payhip/Gumroad/Thatch show no reviews, so digital rivals have almost no public complaints to read; most rival complaints are about the two pole brands and one park-guide seller. 2026-10-22 pass: winter gear (headlamps, gloves, gaiters) for the headlamp now in store and the plan's cold-weather focus; Etsy digital rivals still show only 5-star reviews. 2026-10-27 pass: the two group-A gear benchmarks (Cascade Mountain Tech poles, Darn Tough socks) from OutdoorGearLab, Trustpilot, REI, review blogs and a hiking forum; Etsy digital rivals still show only 5-star reviews. 2026-11-01 pass: group A gear benchmarks (Montem poles from a 2026 review roundup, Darn Tough from Trustpilot); Etsy and Payhip digital rivals still show only 5-star reviews or none. 2026-11-05 pass: group C; Hiker Hunger pole reviews from a reseller page; Etsy, Payhip and Gumroad digital rivals still show only 5-star reviews or none. 2026-11-07 pass: group A; Etsy and Payhip digital rivals still show only 5-star reviews or none, so this run read critical points in public 4-star reviews of a well-known packable daypack and fleece jacket (Zappos, 2021-2023), the closest benchmarks to our 18L pack and polar fleeces. Older dates, marked as 4-star criticism. 2026-11-09 pass: group B; Etsy and Payhip digital rivals still show only 5-star reviews or none, so this run read hiking sock reviews (our first sale was merino socks) and a national parks passport stamp book (we are building a State Parks Passport). 2026-11-13 pass: group A; Etsy and Payhip digital rivals again show only 5-star reviews or none, Darn Tough has no new Trustpilot reviews since Oct 21; added a Montem pole handle failure, a basic map in a park passport book, and a kids nature card game (small set, poor value). 2026-11-17 pass: group C; Payhip, Gumroad and the Hiker Hunger Walmart page again show no critical review text, so this run read 2-3 star reviews of packable down jackets (a budget Amazon-type jacket and L.L.Bean Ultralight 850), the benchmark for any insulated clothing the Hunter checks.",
- "updated": "2026-12-01",
+ "updated": "2026-12-05",
  "complaints": [
-  {
-   "type": "park journal",
-   "product": "State Parks Bucket Journal, New Mexico (My Bucket Journals)",
-   "what": "no statewide map or park maps",
-   "source": "https://loox.io/s/EkbcStBlxO?page=9",
-   "where": "own-site",
-   "date": "",
-   "theme": "guide too limited / generic",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "park journal",
-   "product": "State Parks Bucket Journal, Idaho (My Bucket Journals)",
-   "what": "expected park and campground maps, it is only a blank logbook",
-   "source": "https://loox.io/s/EkbcStBlxO?page=9",
-   "where": "own-site",
-   "date": "",
-   "theme": "guide too limited / generic",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "park journal",
-   "product": "State Parks Bucket Journal, Iowa (My Bucket Journals)",
-   "what": "factual errors: a county in the wrong region, a county name that doesn't exist",
-   "source": "https://loox.io/s/EkbcStBlxO?page=9",
-   "where": "own-site",
-   "date": "",
-   "theme": "list incomplete or out of date",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "park journal",
-   "product": "National Parks Bucket Journal (My Bucket Journals)",
-   "what": "only the national parks, nearby parks missing; wants pages they can customise",
-   "source": "https://loox.io/s/EkbcStBlxO?page=9",
-   "where": "own-site",
-   "date": "",
-   "theme": "list incomplete or out of date",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "park journal",
-   "product": "State Parks Bucket Journal, Virginia (My Bucket Journals)",
-   "what": "not enough fill-in sheets for extra sites, no pockets",
-   "source": "https://loox.io/s/EkbcStBlxO?page=9",
-   "where": "own-site",
-   "date": "",
-   "theme": "not enough blank pages / too rigid",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "park journal",
-   "product": "National Parks Bucket Journal (My Bucket Journals)",
-   "what": "plastic spiral instead of the expected metal one",
-   "source": "https://loox.io/s/EkbcStBlxO?page=9",
-   "where": "own-site",
-   "date": "",
-   "theme": "breaks quickly / cheaply made",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "park passport",
-   "product": "National Park Passport Explorer Edition (Stamp Trails blog)",
-   "what": "printed lines and fixed sticker boxes limit where stickers go; headings collide; no blank pages sold",
-   "source": "https://stamptrails.substack.com/p/too-many-lines-and-boxes",
-   "where": "blog",
-   "date": "2024-06-15",
-   "theme": "not enough blank pages / too rigid",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "trail guidebook",
-   "product": "Kentucky's Land of the Arches (Goodreads)",
-   "what": "guide is decades old, landmarks changed or gone, newer trails missing",
-   "source": "https://www.goodreads.com/book/show/77526",
-   "where": "goodreads",
-   "date": "2021-09-18",
-   "theme": "list incomplete or out of date",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "hiking journal",
-   "product": "Hiking journal (Kimola summary of Amazon reviews)",
-   "what": "pages are thin",
-   "source": "https://kimola.com/reports/unlock-hiking-adventures-with-our-insightful-journal-analysis-amazon-en-us-142309",
-   "where": "review-site",
-   "date": "2025-05-22",
-   "theme": "thin paper",
-   "found": "2026-10-19"
-  },
-  {
-   "type": "headlamp",
-   "product": "Fenix HM50R V2 (REI)",
-   "what": "stopped working at altitude in near-freezing cold and did not recover for the rest of a week-long trek",
-   "source": "https://www.rei.com/product/204684",
-   "where": "rei",
-   "date": "about 2022",
-   "theme": "headlamp fails or drains fast in the cold",
-   "found": "2026-10-22"
-  },
   {
    "type": "headlamp",
    "product": "Fenix HM50R V2 (REI)",
@@ -3001,6 +2901,106 @@
    "date": "2026-11",
    "theme": "snowshoes too small to float in deep powder",
    "found": "2026-12-03"
+  },
+  {
+   "type": "hiking journal (printable)",
+   "product": "DragonflowDesigns Hiking Journal Template (Etsy)",
+   "what": "buyer could not find or open the download file and found the seller's help unclear",
+   "source": "https://www.etsy.com/listing/1071511449/hiking-journal-template-printable-hiking",
+   "where": "Etsy 2 star review",
+   "date": "2022-04-06",
+   "theme": "digital download hard to find or open",
+   "found": "2026-12-05"
+  },
+  {
+   "type": "hiking journal",
+   "product": "journals in general (buying guide)",
+   "what": "in some hiking journals the lines are printed so close together that writing is hard",
+   "source": "https://monkeysandmountains.com/best-hiking-journal/",
+   "where": "review roundup warning",
+   "date": "2026",
+   "theme": "writing lines too cramped or too wide",
+   "found": "2026-12-05"
+  },
+  {
+   "type": "hiking journal",
+   "product": "logbooks in general (guide article)",
+   "what": "cramped pages leave no room for the details you want to keep, while very roomy pages sit half empty and feel like a chore",
+   "source": "https://timeside.com/blogs/guided-journaling/hiking-log-book-guide",
+   "where": "blog article",
+   "date": "",
+   "theme": "writing lines too cramped or too wide",
+   "found": "2026-12-05"
+  },
+  {
+   "type": "trail notebook",
+   "product": "Thrunotes waterproof notebook",
+   "what": "10 mm line spacing too wide, ballpoint smudges on the smooth paper until it dries, gel pens work poorly",
+   "source": "https://www.alexroddie.com/2021/02/review-thrunotes-waterproof-hiking-notebooks/",
+   "where": "blog review",
+   "date": "2021-02",
+   "theme": "writing lines too cramped or too wide",
+   "found": "2026-12-05"
+  },
+  {
+   "type": "trail notebook",
+   "product": "Moleskine Cahier notebooks",
+   "what": "fell apart after a week or two on a long walk",
+   "source": "https://www.alexroddie.com/2021/02/review-thrunotes-waterproof-hiking-notebooks/",
+   "where": "blog review",
+   "date": "2021-02",
+   "theme": "journal not weatherproof, falls apart on the trail",
+   "found": "2026-12-05"
+  },
+  {
+   "type": "hiking journal",
+   "product": "Clever Fox Hiking Journal",
+   "what": "not waterproof (needs a sleeve in the wet), bulky, and only has room for 59 hikes",
+   "source": "https://clevercopper.com/best-hiking-trail-journals/",
+   "where": "review roundup",
+   "date": "",
+   "theme": "journal not weatherproof, falls apart on the trail",
+   "found": "2026-12-05"
+  },
+  {
+   "type": "hiking journal",
+   "product": "The Hikers Journal (for women)",
+   "what": "too large to carry comfortably in a backpack",
+   "source": "https://clevercopper.com/best-hiking-trail-journals/",
+   "where": "review roundup",
+   "date": "",
+   "theme": "too heavy to carry",
+   "found": "2026-12-05"
+  },
+  {
+   "type": "hiking journal",
+   "product": "Hiking Journal: Trail Logbook for Adventure Notes",
+   "what": "some buyers find the font childish",
+   "source": "https://clevercopper.com/best-hiking-trail-journals/",
+   "where": "review roundup, buyer complaints",
+   "date": "",
+   "theme": "design looks childish",
+   "found": "2026-12-05"
+  },
+  {
+   "type": "hiking journal",
+   "product": "Hiking Logbook: Journal with Prompts (two listings)",
+   "what": "glue or sticky residue on the back cover, shipping delays",
+   "source": "https://clevercopper.com/best-hiking-trail-journals/",
+   "where": "review roundup, buyer complaints",
+   "date": "",
+   "theme": "arrives damaged or used",
+   "found": "2026-12-05"
+  },
+  {
+   "type": "hiking journal",
+   "product": "Hiking Journal & Trail Logbook for Outdoor Adventures",
+   "what": "cover quality, a sticky substance on the cover",
+   "source": "https://clevercopper.com/best-hiking-trail-journals/",
+   "where": "review roundup, buyer complaints",
+   "date": "",
+   "theme": "arrives damaged or used",
+   "found": "2026-12-05"
   }
  ],
  "themes": [
@@ -3070,6 +3070,10 @@
   },
   {
    "theme": "pillow wrong height for side or back sleepers",
+   "count": 5
+  },
+  {
+   "theme": "arrives damaged or used",
    "count": 5
   },
   {
@@ -3149,10 +3153,6 @@
    "count": 3
   },
   {
-   "theme": "arrives damaged or used",
-   "count": 3
-  },
-  {
    "theme": "fleece pills or sheds",
    "count": 3
   },
@@ -3217,6 +3217,10 @@
    "count": 3
   },
   {
+   "theme": "writing lines too cramped or too wide",
+   "count": 3
+  },
+  {
    "theme": "filter limits not explained",
    "count": 2
   },
@@ -3273,6 +3277,14 @@
    "count": 2
   },
   {
+   "theme": "too heavy to carry",
+   "count": 2
+  },
+  {
+   "theme": "journal not weatherproof, falls apart on the trail",
+   "count": 2
+  },
+  {
    "theme": "bivy too small",
    "count": 1
   },
@@ -3321,10 +3333,6 @@
    "count": 1
   },
   {
-   "theme": "too heavy to carry",
-   "count": 1
-  },
-  {
    "theme": "bottle sleeve bulky, lid cover in the way",
    "count": 1
   },
@@ -3366,6 +3374,14 @@
   },
   {
    "theme": "spikes catch and trip",
+   "count": 1
+  },
+  {
+   "theme": "digital download hard to find or open",
+   "count": 1
+  },
+  {
+   "theme": "design looks childish",
    "count": 1
   }
  ]

@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-05",
+ "previous": "2026-11-29",
+ "group": "c",
+ "note": "Group C, first group C run after the Black Friday sales ended (Dec 1). Compared with the last group C run (Nov 29). Only pages that came up in a web search could be opened in this unattended run. Travel50States and ThePrintedSmile shop pages did not come up and could not be read: left empty, not guessed. Hiker Hunger's own site could not be read; its pole price comes from a third-party price-tracking page. Complaint mining covered hiking journals and log books (the Product Scout is looking at New Year logs and challenge printables). Amazon pages are blocked from the cloud, so journal complaints come from Etsy, review roundups and blogs.",
+ "sellers": [
+  {
+   "name": "Kingdom over culture life (Payhip)",
+   "products": [
+    {
+     "title": "Utah's Mighty Five: A Family Road Trip Guide (9 days, 5 parks)",
+     "price": 14.0,
+     "pages": 10,
+     "notes": "'On Sale' label, no old price, no reviews; unchanged since Oct 31"
+    }
+   ],
+   "offers": [
+    "'On Sale' label only, no holiday text"
+   ],
+   "marketing": {
+    "tactics": [
+     "permanent 'On Sale' label"
+    ]
+   },
+   "source": "https://payhip.com/b/B7YEG"
+  },
+  {
+   "name": "milesandhikes (Gumroad)",
+   "products": [
+    {
+     "title": "Best of Miles & Hikes: 4 Essential Guides",
+     "price": 40.0,
+     "was": 60.0,
+     "pages": "145+",
+     "notes": "0 ratings on each included guide; unchanged since Nov 29"
+    },
+    {
+     "title": "Eastern Sierra Roadtrip - Complete Guide",
+     "price": null,
+     "notes": "seen in search, page not opened"
+    }
+   ],
+   "offers": [
+    "bundle priced against a 'regular' $60, no holiday text"
+   ],
+   "marketing": {
+    "tactics": [
+     "bundle with a stated regular price",
+     "page count as value"
+    ],
+    "note": "no blog, Pinterest or social results found for the shop name"
+   },
+   "source": "https://milesandhikes.gumroad.com/l/bestofmhfourguides"
+  },
+  {
+   "name": "Travel50States",
+   "products": [],
+   "offers": [],
+   "notes": "shop page did not come up in search, not read"
+  },
+  {
+   "name": "ThePrintedSmile",
+   "products": [],
+   "offers": [],
+   "notes": "shop page did not come up in search, not read"
+  },
+  {
+   "name": "Hiker Hunger Outfitters",
+   "products": [
+    {
+     "title": "100% Carbon Fiber Trekking Poles",
+     "price": 99.99,
+     "notes": "from a third-party price-tracking page (reach.dog), not their own site: shows earlier prices 89.99, 76.99 and 79.99 before 99.99; about 7.6 oz per pole, flip locks, cork grip; no rating shown"
+    }
+   ],
+   "offers": [],
+   "source": "https://reach.dog/shop/hiker-hunger-outfitters/products/100-carbon-fiber-trekking-poles"
+  },
+  {
+   "name": "Decathlon Canada (hiking)",
+   "shop": {
+    "free_shipping_over_cad": 70
+   },
+   "products": [
+    {
+     "title": "Hiking clearance",
+     "price": null,
+     "notes": "116 items (144 on Nov 29, 124 on Nov 23)"
+    },
+    {
+     "title": "SIMOND Merino Wool Neck Warmer MT 500",
+     "price": 12.99,
+     "was": 16.99,
+     "notes": "unchanged"
+    },
+    {
+     "title": "QUECHUA Women's Winter Boots SH 100",
+     "price": 27.99,
+     "was": 55.0,
+     "notes": "unchanged"
+    },
+    {
+     "title": "FABER North Trek snowshoes",
+     "price": 31.99,
+     "was": 80.0,
+     "notes": "unchanged"
+    },
+    {
+     "title": "SIMOND Women's Merino Half-Zip T-Shirt (Merino Resist)",
+     "price": 34.99,
+     "was": 79.99
+    },
+    {
+     "title": "QUECHUA Men's Waterproof Hiking Jacket MH 500",
+     "price": 98.99,
+     "was": 129.99
+    },
+    {
+     "title": "QUECHUA Kids' Warm Hiking Parka SH 500 (2-6)",
+     "price": 49.99,
+     "was": 64.99
+    },
+    {
+     "title": "QUECHUA Hiking Backpack 20 L Arpenaz 100",
+     "price": 15.99,
+     "was": 19.99
+    },
+    {
+     "title": "QUECHUA Hiking Backpack 27 L Arpenaz 100",
+     "price": 20.99,
+     "was": 24.99
+    },
+    {
+     "title": "DECATHLON Explore 500 polarized sunglasses",
+     "price": 24.99,
+     "was": 60.0
+    },
+    {
+     "title": "QUECHUA 4-person stainless cook set, 25 items",
+     "price": 59.99,
+     "was": 74.99,
+     "notes": "promo dated Nov 25 - Dec 6"
+    },
+    {
+     "title": "QUECHUA Men's Hiking Pants NH 500",
+     "price": 40.0,
+     "was": 55.0
+    },
+    {
+     "title": "QUECHUA Hiking Backpack 16+4 L NH500 Escape Rolltop",
+     "price": 31.99,
+     "was": 39.99
+    }
+   ],
+   "offers": [
+    "Black Friday labels gone; dated promos 'from Nov 25 while stocks last', one ending Dec 6",
+    "countdown timer on the clearance page with no event name",
+    "free standard shipping over $70 CAD, 24 h weekday delivery in some areas, in-store pickup in 2 hours",
+    "no Christmas or delivery cut-off message"
+   ],
+   "marketing": {
+    "tactics": [
+     "dated promo windows after Black Friday",
+     "countdown timer",
+     "fast local delivery and pickup as the gift-season pitch"
+    ]
+   },
+   "source": "https://www.decathlon.ca/en/sports/hiking/clearance"
+  },
+  {
+   "name": "US Park Pass (shop)",
+   "products": [
+    {
+     "title": "Utah's Mighty 5 - Field-Tested Guide",
+     "price": 20.0,
+     "pages": 45,
+     "notes": "2026 Edition (May 2026), 'early purchasers receive all future updates and expansions for free'; no reviews; unchanged"
+    }
+   ],
+   "offers": [
+    "suggests pairing with the America the Beautiful pass; no bundle price shown"
+   ],
+   "marketing": {
+    "tactics": [
+     "edition year and free updates as proof the guide is current"
+    ]
+   },
+   "source": "https://shop.usparkpass.com/products/utahs-mighty-5-a-field-tested-guide-to-arches-canyonlands-capitol-reef-bryce-zion"
+  }
+ ],
+ "other_seen": [
+  {
+   "name": "GiftPlannerStudio (Payhip)",
+   "product": "2027 Hiking Journal & Trail Log",
+   "price": 6.0,
+   "pages": 28,
+   "notes": "printable AND fillable in free PDF readers, US Letter and A4 in one ZIP; 2027 calendar, goals, 24-step challenge, monthly miles and elevation, hike plan to leave at home, quick log 1-40, peaks, parks with stamp boxes, nature sightings, 52 weekly hike ideas, year in review; 'On Sale' label, no reviews. Closest match to our p13 2027 Hiking Year Planner ($5.99, 28 pages, Letter + A4 + low-ink, print only)",
+   "source": "https://payhip.com/b/IWGbT"
+  },
+  {
+   "name": "Design Bundles (Canva templates)",
+   "product": "2027 Hiking & Trail Journal template, 35 pages, sold with a commercial/print-on-demand license; also a '2027 Hiking Adventure Journal KDP interiors' template",
+   "notes": "means many look-alike 2027 hiking journals from different sellers on Etsy and Amazon this season",
+   "source": "https://designbundles.net/designmela01/6924568-2027-hiking-and-trail-journal"
+  },
+  {
+   "name": "52 Hike Challenge (official site)",
+   "product": "free 52 Hike Challenge logs (PDF and Excel), free tracking calendar, free 'Notice of Hike' form, a paid Journey Journal",
+   "notes": "the free logs are the default for challenge hikers; a paid printable has to give more than a list of 52 lines",
+   "source": "https://www.52hikechallenge.com/pages/resources-tracking"
+  },
+  {
+   "name": "WildSimplicityPaper (Etsy)",
+   "product": "Hiking Trail Log printable PDF",
+   "price": 5.99,
+   "notes": "198 ratings, 4.5 average",
+   "source": "https://www.etsy.com/listing/920091287/hiking-trail-log-printable-pdf-travel"
+  },
+  {
+   "name": "DragonflowDesigns (Etsy)",
+   "product": "Hiking Journal Template Printable",
+   "price": 2.8,
+   "notes": "5 reviews, 4.7; shop 2.7k sales",
+   "source": "https://www.etsy.com/listing/1071511449/hiking-journal-template-printable-hiking"
+  },
+  {
+   "name": "DearSummit (Etsy, group A)",
+   "notes": "Trail Journal listing (1,269 reviews, 5.0, EUR 13.66) shows the shop is 'taking a short break' on Dec 5, in gift season",
+   "source": "https://www.etsy.com/ie/listing/710475099/the-trail-journal-prompted-hiking-log"
+  },
+  {
+   "name": "Fellfold (Gumroad)",
+   "product": "Hiker's Companion Notion template",
+   "price": 9.0,
+   "notes": "trail log, reflection prompts, seasonal pages, packing lists; digital only, 'no printing needed'",
+   "source": "https://fellfold.gumroad.com/l/hikers-companion"
+  }
+ ],
+ "changes_vs_previous": [
+  "Decathlon Canada: Black Friday labels gone, clearance down to 116 items (144 on Nov 29); prices on winter items unchanged; new dated promos (cook set to Dec 6) and a countdown timer; pitch is fast delivery and 2-hour pickup, no Christmas cut-off message",
+  "milesandhikes, Kingdom over culture, US Park Pass: no change",
+  "Hiker Hunger carbon poles show $99.99 on a price tracker (logged with no price on Nov 29)",
+  "New 2027 hiking journals are appearing: a $6, 28-page fillable 2027 Hiking Journal on Payhip, and 2027 hiking journal templates sold to other sellers with a commercial license",
+  "DearSummit's Etsy shop is on a break in gift season",
+  "Travel50States and ThePrintedSmile still unreadable"
+ ],
+ "how_they_sell": {
+  "repeats": [
+   "New Year journals and challenge logs launched early December, with US Letter and A4 together (GiftPlannerStudio, Design Bundles templates)",
+   "fillable PDFs or app templates for people who log on a tablet or phone (GiftPlannerStudio fillable PDF, Fellfold Notion, Finding Ways Goodnotes)",
+   "dated promo windows and countdowns after Black Friday (Decathlon to Dec 6)"
+  ],
+  "we_do_not_use_yet": [
+   "a fillable version of our logs for tablet users",
+   "a 'what makes ours different from the free 52 Hike Challenge log' line on p13"
+  ]
+ },
+ "marketing": {
+  "note": "No blog, Pinterest or social results came up for milesandhikes or US Park Pass this run. The 52 Hike Challenge itself gives free logs and a tracking calendar and asks hikers to post with #52hikechallenge plus the year."
+ },
+ "complaints_added": 10
+}
