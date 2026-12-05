@@ -289,6 +289,17 @@
    "music": "socks/music/embers.mp3",
    "voice": "af_heart",
    "note": "Slot Dec 5. Opening k01 (last opened mv06, never posted). No fresh openings left: next posts must re-use openings older than 7 days. Material very low."
+  },
+  {
+   "id": "mpp07",
+   "card": "mk15",
+   "shots": [
+    "m10"
+   ],
+   "headlines": [
+    "FREE SHOW NEXT DOOR"
+   ],
+   "note": "Slot Dec 6. Re-used m10 (last opening Nov 22, 14 days ago; seen mid-video in mv10 on Dec 5) with a new headline, because no unused openings are left. Material very low."
   }
  ]
 }

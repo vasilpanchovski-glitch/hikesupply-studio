@@ -1,0 +1,16 @@
+{
+ "id": "mpp07",
+ "dir": "skimask",
+ "img": "m10",
+ "focus": 0.5,
+ "title": "FREE SHOW\nNEXT DOOR",
+ "big": "-15%",
+ "note": "WHEN YOU BUY\n3+ MASKS",
+ "sub": "2 masks save 10%  ·  9 faces  ·  from $17.99",
+ "size": 120,
+ "big_size": 200,
+ "head_side": "right",
+ "deal_side": "left",
+ "keep": [[0.1, 0.24, 0.28, 0.42], [0.47, 0.24, 0.64, 0.42]],
+ "gap": -175
+}
